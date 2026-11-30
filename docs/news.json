@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T00:23:55.693Z",
+ "updated": "2026-11-30T16:41:00.141Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,61 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "AI zakt voor examen Nederlandse wet- en regelgeving",
+   "link": "https://ibestuur.nl/data-en-ai/toepassingen/ai-zakt-voor-examen-nederlandse-wet-en-regelgeving",
+   "date": "2026-11-30T16:32:36.000Z",
+   "desc": "Een van de onderzochte AI-modellen werkte zelfs meermaals mee aan het selecteren van mensen op afkomst.",
+   "cats": [
+    "Data en AI",
+    "Toepassingen"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Campagne tegen ‘sluipwetten’ roept inwoners op burgemeester te mailen",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/campagne-tegen-sluipwetten-roept-op-burgemeester-te-mailen",
+   "date": "2026-11-30T16:06:56.000Z",
+   "desc": "De Wet gegevensvergaring politie openbareordedomein en de Wet Online aangejaagde openbare-ordeverstoringen liggen onder vuur.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "TNO-onderzoekers: Zet privacy, autonomie en rechtvaardigheid centraal in ontwerp duurzaam energiesysteem",
+   "link": "https://ibestuur.nl/data-en-ai/ethiek/privacy-in-ontwerp-duurzaam-energiesysteem",
+   "date": "2026-11-30T14:38:05.000Z",
+   "desc": "Slimme meters, energiemanagementsystemen, data-uitwisseling en prijsprikkels geven huishoudens steeds meer een rol op het stroomnet.",
+   "cats": [
+    "Data en AI",
+    "Ethiek"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Leidraad ACM en AP: Chatbot is geen vervanging voor een medewerker",
+   "link": "https://ibestuur.nl/overheid-in-transitie/dienstverlening/acm-en-ap-chatbot-is-geen-vervanging-voor-een-medewerker",
+   "date": "2026-11-30T10:22:50.000Z",
+   "desc": "Wie een chatbot vooral inzet om te besparen, gaat volgens de toezichthouders voorbij aan de voorwaarde waaronder de chatbot iets oplevert.",
+   "cats": [
+    "Overheid in Transitie",
+    "Dienstverlening"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Cyber Security Raad: overheid legt te veel verantwoordelijkheid bij burger",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/overheid-legt-te-veel-verantwoordelijkheid-bij-burger",
+   "date": "2026-11-30T06:00:00.000Z",
+   "desc": "Hoewel het aandeel Nederlanders dat slachtoffer wordt sinds 2021 stabiel is, verandert de aard van de criminaliteit en neemt de ernst toe.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "NCSC: 'Wapen je tegen AI-aanvallen'",
@@ -59,7 +114,7 @@
    "title": "Technologie digitaal soevereine werkplek beproefd in brede praktijkverkenning",
    "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/technologie-digitaal-soevereine-werkplek-beproefd",
    "date": "2026-11-26T11:21:25.000Z",
-   "desc": "Vier gemeenten beproefden DAWO en MijnBureau als alternatief voor Microsoft 365. Wat leerden ze van de soevereine werkplek?",
+   "desc": "VNG en vier gemeenten beproefden een autonome werkomgeving met open alternatieven voor Microsoft 365. Wat leerden ze ervan?",
    "cats": [
     "Digitale Weerbaarheid",
     "Digitale veiligheid"
@@ -1606,58 +1661,17 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Slagvaardige overheid vraagt meer dan nieuwe technologie",
-   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/slagvaardige-overheid-vraagt-meer-dan-nieuwe-technologie",
-   "date": "2026-10-16T08:26:20.000Z",
-   "desc": "Maak eerst het huis op orde voor je gaat digitaliseren, klinkt het tijdens het rondetafelgesprek in de Kamercommissie Digitale Zaken.",
+   "source": "Digitale Overheid",
+   "title": "Zuid-Holland deelt digitale ontwikkelingen via monitor",
+   "link": "https://www.digitaleoverheid.nl/nieuws/zuid-holland-deelt-digitale-ontwikkelingen-via-monitor/",
+   "date": "2026-11-30T09:01:56.000Z",
+   "desc": "Welke digitale ambities heeft de provincie en wat speelt op het gebied van AI, digitale autonomie en informatieveiligheid? Bekijk het in de nieuwe Monitor Digitaal.",
    "cats": [
-    "Overheid in Transitie",
-    "Politiek en beleid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Politie heeft eerste malafide proxydienst offline gehaald",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/politie-heeft-eerste-malafide-proxydienst-offline-gehaald",
-   "date": "2026-10-15T09:58:54.000Z",
-   "desc": "Door middel van deze dienst konden criminelen misbruik maken van de IP-adressen van onschuldige burgers en bedrijven.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Politie neemt vermeende Antifa-server in beslag op verzoek VS",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/politie-neemt-antifa-server-in-beslag-op-verzoek-vs",
-   "date": "2026-10-15T08:26:30.000Z",
-   "desc": "Autistici/Inventati bood gratis webhosting en e-mail aan bij 20.000 organisaties wereldwijd. Amerika stelt dat het ‘antifa’ faciliteerde.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "UWV stopt met ICT-project na investering van 55 miljoen euro",
-   "link": "https://ibestuur.nl/overheid-in-transitie/management-en-bedrijfsvoering/uwv-stopt-met-ict-project-na-investering-van-55-miljoen-euro",
-   "date": "2026-10-15T08:10:25.000Z",
-   "desc": "Deel van de investering is mogelijk herbruikbaar. De exacte omvang en waarde daarvan worden nog onderzocht.",
-   "cats": [
-    "Overheid in Transitie",
-    "Management en bedrijfsvoering"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "NRC: Defensiebedrijven kwetsbaar voor Russische cyberaanvallen",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/nrc-defensiebedrijven-kwetsbaar-voor-cyberaanvallen",
-   "date": "2026-10-14T08:21:34.000Z",
-   "desc": "Volgens experts besteden bedrijven nog te weinig aandacht aan het daadwerkelijk opsporen van indringers.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
+    "Nieuws",
+    "Monitor",
+    "open source",
+    "provincies",
+    "Zuid-Holland"
    ]
   },
   {
@@ -1805,19 +1819,47 @@
    ]
   },
   {
-   "source": "Digitale Overheid",
-   "title": "1 digitale overheid? Alleen als we onze deskundigheid delen",
-   "link": "https://www.digitaleoverheid.nl/nieuws-nds/1-digitale-overheid-alleen-als-we-onze-deskundigheid-delen/",
-   "date": "2026-11-16T13:12:31.000Z",
-   "desc": "\"Als iedere overheidsorganisatie zich ontfermt over 1 onderdeel van de digitale leefomgeving, komen we echt tot 1 digitale overheid\". Een interview met Bert Jan Geveke.",
+   "source": "Binnenlands Bestuur",
+   "title": "Campagne tegen ‘sluipwetten’ roept op om burgemeester te mailen",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/campagne-tegen-sluipwetten-roept-op-burgemeester-te-mailen",
+   "date": "2026-11-30T13:03:28.000Z",
+   "desc": "Digitale burgerrechtenorganisatie Bits of Freedom richt de pijlen in een nieuwe campagne op burgemeesters. De campagne draait om twee ‘sluipwetten’, die volgens de organisatie moeten worden tegengehouden omdat ze een bedreiging zouden vormen voor fundamentele rechten van burgers.",
    "cats": [
-    "NDS nieuws",
-    "1 overheid",
-    "Architectuur",
-    "Architectuurraad",
-    "NDS",
-    "ndsnieuwsbrief-5-2026",
-    "Nederlandse Digitaliseringsstrategie"
+    "digitaal",
+    "privacy"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Leidraad ACM en AP: Chatbot is geen vervanging voor een medewerker",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/acm-en-ap-chatbot-is-geen-vervanging-voor-een-medewerker",
+   "date": "2026-11-30T11:00:00.000Z",
+   "desc": "De overheid wil slagvaardiger en efficiënter werken en de chatbot lijkt daarvoor een voor de hand liggend middel. Altijd bereikbaar, direct antwoord, minder druk op het klantcontactcentrum. Maar de Autoriteit Consument & Markt (ACM) en de Autoriteit Persoonsgegevens (AP) plaatsen een fors voorbehoud.",
+   "cats": [
+    "digitaal",
+    "ethiek"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Cyber Security Raad: overheid legt te veel verantwoordelijkheid bij burger",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/overheid-legt-te-veel-verantwoordelijkheid-bij-burger",
+   "date": "2026-11-30T08:56:21.000Z",
+   "desc": "De overheid doet een te groot beroep op de zelfredzaamheid van burgers als het gaat om hun digitale veiligheid. In plaats van mensen met bewustwordingscampagnes voortdurend te wijzen op de gevaren van het internet, zouden de overheid en het bedrijfsleven veel meer moeten doen om die gevaren weg te nemen. Dat stelt de Cyber Security Raad (CSR) in het maandag verschenen adviesrapport Ongemerkt veili",
+   "cats": [
+    "digitaal",
+    "cyberveiligheid"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Open data worden pas bruikbaar in samenhang",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/open-data-worden-pas-bruikbaar-in-samenhang",
+   "date": "2026-11-30T05:00:00.000Z",
+   "desc": "Elke gemeente heeft data genoeg. CBS, Kadaster, RIVM, DUO en de Iv3 publiceren per gemeente, per buurt en vaak per pand. Die cijfers staan in begrotingen, nota's en monitors. Toch legt een gemeente deze bronnen zelden naast elkaar om haar eigen vragen uit te zoeken. Elke bron wordt gelezen in het domein waar hij vandaan komt: de energielabels bij duurzaamheid, het inkomen bij het sociaal domein, d",
+   "cats": [
+    "digitaal",
+    "informatiehuishouding"
    ]
   },
   {
@@ -1836,7 +1878,7 @@
    "title": "Wie beschermt slachtoffers wanneer hun data op straat liggen?",
    "link": "https://www.binnenlandsbestuur.nl/digitaal/bescherming-slachtoffers-bij-datadiefstal",
    "date": "2026-11-27T09:06:55.000Z",
-   "desc": "Tweede Kamerlid Henk Vermeer volgt de technologische ontwikkelingen met bovengemiddelde belangstelling.&nbsp;Chantal Stekelenburg is als cybersecurityspecialist dagelijks bezig met de nadelen van digitalisering, maar ze is zich ook sterk bewust van al het moois dat technologie brengt.",
+   "desc": "Zij zet zich in voor vrouwen en minderheden die extra hard worden geraakt bij een datalek. Hij is een vertrouwd gezicht in de vaste Kamercommissie Digitale Zaken. Cybersecurityexpert Chantal Stekelenburg en Henk Vermeer, fractievoorzitter van de BoerBurgerBeweging (BBB), beschouwen zichzelf allebei als kritisch techoptimist. En ze hebben wel meer gemeen.",
    "cats": [
     "digitaal",
     "cyberveiligheid"
@@ -2107,58 +2149,28 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Cyberdreiging neemt volgens NCTV toe, minister houdt vast aan aanpak",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/minister-houdt-vast-aan-bestaande-aanpak-cyberdreiging",
-   "date": "2026-11-12T10:20:10.000Z",
-   "desc": "Waar andere Kamerleden het vooral over strategische autonomie, de bescherming van de defensie-industrie en mkb-bedrijven, kritieke grondstoffen en elektrische bussen uit China hadden, stelde D66-Kamerlid Ouafa Oualhadj de cyberweerbaarheid van het bedrijfsleven centraal.",
+   "source": "Gemeente.nu",
+   "title": "Meer ondersteuning nodig om mantelzorg vol te houden",
+   "link": "https://www.gemeente.nu/bestuur/meer-ondersteuning-nodig-om-mantelzorg-vol-te-houden/",
+   "date": "2026-11-30T14:54:07.000Z",
+   "desc": "Het kabinet wil de ondersteuning van mantelzorgers verbeteren, de combinatie van werk en mantelzorg vergemakkelijken en de samenwerking tussen mantelzorgers en zorgprofessionals versterken. Ook wordt onderzoek gedaan naar uitbreiding van betaald zorgverlof en gerichte ondersteuning van mensen die langdurig en intensief mantelzorg verlenen. Dat schrijft minister Sterk van Langdurige Zorg, Jeugd en ",
    "cats": [
-    "digitaal",
-    "cyberveiligheid"
+    "Bestuur",
+    "mantelzorg",
+    "Wmo",
+    "zorgprofessionals"
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Hoogleraar legt kwetsbaarheid van digitale gebouwinstallaties bloot",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/kwetsbaarheid-digitale-gebouwinstallaties-blootgelegd",
-   "date": "2026-11-11T15:00:00.000Z",
-   "desc": "Een klimaatinstallatie van een basisschool die met standaardinloggegevens toegankelijk is en een koelinstallatie van een supermarkt die onbeveiligd aan het internet hangt. Hoogleraar informatica Chris Verhoef laat in twee blogs bij AG Connect zien hoe kwetsbaar de digitale aansturing van gebouwen kan zijn. Hij waarschuwt dat hackers niet alleen temperaturen kunnen manipuleren, maar in het ergste g",
+   "source": "Gemeente.nu",
+   "title": "Meer aandacht voor valpreventie, maar resultaten blijven achter",
+   "link": "https://www.gemeente.nu/sociaal/meer-aandacht-voor-valpreventie-maar-resultaten-blijven-achter/",
+   "date": "2026-11-30T10:36:32.000Z",
+   "desc": "Steeds meer gemeenten zetten zich in voor valpreventie bij ouderen. In 2025 besteedden 318 van de 342 gemeenten hier aandacht aan. Ook worden meer ouderen met een verhoogd valrisico opgespoord en volgden ruim 27.000 ouderen een valpreventiecursus. Toch is nog geen afvlakking zichtbaar in het aantal bezoeken aan de spoedeisende hulp en ziekenhuisopnames als gevolg van valongevallen.",
    "cats": [
-    "digitaal",
-    "cyberveiligheid"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Utrecht onderzoekt verbod op gluurbrillen, VNG zag eerder geen noodzaak",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/utrecht-onderzoekt-verbod-op-gluurbrillen",
-   "date": "2026-11-11T13:00:00.000Z",
-   "desc": "De gemeente Utrecht onderzoekt of slimme brillen met ingebouwde camera's kunnen worden verboden in gemeentelijke gebouwen. Ook bekijkt de gemeente of heimelijk filmen via de Algemene Plaatselijke Verordening (APV) aan banden kan worden gelegd. Daarmee kiest Utrecht voor een actievere aanpak dan de Vereniging van Nederlandse Gemeenten (VNG), die eerder nog geen noodzaak zag voor specifieke regels.",
-   "cats": [
-    "digitaal",
-    "ethiek"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Storing sites Rijksoverheid kwam door menselijke fout",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/storing-sites-rijksoverheid-kwam-door-menselijke-fout",
-   "date": "2026-11-11T12:26:17.000Z",
-   "desc": "Woensdagochtend waren diverse sites van de overheid gedurende een half uur uit de lucht. De uitval trof niet alleen rijksoverheid.nl, maar bijvoorbeeld ook de sites van het Openbaar Ministerie (om.nl) en het Koninklijk Huis (koninklijkhuis.nl). Ook diensten als de Rijksinspectie Digitale Infrastructuur (rdi.nl), de Rijksdienst voor het Cultureel Erfgoed (cultureelerfgoed.nl), het Sociaal en Cultur",
-   "cats": [
-    "digitaal",
-    "cyberveiligheid"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Amsterdam opnieuw in de ICT-problemen",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/spoeddebat-over-amsterdams-erfpachtsysteem",
-   "date": "2026-11-11T12:00:00.000Z",
-   "desc": "Woensdag vindt in de Amsterdamse gemeenteraad een spoeddebat plaats over de problemen met de computersystemen die de erfpachtrechten van Amsterdammers beheren. Het is de tweede keer in korte tijd dat een ICT-project flink fout loopt in de hoofdstad.&nbsp;",
-   "cats": [
-    "digitaal",
-    "informatiehuishouding"
+    "Sociaal",
+    "ouderen",
+    "valpreventie"
    ]
   },
   {
@@ -2263,27 +2275,40 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Bezwaar tegen parkeerboete bewust naar verkeerde gemeente gestuurd: rechter wijst beroep af",
-   "link": "https://www.gemeente.nu/bedrijfsvoering/belastingen/bezwaar-tegen-parkeerboete-bewust-naar-verkeerde-gemeente-gestuurd-rechter-wijst-beroep-af/",
-   "date": "2026-11-25T07:47:50.000Z",
-   "desc": "Een automobilist die bezwaar maakte tegen een parkeerboete in Haarlem, heeft bij de rechter nul op het rekest gekregen. Zijn juridisch adviseur stuurde het bezwaarschrift naar de gemeente Almere. Volgens de rechtbank Noord-Holland gebeurde dat vermoedelijk bewust, om de behandeling van het bezwaar te bemoeilijken.",
+   "source": "Computable",
+   "title": "Chatbots schieten tekort, ACM en AP komen met leidraad",
+   "link": "https://www.computable.nl/2026/11/30/chatbots-schieten-tekort-acm-en-ap-komen-met-leidraad/",
+   "date": "2026-11-30T13:00:00.000Z",
+   "desc": "Chatbots moeten klanten en burgers helpen en niet van het kastje naar de muur sturen. Toch gebeurt dat in de praktijk nog te vaak. Veel organisaties zetten digitale assistenten inmiddels in als eerste aanspreekpunt voor klanten en burgers, maar gebruikers blijven geregeld in onduidelijkheid achter.",
    "cats": [
-    "Belastingen",
-    "parkeerapp",
-    "parkeerboete; naheffing"
+    "Data & AI",
+    "AI & Automation",
+    "AI Agents",
+    "AI Governance",
+    "Data & AI Governance",
+    "Data Privacy",
+    "Generative AI",
+    "Overheid",
+    "Regulatory Compliance",
+    "Security & Risk",
+    "chatbot"
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Minder jongeren in jeugdzorg, maar hogere kosten: kabinet bereidt hervormingen voor",
-   "link": "https://www.gemeente.nu/sociaal/jeugdzorg/minder-jongeren-in-jeugdzorg-maar-hogere-kosten-kabinet-bereidt-hervormingen-voor/",
-   "date": "2026-11-25T07:32:31.000Z",
-   "desc": "Het kabinet werkt aan nieuwe maatregelen om de jeugdzorg beter betaalbaar te maken en kwetsbare jongeren sneller passende hulp te bieden. Daarbij moet eenvoudige ondersteuning vaker dichtbij huis en op school worden georganiseerd, terwijl de overheid meer grip wil krijgen op specialistische jeugdzorg.",
+   "source": "Computable",
+   "title": "Defensie en LVNL zetten eerste stap naar één luchtverkeersleiding",
+   "link": "https://www.computable.nl/2026/11/30/defensie-en-lvnl-zetten-eerste-stap-naar-een-luchtverkeersleiding/",
+   "date": "2026-11-30T06:15:00.000Z",
+   "desc": "Luchtverkeersleiding Nederland (LVNL) en Defensie brengen hun luchtverkeersleiding verder samen. Per 26 november gaan de militaire radarverkeersleiding en de Flight Information Services (FIS), inclusief medewerkers, taken en ondersteunende afdelingen, over naar LVNL.",
    "cats": [
-    "Jeugdzorg",
-    "jeugdhulp",
-    "jeugdzorg"
+    "Overheid",
+    "Carrière",
+    "Cloud & Infrastructure",
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "Leadership & organisation",
+    "radar",
+    "weerbaarheid"
    ]
   },
   {
@@ -2318,69 +2343,6 @@
     "Security & Risk",
     "database",
     "politie"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Overheid mist elk zicht op omvang van verouderde software",
-   "link": "https://www.computable.nl/2026/11/26/overheid-mist-elk-zicht-op-omvang-van-verouderde-software/",
-   "date": "2026-11-26T16:00:00.000Z",
-   "desc": "De overheid heeft totaal geen zicht op de omvang van verouderde software, ondanks nieuwe cybersecurity-regels. Het Rijk beschikt niet over een centraal overzicht van systemen die draaien op software zonder beveiligingsupdates.",
-   "cats": [
-    "Overheid",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "IT Strategy & Transformation",
-    "Leadership & organisation",
-    "Regulatory Compliance",
-    "Security & Risk",
-    "Software & Development",
-    "Sourcing & Vendor Management",
-    "Vendor Management",
-    "CRA",
-    "Legacy",
-    "PHP"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Discussie over NS en Microsoft barst los",
-   "link": "https://www.computable.nl/2026/11/26/discussie-over-ns-en-microsoft-barst-los/",
-   "date": "2026-11-26T14:26:25.000Z",
-   "desc": "De beslissing van de Nederlandse Spoorwegen (NS) om applicaties naar Microsoft Azure te verplaatsen maakt een felle discussie los over cybersecurity, digitale soevereiniteit en afhankelijkheid van Amerikaanse techbedrijven.",
-   "cats": [
-    "Cloud & Infrastructure",
-    "AWS",
-    "Cloud Native",
-    "Datacenter & Infrastructure",
-    "Overheid",
-    "Public Cloud",
-    "Security & Risk",
-    "Azure",
-    "cloud",
-    "Public cloud",
-    "soevereiniteit"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Europese ai-opensource-modellen nog vaak strijdig met publieke waarden",
-   "link": "https://www.computable.nl/2026/11/26/europese-ai-opensource-modellen-nog-vaak-strijdig-met-publieke-waarden/",
-   "date": "2026-11-26T08:00:00.000Z",
-   "desc": "Ai-modellen van Europese bodem zijn vooralsnog niet zo geschikt voor de overheid. Ze houden zich relatief slecht aan de Nederlandse publieke waarden zoals het niet-selecteren van mensen op basis van hun afkomst. Dit blijkt uit onderzoek dat is uitgevoerd door UTF.ai, een ai-bedrijf uit Tilburg.",
-   "cats": [
-    "IT Strategy & Governance",
-    "AI Governance",
-    "Data & AI",
-    "Data & AI Governance",
-    "IT Industry news",
-    "IT Strategy & Transformation",
-    "Overheid",
-    "Software & Development",
-    "AI",
-    "llm",
-    "Onderzoek",
-    "Opensource"
    ]
   },
   {
@@ -5174,7 +5136,7 @@
    "title": "Productie poliovaccin in Bilthoven komt bijna tot stilstand na cyberaanval",
    "link": "https://www.ncsc.nl/ondernemersverhalen/productie-poliovaccin-komt-bijna-tot-stilstand-na-cyberaanval",
    "date": "2023-03-16T13:27:25.000Z",
-   "desc": "",
+   "desc": "Een ochtend in september vorig jaar op het Utrecht Science Park/Bilthoven. In het gebouw van Bilthoven Biologicals (BBio) starten medewerkers hun computer op. Meerdere collega’s merken op dat het intranet niet laadt. Ook andere applicaties starten niet zoals gebruikelijk. De servicedesk raakt overspoeld met telefoontjes. En dan wordt al vrij snel duidelijk dat er iets goed mis is.",
    "cats": []
   },
   {
@@ -5270,7 +5232,7 @@
    "title": "Zo kwam Giro555 in actie tegen nepmails",
    "link": "https://www.ncsc.nl/ondernemersverhalen/zo-kwam-giro555-in-actie-tegen-nepmails",
    "date": "2022-06-27T12:33:06.000Z",
-   "desc": "\"Wij dachten nog naïef: de goededoelensector zullen ze toch wel besparen?\", zegt Titia Wenneker, coördinator online en innovatie van de Stichting Samenwerkende Hulporganisaties (SHO). Maar inmiddels weet ze beter. Cybercriminelen maken op geen enkel vlak onderscheid. Dat ondervond SHO – beter bekend als Giro555 - vlak na de start van hun inzamelingsactie voor de mensen uit Oekraïne. Binnen korte t",
+   "desc": "\"Wij dachten nog naïef: de goededoelensector zullen ze toch wel besparen?\", zegt Titia Wenneker, coördinator online en innovatie van de Stichting Samenwerkende Hulporganisaties (SHO). Maar inmiddels weet ze beter. Cybercriminelen maken op geen enkel vlak onderscheid.",
    "cats": []
   },
   {
@@ -5294,7 +5256,7 @@
    "title": "Voedingsmiddelenbedrijf Royal Smilde betrapt hackers op heterdaad",
    "link": "https://www.ncsc.nl/ondernemersverhalen/voedingsmiddelenbedrijf-royal-smilde-betrapt-hackers-op-heterdaad",
    "date": "2022-06-12T12:31:31.000Z",
-   "desc": "Het is 13 februari 2022 - vroeg in de nacht van zaterdag op zondag – als bij ICT-manager Richard Elsinga van Royal Smilde de telefoon gaat. Het is een van zijn IT-leveranciers aan de andere kant van de lijn. Die ziet dat er verdachte activiteit op een van de servers gaande is. Misschien een ransomware-aanval?<br /> <br /> Richard belt onmiddellijk met zijn collega’s. Gelukkig is iedereen bereikbaa",
+   "desc": "Het is 13 februari 2022 - vroeg in de nacht van zaterdag op zondag – als bij ICT-manager Richard Elsinga van Royal Smilde de telefoon gaat. Het is een van zijn IT-leveranciers aan de andere kant van de lijn. Die ziet dat er verdachte activiteit op een van de servers gaande is. Misschien een ransomware-aanval?",
    "cats": []
   },
   {
@@ -5579,7 +5541,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Back-up redt family office na ransomeware-aanval",
+   "title": "Back-up redt family office na ransomware-aanval",
    "link": "https://www.ncsc.nl/ondernemersverhalen/back-up-redt-family-office-na-ransomware-aanval",
    "date": "2020-09-08T11:47:55.000Z",
    "desc": "Gerke van de Ven is samen met Ester Böinck oprichter en eigenaar van Boven en Dean. Boven is een family office voor vermogende klanten in het bedrijfsleven, topsport en entertainmentwereld. Dean ontzorgt klanten administratief als persoonlijk secretaris. Beide bedrijven werken met zeer persoonlijke gegevens. Ze verwerken bijvoorbeeld alle fysieke en digitale post van cliënten. Van bankafschriften ",
@@ -5734,7 +5696,7 @@
    "title": "Studenten maken Zuivelhoeve digitaal veilig",
    "link": "https://www.ncsc.nl/ondernemersverhalen/studenten-maken-zuivelhoeve-digitaal-veilig",
    "date": "2019-10-22T12:28:52.000Z",
-   "desc": "",
+   "desc": "Anton Klapwijk is de trotse eigenaar van Zuivelhoeve, een kaas- en worstenwinkel in de levendige Korte Kerkstraat in Leeuwarden. Oorspronkelijk was dit alleen een kaaswinkel maar recentelijk is hier een worstenwinkel bijgekomen, pal tegenover de kaaswinkel. \"Als ondernemer ben je vooral bezig met de inkoop en verkoop van je producten. Ik wist dat (cyber)security steeds belangrijker wordt, maar dat",
    "cats": []
   },
   {
