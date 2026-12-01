@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:41:00.141Z",
+ "updated": "2026-12-01T07:33:30.556Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -2138,24 +2138,50 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Den Haag wil in 2035 volledig overgestapt zijn op open source",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/den-haag-wil-in-2035-overgestapt-zijn-op-open-source",
-   "date": "2026-11-12T12:00:00.000Z",
-   "desc": "Gemeente Den Haag wil uiterlijk in 2035 volledig zijn overgestapt op opensourcesoftware. Een nieuwe strategie moet de weg vrijmaken voor een gefaseerde overgang naar opensource waarbij de afhankelijkheid van Microsoft en Oracle wordt teruggedrongen.",
+   "source": "Gemeente.nu",
+   "title": "Uitvoering inkomensondersteuning kost jaarlijks € 2,4 miljard",
+   "link": "https://www.gemeente.nu/sociaal/uitvoering-inkomensondersteuning-kost-jaarlijks-e-24-miljard/",
+   "date": "2026-12-01T06:51:54.000Z",
+   "desc": "De uitvoering van de Nederlandse inkomensondersteuning kost naar schatting € 2,4 miljard per jaar en vraagt een personele inzet van ongeveer 25.000 fte. Bij gemeenten werkt er ongeveer 5.600 fte aan inkomensondersteuning.",
    "cats": [
-    "digitaal",
-    "autonomie"
+    "Sociaal",
+    "inkomensondersteuning",
+    "Participatiewet"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Mensen met lage financiële welvaart ervaren minder sociale steun",
+   "link": "https://www.gemeente.nu/sociaal/mensen-met-lage-financiele-welvaart-ervaren-minder-sociale-steun/",
+   "date": "2026-12-01T06:32:48.000Z",
+   "desc": "In 2025 zag 17 procent van de mensen weinig mogelijkheden om sociale steun uit hun directe omgeving te krijgen. Vooral praktische steun van buren krijgen is lastig, meldt het CBS op basis van nieuwe cijfers uit de Gezondheidsenquête. Veel mensen hoeven er niet bij stil te staan op hoeveel personen dicht om hen heen ze ... lees verder",
+   "cats": [
+    "Sociaal",
+    "Buren",
+    "sociaal domein",
+    "sociale steun"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit",
+   "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
+   "date": "2026-12-01T06:15:33.000Z",
+   "desc": "Het kabinet wil een inkomens- en vermogensafhankelijke eigen bijdrage invoeren voor aanvullende jeugdhulp. In het ontwerpbesluit eigen bijdrage Jeugdwet worden nadere regels gesteld over de hoogte, vaststelling en inning van de bijdrage, evenals de mogelijkheden voor vrijstelling en ontheffing.",
+   "cats": [
+    "Jeugdzorg",
+    "jeugdhulp",
+    "jeugdzorg"
    ]
   },
   {
    "source": "Gemeente.nu",
    "title": "Meer ondersteuning nodig om mantelzorg vol te houden",
-   "link": "https://www.gemeente.nu/bestuur/meer-ondersteuning-nodig-om-mantelzorg-vol-te-houden/",
+   "link": "https://www.gemeente.nu/sociaal/meer-ondersteuning-nodig-om-mantelzorg-vol-te-houden/",
    "date": "2026-11-30T14:54:07.000Z",
    "desc": "Het kabinet wil de ondersteuning van mantelzorgers verbeteren, de combinatie van werk en mantelzorg vergemakkelijken en de samenwerking tussen mantelzorgers en zorgprofessionals versterken. Ook wordt onderzoek gedaan naar uitbreiding van betaald zorgverlof en gerichte ondersteuning van mensen die langdurig en intensief mantelzorg verlenen. Dat schrijft minister Sterk van Langdurige Zorg, Jeugd en ",
    "cats": [
-    "Bestuur",
+    "Sociaal",
     "mantelzorg",
     "Wmo",
     "zorgprofessionals"
@@ -2235,43 +2261,21 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Gemeenten krijgen jaarlijks 261 miljoen euro voor sport en bewegen",
-   "link": "https://www.gemeente.nu/sociaal/gemeenten-krijgen-jaarlijks-261-miljoen-euro-voor-sport-en-bewegen/",
-   "date": "2026-11-26T04:04:00.000Z",
-   "desc": "Het kabinet en gemeenten hebben nieuwe afspraken gemaakt om sport, bewegen en cultuur toegankelijker te maken. Vanaf 2027 worden twee bestaande subsidieregelingen samengevoegd tot één specifieke uitkering. Daarmee komt jaarlijks 261 miljoen euro beschikbaar voor gemeenten om sportvoorzieningen te ondersteunen en professionals zoals buurtsportcoaches in te zetten.",
+   "source": "Computable",
+   "title": "Nokia bouwt iot-netwerk voor Alliander en Stedin",
+   "link": "https://www.computable.nl/2026/12/01/nokia-bouwt-iot-netwerk-voor-alliander-en-stedin/",
+   "date": "2026-12-01T06:15:00.000Z",
+   "desc": "Utility Connect, een gezamenlijke onderneming van netbeheerders Alliander en Stedin, gaat samen met Nokia een landelijk privaat, draadloos netwerk bouwen op de 450 MHz-band. Het meerjarige project moet de communicatie-infrastructuur voor de Nederlandse energiesector moderniseren.",
    "cats": [
-    "Sociaal",
-    "cultuurbeleid",
-    "sportbeleid"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Nieuwe aanpak moet uitvoering Wet open overheid eenvoudiger maken",
-   "link": "https://www.gemeente.nu/bedrijfsvoering/nieuwe-aanpak-moet-uitvoering-wet-open-overheid-eenvoudiger-maken/",
-   "date": "2026-11-26T03:40:00.000Z",
-   "desc": "Het kabinet wil de Wet open overheid (Woo) eenvoudiger en efficiënter maken. Overheidsorganisaties moeten informatieverzoeken sneller kunnen afhandelen, terwijl misbruik van de wet wordt tegengegaan. Ook wordt onderzocht hoe kunstmatige intelligentie (AI) de uitvoering kan verbeteren. Het aantal Woo-verzoeken neemt jaarlijks toe. Vooral omvangrijke verzoeken zorgen volgens het kabinet voor hoge ko",
-   "cats": [
-    "Bedrijfsvoering",
-    "ai",
-    "WOO"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Briefadres als schild: gemeenten moeten bedreigde inwoners actief informeren",
-   "link": "https://www.gemeente.nu/bedrijfsvoering/briefadres-als-schild-gemeenten-moeten-bedreigde-inwoners-actief-informeren/",
-   "date": "2026-11-25T16:00:00.000Z",
-   "desc": "Wie gevlucht is voor een gewelddadige ex-partner, gestalkt wordt of op een andere manier wordt bedreigd, heeft er alle belang bij dat het eigen woonadres buiten beeld blijft. Toch weten veel van deze inwoners niet dat hun gemeente hen kan inschrijven op een briefadres. De Autoriteit Persoonsgegevens (AP) vraagt gemeenten daarom om bedreigde inwoners voortaan zelf op die mogelijkheid te wijzen.",
-   "cats": [
-    "Bedrijfsvoering",
-    "Burgerzaken",
-    "briefadres",
-    "BRP",
-    "Datalekken",
-    "gemeenten",
-    "privacy"
+    "IT Strategy & Governance",
+    "Cloud & Infrastructure",
+    "Edge Infrastructure",
+    "Overheid",
+    "Security & Risk",
+    "Energie",
+    "iot",
+    "Networking",
+    "Telecom"
    ]
   },
   {
@@ -2309,40 +2313,6 @@
     "Leadership & organisation",
     "radar",
     "weerbaarheid"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Kabinet zint op harde reactie op US Match Act",
-   "link": "https://www.computable.nl/2026/11/27/kabinet-zint-op-harde-reactie-op-us-match-act/",
-   "date": "2026-11-27T09:11:34.000Z",
-   "desc": "Nederland zint op forse tegenmaatregelen als de VS ons land scherpere beperkingen oplegt voor de export van ASML’s chipfabricage-machines naar China. Het aannemen van de Amerikaanse Match Act vraagt om een tegenreactie, aldus minister Sjoerd Sjoerdsma.",
-   "cats": [
-    "Overheid",
-    "Cloud & Infrastructure",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Chips",
-    "geopolitiek",
-    "kabinet-Jetten"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Politieacademie werkt aan slimme databank voor cold cases",
-   "link": "https://www.computable.nl/2026/11/27/politieacademie-werkt-aan-slimme-databank-voor-cold-cases/",
-   "date": "2026-11-27T06:00:00.000Z",
-   "desc": "Onderzoekers van de Politieacademie, Hogeschool Saxion en de Universiteit Twente werken aan een nieuwe databank die rechercheurs moet helpen bij het reconstrueren van misdrijven en het oplossen van oude moordzaken (cold cases) en zware misdrijven. Met ai moeten de scenario's worden gemaakt.",
-   "cats": [
-    "Data & AI",
-    "Business Intelligence",
-    "Data Analytics",
-    "Data Visualization",
-    "Insights & BI",
-    "Overheid",
-    "Security & Risk",
-    "database",
-    "politie"
    ]
   },
   {
