@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:33:30.556Z",
+ "updated": "2026-12-02T05:33:22.648Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,61 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Hoe draag je bij aan het fundament van open source?",
+   "link": "https://ibestuur.nl/markt-en-overheid/innovatie/hoe-draag-je-bij-aan-het-fundament-van-open-source",
+   "date": "2026-12-01T15:09:04.000Z",
+   "desc": "Je kunt kopen, maar je kunt ook mensen inzetten of open software bouwen. Eva van Sloten schetst opties met diverse moeilijkheidsgraden.",
+   "cats": [
+    "Markt en Overheid",
+    "Innovatie"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Overheden investeren in AI, maar meten zelden wat het oplevert",
+   "link": "https://ibestuur.nl/data-en-ai/datagedreven-werken/overheden-investeren-in-ai-meten-zelden-wat-het-oplevert",
+   "date": "2026-12-01T14:34:02.000Z",
+   "desc": "Het systematisch meten van de impact van AI is eerder uitzondering dan regel. Daardoor komen veel initiatieven niet voorbij de pilotfase.",
+   "cats": [
+    "Data en AI",
+    "Datagedreven werken"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Niet alle privacyadviezen voor DWR 2.0 worden opgevolgd",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/niet-alle-privacyadviezen-voor-dwr-20-worden-opgevolgd",
+   "date": "2026-12-01T13:58:11.000Z",
+   "desc": "SSC-ICT kiest voor het voortzetten van Edge als standaardbrowser. En ambtenaren houden de vrijheid om hun eigen zoekmachine te kiezen.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Werkconferentie Informatieautonomie: hoe doorbreek je de bestuurlijke angst voor vernieuwing?",
+   "link": "https://ibestuur.nl/markt-en-overheid/digitale-infrastructuur/hoe-doorbreek-je-de-bestuurlijke-angst-voor-vernieuwing",
+   "date": "2026-12-01T09:56:17.000Z",
+   "desc": "De mogelijkheden om als overheid fundamenteel anders met informatie om te gaan zijn er al decennia, maar hoe krijg je bestuurders zover?",
+   "cats": [
+    "Markt en Overheid",
+    "Digitale infrastructuur"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Plannen om Wet open overheid aan te passen staan al op papier",
+   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/plannen-om-woo-aan-te-passen-staan-al-op-papier",
+   "date": "2026-12-01T09:21:31.000Z",
+   "desc": "Wetswijzigingen moeten de uitvoeringslasten beperken, maar ook de inzage op overheidsinformatie flink terugbrengen.",
+   "cats": [
+    "Overheid in Transitie",
+    "Politiek en beleid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "AI zakt voor examen Nederlandse wet- en regelgeving",
@@ -1606,58 +1661,16 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Europol waarschuwt voor groeiende problemen bij digitaal opsporingsonderzoek",
-   "link": "https://ibestuur.nl/overheid-in-transitie/toezicht/europol-waarschuwt-voor-problemen-bij-digitale-opsporing",
-   "date": "2026-10-19T09:32:57.000Z",
-   "desc": "Digitaal bewijsmateriaal wordt steeds belangrijker, terwijl het voor opsporingsdiensten juist ingewikkelder wordt om ze te verzamelen.",
+   "source": "Digitale Overheid",
+   "title": "Impact van digitale innovatie in beeld",
+   "link": "https://www.digitaleoverheid.nl/nieuws/impact-van-digitale-innovatie-in-beeld/",
+   "date": "2026-12-01T08:13:34.000Z",
+   "desc": "Verschillende innovaties konden in 2025 een vliegende start maken met hulp van het Innovatiebudget. Benieuwd naar de resultaten? Lees dan de nieuwe publicatie.",
    "cats": [
-    "Overheid in Transitie",
-    "Toezicht"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Cyberaanvallen en afhankelijkheid Big Tech bedreigen nationale veiligheid",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/cyberaanvallen-en-big-tech-bedreigen-nationale-veiligheid",
-   "date": "2026-10-19T08:27:52.000Z",
-   "desc": "De onderzoekers noemen de beschikbaarheid van Europese publieke alternatieven daarom een strategische noodzaak.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Het grote dilemma van gezondheidsdata delen",
-   "link": "https://ibestuur.nl/data-en-ai/ethiek/het-grote-dilemma-van-gezondheidsdata-delen",
-   "date": "2026-10-19T06:00:00.000Z",
-   "desc": "De Europese uitwisseling van gezondheidsgegevens biedt kansen, maar roept ook vragen op over privacy en het medisch beroepsgeheim.",
-   "cats": [
-    "Data en AI",
-    "Ethiek"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Belastingdienst blijft Microsoft trouw, maar kiest voor eigen servers",
-   "link": "https://ibestuur.nl/markt-en-overheid/digitale-infrastructuur/belastingdienst-blijft-microsoft-toch-trouw",
-   "date": "2026-10-16T12:09:14.000Z",
-   "desc": "De Belastingdienst blijft gebruik maken van Microsoft-software, maar dit zal op lokale servers draaien.",
-   "cats": [
-    "Markt en Overheid",
-    "Digitale infrastructuur"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Rijk blijft Facebookpagina's gebruiken",
-   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/rijk-blijft-facebookpaginas-gebruiken",
-   "date": "2026-10-16T08:57:00.000Z",
-   "desc": "Sinds 2022 wordt al gesteggeld over de vraag of de rijksoverheid niet beter kan stoppen met de inzet van Facebookpagina's.",
-   "cats": [
-    "Overheid in Transitie",
-    "Politiek en beleid"
+    "Nieuws",
+    "AI",
+    "Innovatie",
+    "innovatiebudget"
    ]
   },
   {
@@ -1726,7 +1739,7 @@
    "title": "\"De NDS heeft ons anders leren werken en denken\"",
    "link": "https://www.digitaleoverheid.nl/nieuws-nds/de-nds-heeft-ons-anders-leren-werken-en-denken/",
    "date": "2026-11-23T14:27:59.000Z",
-   "desc": "Dick Jense neemt het stokje over van NDS-programmadirecteur Erik-Jan Boon. Tijdens zijn presentatie op het NL Digitaal Festival blikte Jense terug en vooruit.",
+   "desc": "Dick Jense neemt het stokje over van NDS-programmadirecteur Erik-Jan Boon. Tijdens zijn presentatie op het NL Digitaal Festival blikte Jense terug én vooruit.",
    "cats": [
     "NDS nieuws",
     "Dick Jense",
@@ -1805,17 +1818,14 @@
    ]
   },
   {
-   "source": "Digitale Overheid",
-   "title": "Samen werken aan een visie op digitaal vakmanschap",
-   "link": "https://www.digitaleoverheid.nl/nieuws-nds/samen-werken-aan-een-visie-op-digitaal-vakmanschap/",
-   "date": "2026-11-17T13:00:36.000Z",
-   "desc": "Begin december verschijnt de gezamenlijke visie op digitaal vakmanschap binnen de NDS. Hoe werkten Rijk, gemeenten, waterschappen en publieke dienstverleners samen?",
+   "source": "Binnenlands Bestuur",
+   "title": "Overheden investeren in AI, maar meten zelden wat het oplevert",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/overheden-investeren-in-ai-meten-zelden-wat-het-oplevert",
+   "date": "2026-12-01T14:30:03.000Z",
+   "desc": "Overheden wereldwijd investeren flink in AI om hun dienstverlening te verbeteren en hun productiviteit te verhogen, maar bewijs dat de investeringen ook doen waarvoor ze bedoeld zijn, ontbreekt vaak. Dat concludeert de internationale Organisatie voor Economische Samenwerking en Ontwikkeling (OECD).",
    "cats": [
-    "NDS nieuws",
-    "achtergrond",
-    "digitaal vakmanschap",
-    "NDS",
-    "ndsnieuwsbrief-5-2026"
+    "digitaal",
+    "kunstmatige intelligentie"
    ]
   },
   {
@@ -2116,25 +2126,15 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Wereldwijde storing bij Microsoft: ‘Stappen we dan nu af van digitale monocultuur?’",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/wereldwijde-storing-bij-microsoft",
-   "date": "2026-11-13T10:41:58.000Z",
-   "desc": "Een storing in Microsoft 365 zorgt wereldwijd voor problemen. Onder meer e-maildienst Outlook en vergaderapp Teams werken niet naar behoren. Het is koren op de molen van pleitbezorgers van digitale diversiteit.",
+   "source": "Gemeente.nu",
+   "title": "Eerste jaarwisseling met vuurwerkverbod: gemeenten en politie bereiden zich voor",
+   "link": "https://www.gemeente.nu/veiligheid/eerste-jaarwisseling-met-vuurwerkverbod-gemeenten-en-politie-bereiden-zich-voor/",
+   "date": "2026-12-01T13:48:21.000Z",
+   "desc": "Gemeenten, politie en andere betrokken partijen bereiden zich voor op de eerste jaarwisseling waarbij het landelijke vuurwerkverbod geldt. Het kabinet zet in op handhaving, bescherming van hulpverleners en de internationale aanpak van illegale vuurwerkhandel. Daarnaast komen er aanvullende maatregelen om de veiligheid van vuurwerkopslagen te verbeteren. Dat blijkt uit de Verzamelbrief vuurwerk van",
    "cats": [
-    "digitaal",
-    "autonomie"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Gemeenten, stap net als Den Haag over op open source",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeenten-stap-net-als-den-haag-over-op-open-source",
-   "date": "2026-11-13T08:00:00.000Z",
-   "desc": "De rijksoverheid werkt al jaren volgens het principe ‘open source, tenzij’. In de rest van het huis van Thorbecke is die werkwijze nog nauwelijks ingedaald en in de praktijk zitten veel organisaties vast in de licentiehoudgreep van techreuzen. In de gemeente Den Haag gaat via de mantelovereenkomst met Software One 24 miljoen euro naar partijen als Microsoft en Oracle. Met de inkoop van andere geli",
-   "cats": [
-    "digitaal",
-    "autonomie"
+    "Veiligheid",
+    "vuurwerk",
+    "vuurwerkverbod"
    ]
   },
   {
@@ -2250,17 +2250,6 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Kabinet werkt aan één loket voor slachtoffers van seksueel geweld",
-   "link": "https://www.gemeente.nu/sociaal/kabinet-werkt-aan-een-loket-voor-slachtoffers-van-seksueel-geweld/",
-   "date": "2026-11-26T05:33:00.000Z",
-   "desc": "Slachtoffers van seksueel geweld moeten nu nog langs te veel loketten om een melding te doen. Het kabinet onderzoekt een nieuwe werkwijze die moet zorgen voor ‘een goed georganiseerd hulplandschap voor slachtoffers van seksueel misbruik en geweld’. Een eerste pilot in Oost-Brabant en Zuid-Holland was positief, hoewel er nog wel enkele belemmeringen zijn.",
-   "cats": [
-    "Sociaal",
-    "slachtoffers seksueel geweld"
-   ]
-  },
-  {
    "source": "Computable",
    "title": "Nokia bouwt iot-netwerk voor Alliander en Stedin",
    "link": "https://www.computable.nl/2026/12/01/nokia-bouwt-iot-netwerk-voor-alliander-en-stedin/",
@@ -2296,23 +2285,6 @@
     "Regulatory Compliance",
     "Security & Risk",
     "chatbot"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Defensie en LVNL zetten eerste stap naar één luchtverkeersleiding",
-   "link": "https://www.computable.nl/2026/11/30/defensie-en-lvnl-zetten-eerste-stap-naar-een-luchtverkeersleiding/",
-   "date": "2026-11-30T06:15:00.000Z",
-   "desc": "Luchtverkeersleiding Nederland (LVNL) en Defensie brengen hun luchtverkeersleiding verder samen. Per 26 november gaan de militaire radarverkeersleiding en de Flight Information Services (FIS), inclusief medewerkers, taken en ondersteunende afdelingen, over naar LVNL.",
-   "cats": [
-    "Overheid",
-    "Carrière",
-    "Cloud & Infrastructure",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Leadership & organisation",
-    "radar",
-    "weerbaarheid"
    ]
   },
   {
@@ -2468,6 +2440,14 @@
     "Maatschappij",
     "Overheid"
    ]
+  },
+  {
+   "source": "NCSC",
+   "title": "Meerdere kwetsbaarheden in Mitel MiCollab: update nu",
+   "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-mitel-micollab-update-nu",
+   "date": "2026-12-01T11:16:13.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Mitel MiCollab, specifiek in het Audio-, Web- en Video Conferencing-component. De kans op misbruik is hoog en de kwetsbaarheden kunnen grote schade veroorzaken. Eén van de kwetsbaarheden (CVE-2026-133323) wordt al actief misbruikt. Het Nationaal Cyber Security Centrum (NCSC) adviseert daarom om snel te updaten.",
+   "cats": []
   },
   {
    "source": "NCSC",
