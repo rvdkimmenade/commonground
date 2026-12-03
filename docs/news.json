@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:33:22.648Z",
+ "updated": "2026-12-03T09:58:48.062Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,50 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Ruim 600 wetenschappers waarschuwen voor verplichte chatcontrole",
+   "link": "https://ibestuur.nl/digitale-toekomst-eu/eu-wetgeving/ruim-600-wetenschappers-waarschuwen-voor-chatcontrole",
+   "date": "2026-12-02T16:07:48.000Z",
+   "desc": "Waar de lidstaten het niet eens worden over de CSAM-verordening, zijn meer dan 600 academici eensgezind tegen.",
+   "cats": [
+    "Digitale Toekomst EU",
+    "EU-wetgeving"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "'Mag niet van de AVG...' Wat staat er precies in de weg ?",
+   "link": "https://ibestuur.nl/data-en-ai/ethiek/mag-niet-van-de-avg-wat-staat-er-precies-in-de-weg",
+   "date": "2026-12-02T13:43:23.000Z",
+   "desc": "Taskforce Gegevensdeling wil met de brochure 'De AVG als bondgenoot' duidelijk maken dat de AVG het delen van gegevens niet op slot zet.",
+   "cats": [
+    "Data en AI",
+    "Ethiek"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Rijk krijgt zware onvoldoende van Rekenkamer voor informatiebeveiliging",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/rijk-zware-onvoldoende-rekenkamer-informatiebeveiliging",
+   "date": "2026-12-02T12:45:00.000Z",
+   "desc": "Collegelid Ewout Irrgang: ‘De basis is nergens op orde. Hoeveel waarschuwingen hebben bestuurders nog nodig?’",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "‘Een human in the loop lost niet alles op’",
+   "link": "https://ibestuur.nl/data-en-ai/ethiek/een-human-in-the-loop-lost-niet-alles-op",
+   "date": "2026-12-02T07:30:00.000Z",
+   "desc": "Onderzoeker NSOB Georgina Kuipers is bezorgd over de gevolgen van AI voor burgers in een kwetsbare positie.",
+   "cats": [
+    "Data en AI",
+    "Ethiek"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Hoe draag je bij aan het fundament van open source?",
@@ -1617,47 +1661,18 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Waag waarschuwt voor Amerikaanse sanctiedruk: ‘Onze digitale autonomie staat op het spel’",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/waag-waarschuwt-voor-amerikaanse-sanctiedruk",
-   "date": "2026-10-20T09:28:03.000Z",
-   "desc": "Waag was door A/I gevraagd de server op te halen, maar ontdekte dat de politie deze al had meegenomen.",
+   "source": "Digitale Overheid",
+   "title": "“Elke partij had een taak en toch ging het niet goed”",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/elke-partij-had-een-taak-en-toch-ging-het-niet-goed/",
+   "date": "2026-12-03T07:23:08.000Z",
+   "desc": "Aldus Aart Los, opgavemanager Digitale Dienstverlening bij de VNG. Hij vertelt meer over verantwoordelijkheden verdelen en hoe je dat op een goede manier kunt doen.",
    "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Regering-Trump wilde stemmachine heimelijk laten hacken",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/regering-trump-wilde-stemmachine-heimelijk-laten-hacken",
-   "date": "2026-10-20T07:50:51.000Z",
-   "desc": "Medewerkers van CISA reageerden geschokt op de opdracht. De dienst is juist opgericht om digitale infrastructuur te beschermen.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Defensie trekt bijna 2 miljard euro minder uit voor innovatie dan beloofd",
-   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/defensie-trekt-zon-2-miljard-euro-minder-uit-voor-innovatie",
-   "date": "2026-10-20T07:32:44.000Z",
-   "desc": "Het ministerie van Defensie bevestigt dat het lagere bedrag klopt, maar verwacht niet dat de ambities daardoor onhaalbaar worden.",
-   "cats": [
-    "Overheid in Transitie",
-    "Politiek en beleid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "32% meer ICT-vacatures bij gemeenten dan vorig jaar",
-   "link": "https://ibestuur.nl/overheid-in-transitie/management-en-bedrijfsvoering/32percent-meer-ict-vacatures-bij-gemeenten-dan-vorig-jaar",
-   "date": "2026-10-19T12:32:59.000Z",
-   "desc": "Gemeenten zoeken vooral fulltime ICT’ers, 57% van de vacatures betreft een voltijdbaan, hoger dan het gemiddelde van 50%.",
-   "cats": [
-    "Overheid in Transitie",
-    "Management en bedrijfsvoering"
+    "Achtergrond",
+    "1 overheid",
+    "Dienstverlening",
+    "Digitale Dienstverlening",
+    "overheidsbrede dienstverlening",
+    "VNG"
    ]
   },
   {
@@ -1802,19 +1817,36 @@
    ]
   },
   {
-   "source": "Digitale Overheid",
-   "title": "Weerbaarder worden in 3 stappen",
-   "link": "https://www.digitaleoverheid.nl/nieuws-nds/weerbaarder-worden-in-3-stappen/",
-   "date": "2026-11-18T10:49:16.000Z",
-   "desc": "Continuïteit van kritieke diensten houdt in dat bij een calamiteit het belangrijkste werk doorgaat. Ook met weinig budget, zegt programmamanager Marianne van den Boogaart.",
+   "source": "Binnenlands Bestuur",
+   "title": "Politiek Zuid-Holland: crisisaanpak nodig voor digitale autonomie",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/zuid-holland-crisisaanpak-nodig-voor-digitale-autonomie",
+   "date": "2026-12-03T09:14:01.000Z",
+   "desc": "De provincie Zuid-Holland moet veel meer doen om op digitaal vlak onafhankelijker te worden. Daarvoor pleit een groot deel van Provinciale Staten. Het dagelijks provinciebestuur heeft een stappenplan gemaakt om de digitale autonomie te vergroten, maar het gaat heel wat partijen niet snel genoeg.",
    "cats": [
-    "NDS nieuws",
-    "BCM",
-    "Business Continuity Management",
-    "Crisis",
-    "digitale weerbaarheid",
-    "ndsnieuwsbrief-5-2026",
-    "weerbaarheid"
+    "digitaal",
+    "autonomie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Overheid schendt internationaal verdrag door milieu-informatie te laat te verstrekken",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/overheid-schendt-internationaal-verdrag-met-woo-termijnen",
+   "date": "2026-12-03T05:00:00.000Z",
+   "desc": "Dat overheidsorganisaties zich structureel niet aan de wettelijke termijnen voor de afhandeling van Woo-verzoeken houden, is al langer bekend. Volgens Expertisecentrum voor Woo-verzoekers SPOON handelt Nederland daarmee ook op grote schaal in strijd met het internationaal recht. Voor de openbaarmaking van milieu-informatie gelden namelijk aanvullende verplichtingen, die zijn vastgelegd in het Verd",
+   "cats": [
+    "digitaal",
+    "informatiehuishouding"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Rijk krijgt zware onvoldoende van Rekenkamer voor informatiebeveiliging",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/rijk-zware-onvoldoende-rekenkamer-informatiebeveiliging",
+   "date": "2026-12-02T12:52:57.000Z",
+   "desc": "De registers waarop de overheid haar dienstverlening aan burgers en bedrijven bouwt, zijn onvoldoende beschermd tegen hackers, storingen en uitval. Dat concludeert de Algemene Rekenkamer in het rapport 'Een schat aan gegevens'. De weerbaarheid van de 23 onderzochte registers is over de hele linie niet op orde. ‘We vermoeden dat het nog steeds onvoldoende wordt besproken aan de bestuurstafel’, zegt",
+   "cats": [
+    "digitaal",
+    "cyberveiligheid"
    ]
   },
   {
@@ -2071,58 +2103,55 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "CISO Bas Stevens: ‘Stop met het wiel uitvinden: gebruik wat er al is’",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/ciso-bas-stevens-gebruik-de-producten-die-er-zijn",
-   "date": "2026-11-17T10:00:00.000Z",
-   "desc": "Gemeenten, waterschappen en ministeries schrijven allemaal hun eigen beveiligingsbeleid, procedures en AI-beleid, terwijl de vraagstukken grotendeels hetzelfde zijn. Bas Stevens, vertrekkend CISO van de gemeenten Leiden, Leiderdorp, Oegstgeest en Zoeterwoude, roept zijn vakgenoten op daarmee te stoppen. ‘Gebruik wat er al is. Doe dat samen en open, dus niet achter allerlei inlogs en in isolatie.’",
+   "source": "Gemeente.nu",
+   "title": "Rli: natuurbeleid uit impasse helpen",
+   "link": "https://www.gemeente.nu/ruimte-milieu/rli-natuurbeleid-uit-impasse-helpen/",
+   "date": "2026-12-03T08:31:08.000Z",
+   "desc": "Nederlanders vinden natuur belangrijk, maar toch gaat het slecht met de natuur en biodiversiteit in Nederland. Dat concludeert de Raad voor de leefomgeving en infrastructuur (Rli) in de verkenning Natuur uit de impasse. De raad zoekt de uitweg niet in nieuwe regels, maar wil ruimte bieden aan positieve verhalen over wat er wel mogelijk is.",
    "cats": [
-    "digitaal",
-    "cyberveiligheid"
+    "Ruimte & Milieu",
+    "natuur",
+    "natuurbehoud",
+    "praktijkvoorbeelden",
+    "samenwerking"
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Vernieuwde handreiking voor het overbrengen van digitale archieven",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/vernieuwde-handreiking-voor-overbrengen-digitale-archieven",
-   "date": "2026-11-17T09:00:00.000Z",
-   "desc": "In januari 2027 gaat de vernieuwde Archiefwet in. Reden voor het Nationaal Archief om handreiking ‘Digitaal overbrengen in de praktijk’ van een update te voorzien. Veel overheidsorganisaties hebben nog niet veel ervaring met digitaal overbrengen. Zeg maar gerust: geen ervaring.",
+   "source": "Gemeente.nu",
+   "title": "Extra maatregelen voor veiliger verkeer",
+   "link": "https://www.gemeente.nu/verkeer/extra-maatregelen-voor-veiliger-verkeer/",
+   "date": "2026-12-03T06:27:31.000Z",
+   "desc": "Het kabinet wil de stijgende trend van het aantal verkeersslachtoffers ombuigen naar een daling. Met een aangescherpte aanpak van de verkeersveiligheid streeft het kabinet naar 17 tot 21% minder verkeersslachtoffers in 2035 dan op basis van de huidige prognoses wordt verwacht. Daarbij wordt ingezet op veiligere wegen, gedragsverandering, veiligere voertuigen en intensievere handhaving.",
    "cats": [
-    "digitaal",
-    "informatiehuishouding"
+    "Verkeer",
+    "fatbikeverbod",
+    "Verkeersveiligheid"
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Nieuwe surveillancewet bedreigt de ruimte voor democratisch debat",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/nieuwe-surveillancewet-bedreigt-ruimte-democratisch-debat",
-   "date": "2026-11-16T13:09:03.000Z",
-   "desc": "Binnenkort gaat het wetsvoorstel Gegevensvergaring openbare orde naar de Tweede Kamer. Van gemeenten en politie wordt verwacht dat zij met deze bevoegdheden in staat zullen zijn om openbare ordeverstoringen te voorkomen. Het is maar zeer de vraag of dit mogelijk is, betoogt Vera Prins.",
+   "source": "Gemeente.nu",
+   "title": "Slachtoffers huiselijk geweld stuiten op onrechtmatige urgentie-eisen",
+   "link": "https://www.gemeente.nu/sociaal/slachtoffers-huiselijk-geweld-stuiten-op-onrechtmatige-urgentie-eisen/",
+   "date": "2026-12-02T07:09:03.000Z",
+   "desc": "Slachtoffers van huiselijk geweld die in de vrouwenopvang verblijven, hebben bij gemeenten met een urgentieregeling wettelijk voorrang op een sociale huurwoning. Toch stellen veel gemeenten aanvullende voorwaarden die in strijd zijn met de Huisvestingswet. Hierdoor wordt de uitstroom uit de vrouwenopvang belemmerd en blijven schaarse opvangplekken langer bezet. Dat blijkt uit gezamenlijk onderzoek",
    "cats": [
-    "digitaal",
-    "privacy"
+    "Sociaal",
+    "huiselijk geweld",
+    "urgentieverklaring",
+    "vrouwenopvang",
+    "woning"
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Kabinet houdt vast aan dure inlogplannen ondanks kritiek ICT-waakhond",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/kabinet-houdt-vast-aan-dure-inlogplannen",
-   "date": "2026-11-16T12:39:12.000Z",
-   "desc": "Het kabinet houdt vast aan de ontwikkeling van nieuwe private inlogmiddelen voor overheidsdiensten, ondanks stevige kritiek van het Adviescollege ICT-toetsing. Volgens het college maakt de overheid digitaal inloggen daarmee onnodig duur en ingewikkeld. Het programma Stelsel Toegang heeft bovendien na een uitgave van ruim 43 miljoen euro nog weinig concrete resultaten opgeleverd.",
+   "source": "Gemeente.nu",
+   "title": "Sensoren op openbaar vervoer maken luchtkwaliteitsmetingen representatiever",
+   "link": "https://www.gemeente.nu/ruimte-milieu/leefomgeving/sensoren-op-openbaar-vervoer-maken-luchtkwaliteitsmetingen-representatiever/",
+   "date": "2026-12-02T05:15:00.000Z",
+   "desc": "Het uitrusten van bussen en trams met mobiele sensoren kan gemeenten helpen om de luchtkwaliteit effectiever en representatiever te meten. Uit onderzoek van het MIT Senseable City Lab, TU Delft en AMS Institute blijkt dat met een beperkt aantal mobiele sensoren meer inzicht kan worden verkregen in de blootstelling van verschillende bevolkingsgroepen aan luchtvervuiling. Nu ... lees verder",
    "cats": [
-    "digitaal",
-    "autonomie"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Door AI hebben we de afdeling communicatie niet meer nodig",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/door-ai-hebben-we-de-afdeling-communicatie-niet-meer-nodig",
-   "date": "2026-11-16T05:00:00.000Z",
-   "desc": "Wat heerlijk! Iedereen kan nu perfect communiceren met behulp van AI, lees ik. Dan is de afdeling communicatie dus niet meer nodig. Ik probeer me even voor te stellen hoe dat er in de praktijk uitziet door in de schoenen van een beleidsambtenaar te gaan staan.",
-   "cats": [
-    "digitaal",
-    "kunstmatige intelligentie"
+    "Leefomgeving",
+    "luchtkwaliteit",
+    "luchtvervuiling"
    ]
   },
   {
@@ -2200,91 +2229,107 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Minister Heerma zet in op strengere aanpak van daders van agressie tegen politici",
-   "link": "https://www.gemeente.nu/bestuur/gemeenteraad/minister-heerma-zet-in-op-strengere-aanpak-van-daders-van-agressie-tegen-politici/",
-   "date": "2026-11-27T08:15:17.000Z",
-   "desc": "Bijna de helft van de decentrale politieke ambtsdragers heeft het afgelopen jaar agressie, bedreiging of intimidatie meegemaakt. Minister Pieter Heerma van Binnenlandse Zaken wil daarom de aanpak van daders intensiveren en de bescherming van bestuurders en volksvertegenwoordigers verbeteren.",
+   "source": "Computable",
+   "title": "Fundament gelegd onder soevereine overheidscloud",
+   "link": "https://www.computable.nl/2026/12/02/fundament-gelegd-onder-soevereine-overheidscloud/",
+   "date": "2026-12-02T15:30:00.000Z",
+   "desc": "Het Nederlandse initiatief om een eigen, soevereine overheidscloud te bouwen, komt op gang en ontmoet de eerste, bemoedigende resultaten. Voor de Werkende Overheidscloud Fundament, een eigen, open en beheersbare cloudbasis, is een proof of concept ontwikkeld.",
    "cats": [
-    "Gemeenteraad",
-    "agressie",
-    "gemeenteraad",
-    "lokaal bestuur"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Vervuilers betalen te weinig voor schoon water",
-   "link": "https://www.gemeente.nu/ruimte-milieu/vervuilers-betalen-te-weinig-voor-schoon-water/",
-   "date": "2026-11-27T07:07:00.000Z",
-   "desc": "Bedrijven die afvalwater lozen, betalen maar een fractie van de schade die ze veroorzaken. Dat blijkt uit nieuw onderzoek van Arcadis in opdracht van Natuur Milieu. De rekening komt voor een belangrijk deel terecht bij burgers, overheden, drinkwaterbedrijven en de natuur.",
-   "cats": [
-    "Ruimte & Milieu",
-    "afvalstoffen",
-    "gevaarlijke stoffen",
-    "vervuiling",
-    "water"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Harmonisatie betaalmomenten inkomensondersteuning stap dichterbij",
-   "link": "https://www.gemeente.nu/sociaal/kabinet-werkt-harmonisatie-betaalmomenten-inkomensondersteuning-uit/",
-   "date": "2026-11-27T06:24:00.000Z",
-   "desc": "Eén vast inkomstenmoment en één vast uitgavenmoment in de maand kan mensen financieel weerbaarder maken. Minister Vijlbrief van Sociale Zaken en Werkgelegenheid informeert de Kamer over de mogelijkheden om uitbetalingsmomenten van inkomensondersteunende regelingen en incassomomenten van vaste lasten te harmoniseren. Momenten waarop inkomsten binnenkomen en vaste lasten uitgaan, zijn niet altijd op",
-   "cats": [
-    "Sociaal",
-    "incasso",
-    "Participatiewet"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Gemeenten onveranderd kritisch op falend DSO",
-   "link": "https://www.gemeente.nu/ruimte-milieu/omgevingswet/gemeenten-onveranderd-kritisch-op-falend-dso/",
-   "date": "2026-11-26T07:09:53.000Z",
-   "desc": "Gemeenten zijn nog altijd slecht te spreken over het weinig toegankelijke en ongebruiksvriendelijke DSO. Niet alleen inwoners maar ook professionals kunnen er nauwelijks mee werken. ‘Het is alsof je een raket moet besturen.’",
-   "cats": [
-    "Omgevingswet",
-    "dso"
+    "Cloud & Infrastructure",
+    "Overheid",
+    "Soevereiniteit",
+    "AWS",
+    "Azure",
+    "Google Cloud",
+    "Opensource",
+    "soevereiniteit"
    ]
   },
   {
    "source": "Computable",
-   "title": "Nokia bouwt iot-netwerk voor Alliander en Stedin",
-   "link": "https://www.computable.nl/2026/12/01/nokia-bouwt-iot-netwerk-voor-alliander-en-stedin/",
-   "date": "2026-12-01T06:15:00.000Z",
-   "desc": "Utility Connect, een gezamenlijke onderneming van netbeheerders Alliander en Stedin, gaat samen met Nokia een landelijk privaat, draadloos netwerk bouwen op de 450 MHz-band. Het meerjarige project moet de communicatie-infrastructuur voor de Nederlandse energiesector moderniseren.",
+   "title": "Rekenkamer: overheid verliest grip op eigen registers",
+   "link": "https://www.computable.nl/2026/12/02/rekenkamer-overheid-verliest-grip-op-eigen-registers/",
+   "date": "2026-12-02T14:15:10.000Z",
+   "desc": "Overheidsregisters zijn onvoldoende weerbaar tegen verstoringen en misbruik. Burgers en bedrijven kunnen er op dit moment niet op vertrouwen dat hun (persoons)gegevens bij de overheid veilig zijn. Die verontrustende conclusie trekt de Algemene Rekenkamer in een vandaag verschenen rapport.",
+   "cats": [
+    "Overheid",
+    "Basisregistraties",
+    "BRP"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "VS openen aanval op Europese cloudwet",
+   "link": "https://www.computable.nl/2026/12/02/vs-openen-aanval-op-europese-cloudwet/",
+   "date": "2026-12-02T13:00:00.000Z",
+   "desc": "De Amerikaanse regering gaat de Europese Unie stevig onder druk zetten om de Europese Cloud and AI Development Act (Cada) van tafel te krijgen. Minister Marco Rubio (Buitenlandse Zaken) heeft de Amerikaanse diplomaten opdracht gegeven verzet te organiseren tegen de Europese cloudregelgeving.",
+   "cats": [
+    "Cloud & Infrastructure",
+    "Overheid",
+    "Soevereiniteit",
+    "Cada",
+    "cloud act",
+    "EU"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Post Office verlengt omstreden Horizon-contract met Fujitsu",
+   "link": "https://www.computable.nl/2026/12/02/post-office-verlengt-omstreden-horizon-contract-met-fujitsu/",
+   "date": "2026-12-02T06:15:00.000Z",
+   "desc": "De Britse Post Office verlengt zijn contract met Fujitsu voor het controversiële Horizon-systeem tot september 2027. De overeenkomst zou oorspronkelijk in maart 2027 aflopen, maar krijgt een beperkte verlenging om de overdracht van het systeem aan Accenture mogelijk te maken.",
    "cats": [
     "IT Strategy & Governance",
-    "Cloud & Infrastructure",
-    "Edge Infrastructure",
+    "Business Applications",
+    "Carrière",
+    "IT Industry news",
     "Overheid",
-    "Security & Risk",
-    "Energie",
-    "iot",
-    "Networking",
-    "Telecom"
+    "Software & Development",
+    "ethiek",
+    "migratie",
+    "Rechtszaak"
    ]
   },
   {
    "source": "Computable",
-   "title": "Chatbots schieten tekort, ACM en AP komen met leidraad",
-   "link": "https://www.computable.nl/2026/11/30/chatbots-schieten-tekort-acm-en-ap-komen-met-leidraad/",
-   "date": "2026-11-30T13:00:00.000Z",
-   "desc": "Chatbots moeten klanten en burgers helpen en niet van het kastje naar de muur sturen. Toch gebeurt dat in de praktijk nog te vaak. Veel organisaties zetten digitale assistenten inmiddels in als eerste aanspreekpunt voor klanten en burgers, maar gebruikers blijven geregeld in onduidelijkheid achter.",
+   "title": "Bert Hubert: NS zit met Microsoft-cloud op het verkeerde spoor",
+   "link": "https://www.computable.nl/2026/12/02/bert-hubert-ns-zit-met-microsoft-cloud-op-het-verkeerde-spoor/",
+   "date": "2026-12-02T06:00:00.000Z",
+   "desc": "De keuze van de NS om applicaties naar Microsoft Azure te brengen, stuit op kritiek van internetdeskundige en techcommentator Bert Hubert. Volgens hem verschuilt de spoorvervoerder zich te gemakkelijk achter het argument dat er geen Europees alternatief bestaat.",
    "cats": [
-    "Data & AI",
-    "AI & Automation",
-    "AI Agents",
-    "AI Governance",
-    "Data & AI Governance",
+    "Cloud & Infrastructure",
+    "Azure",
     "Data Privacy",
-    "Generative AI",
+    "NIS2",
     "Overheid",
+    "Public Cloud",
     "Regulatory Compliance",
     "Security & Risk",
-    "chatbot"
+    "cloud",
+    "cloud act",
+    "soevereiniteit"
+   ]
+  },
+  {
+   "source": "AG Connect",
+   "title": "Rijksoverheid beschermt data van burgers onvoldoende",
+   "link": "https://www.agconnect.nl/maatschappij/overheid/rijksoverheid-beschermt-data-van-burgers-onvoldoende",
+   "date": "2026-12-03T09:38:24.000Z",
+   "desc": "Registers van de overheid zijn niet goed beveiligd tegen verstoringen en misbruik.",
+   "cats": [
+    "Maatschappij",
+    "Overheid"
+   ]
+  },
+  {
+   "source": "AG Connect",
+   "title": "Tweede Kamer stuurt brief naar Washington om exportbeperking ASML",
+   "link": "https://www.agconnect.nl/maatschappij/overheid/tweede-kamer-stuurt-brief-naar-washington",
+   "date": "2026-12-03T09:27:20.000Z",
+   "desc": "Tweede Kamer doet een dringend beroep op het Amerikaanse Congres om de chipwet MATCH Act niet in zijn huidige vorm aan te nemen.",
+   "cats": [
+    "Maatschappij",
+    "Overheid"
    ]
   },
   {
@@ -2440,6 +2485,14 @@
     "Maatschappij",
     "Overheid"
    ]
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheid in Joomla: update zo snel mogelijk",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-joomla-update-zo-snel-mogelijk",
+   "date": "2026-12-02T10:58:21.000Z",
+   "desc": "Er is een kwetsbaarheid gevonden in Joomla, een populair systeem voor het maken van websites. Deze kwetsbaarheid heeft het nummer CVE-2026-133347 en betreft een probleem in de cache storage component. De kans dat deze kwetsbaarheid wordt misbruikt is gemiddeld, maar de mogelijke schade is groot. Het Nationaal Cyber Security Centrum (NCSC) adviseert daarom om zo snel mogelijk te updaten.",
+   "cats": []
   },
   {
    "source": "NCSC",
