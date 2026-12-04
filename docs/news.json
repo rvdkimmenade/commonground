@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:58:48.062Z",
+ "updated": "2026-12-04T07:18:01.920Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,28 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "‘Investeren met publiek geld vraagt om voorspelbaar rendement’",
+   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/investeren-met-publiek-geld-vraagt-voorspelbaar-rendement",
+   "date": "2026-12-03T12:14:12.000Z",
+   "desc": "Jacco Brouwer (VNG) benadrukt tijdens de BB-conferentie hoe belangrijk het is dat overheden samen investeren in digitale autonomie.",
+   "cats": [
+    "Overheid in Transitie",
+    "Politiek en beleid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Autoriteit Persoonsgegevens: Liever geen dubbelrol voor de functionaris gegevensbescherming",
+   "link": "https://ibestuur.nl/data-en-ai/ethiek/ap-geen-dubbelrol-voor-de-functionaris-gegevensbescherming",
+   "date": "2026-12-03T10:44:31.000Z",
+   "desc": "Het mag van de wet, erkent de toezichthouder, maar een organisatie moet voorkomen dat er belangenverstrengeling ontstaat.",
+   "cats": [
+    "Data en AI",
+    "Ethiek"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Ruim 600 wetenschappers waarschuwen voor verplichte chatcontrole",
@@ -1639,28 +1661,6 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Kabinet wil strengere Europese regels voor datacenters",
-   "link": "https://ibestuur.nl/data-en-ai/techniek/kabinet-wil-strengere-europese-regels-voor-datacenters",
-   "date": "2026-10-21T09:02:16.000Z",
-   "desc": "Het kabinet staat positief tegenover voorstel om datacenters te verplichten uitgebreider te rapporteren over hun energie- en watergebruik.",
-   "cats": [
-    "Data en AI",
-    "Techniek"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "AI schrijft mee aan speeches van tientallen Kamerleden",
-   "link": "https://ibestuur.nl/data-en-ai/toepassingen/ai-schrijft-mee-aan-speeches-van-tientallen-kamerleden",
-   "date": "2026-10-21T07:55:24.000Z",
-   "desc": "Tijdens commissiedebatten bestaat soms meer dan de helft van de voorbereide spreekteksten grotendeels uit AI-gegenereerde tekst.",
-   "cats": [
-    "Data en AI",
-    "Toepassingen"
-   ]
-  },
-  {
    "source": "Digitale Overheid",
    "title": "“Elke partij had een taak en toch ging het niet goed”",
    "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/elke-partij-had-een-taak-en-toch-ging-het-niet-goed/",
@@ -2092,17 +2092,6 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Nepaccounts Nederlandse verkiezingen duiken op bij buitenlandse stembusgangen",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/x-nepaccounts-verkiezingen-duiken-over-de-grens-op",
-   "date": "2026-11-17T16:00:00.000Z",
-   "desc": "Tijdens de Nederlandse Tweede Kamerverkiezingen van oktober 2025 ontdekten RTL Nieuws en onderzoeksbureau Trollrensics meer dan 550 nepaccounts op X. Minstens 225 daarvan waren te herleiden tot Nigeria. Gezamenlijk verspreidden de accounts ruim 23.000 berichten die radicaal-rechtse partijen versterkten.",
-   "cats": [
-    "digitaal",
-    "ethiek"
-   ]
-  },
-  {
    "source": "Gemeente.nu",
    "title": "Rli: natuurbeleid uit impasse helpen",
    "link": "https://www.gemeente.nu/ruimte-milieu/rli-natuurbeleid-uit-impasse-helpen/",
@@ -2230,84 +2219,32 @@
   },
   {
    "source": "Computable",
-   "title": "Fundament gelegd onder soevereine overheidscloud",
-   "link": "https://www.computable.nl/2026/12/02/fundament-gelegd-onder-soevereine-overheidscloud/",
-   "date": "2026-12-02T15:30:00.000Z",
-   "desc": "Het Nederlandse initiatief om een eigen, soevereine overheidscloud te bouwen, komt op gang en ontmoet de eerste, bemoedigende resultaten. Voor de Werkende Overheidscloud Fundament, een eigen, open en beheersbare cloudbasis, is een proof of concept ontwikkeld.",
+   "title": "Kort: Icecat sleept OpenAI voor de rechter, ruim 7 miljoen voor InSpace (en meer)",
+   "link": "https://www.computable.nl/2026/12/03/kort-icecat-sleept-openai-voor-de-rechter-ruim-7-miljoen-voor-inspace-en-meer/",
+   "date": "2026-12-03T11:00:00.000Z",
+   "desc": "In dit nieuwsoverzicht: Icecat pakt OpenAI aan, nieuwe cyberincidenten gemeld, ontheffing voor datacenter Aalsmeer, Homerun haalt banden aan met Jobtoolz en InSpace haalt 7,5 miljoen op.",
    "cats": [
-    "Cloud & Infrastructure",
-    "Overheid",
-    "Soevereiniteit",
-    "AWS",
-    "Azure",
-    "Google Cloud",
-    "Opensource",
-    "soevereiniteit"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Rekenkamer: overheid verliest grip op eigen registers",
-   "link": "https://www.computable.nl/2026/12/02/rekenkamer-overheid-verliest-grip-op-eigen-registers/",
-   "date": "2026-12-02T14:15:10.000Z",
-   "desc": "Overheidsregisters zijn onvoldoende weerbaar tegen verstoringen en misbruik. Burgers en bedrijven kunnen er op dit moment niet op vertrouwen dat hun (persoons)gegevens bij de overheid veilig zijn. Die verontrustende conclusie trekt de Algemene Rekenkamer in een vandaag verschenen rapport.",
-   "cats": [
-    "Overheid",
-    "Basisregistraties",
-    "BRP"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "VS openen aanval op Europese cloudwet",
-   "link": "https://www.computable.nl/2026/12/02/vs-openen-aanval-op-europese-cloudwet/",
-   "date": "2026-12-02T13:00:00.000Z",
-   "desc": "De Amerikaanse regering gaat de Europese Unie stevig onder druk zetten om de Europese Cloud and AI Development Act (Cada) van tafel te krijgen. Minister Marco Rubio (Buitenlandse Zaken) heeft de Amerikaanse diplomaten opdracht gegeven verzet te organiseren tegen de Europese cloudregelgeving.",
-   "cats": [
-    "Cloud & Infrastructure",
-    "Overheid",
-    "Soevereiniteit",
-    "Cada",
-    "cloud act",
-    "EU"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Post Office verlengt omstreden Horizon-contract met Fujitsu",
-   "link": "https://www.computable.nl/2026/12/02/post-office-verlengt-omstreden-horizon-contract-met-fujitsu/",
-   "date": "2026-12-02T06:15:00.000Z",
-   "desc": "De Britse Post Office verlengt zijn contract met Fujitsu voor het controversiële Horizon-systeem tot september 2027. De overeenkomst zou oorspronkelijk in maart 2027 aflopen, maar krijgt een beperkte verlenging om de overdracht van het systeem aan Accenture mogelijk te maken.",
-   "cats": [
-    "IT Strategy & Governance",
+    "Data & AI",
     "Business Applications",
-    "Carrière",
-    "IT Industry news",
-    "Overheid",
-    "Software & Development",
-    "ethiek",
-    "migratie",
-    "Rechtszaak"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Bert Hubert: NS zit met Microsoft-cloud op het verkeerde spoor",
-   "link": "https://www.computable.nl/2026/12/02/bert-hubert-ns-zit-met-microsoft-cloud-op-het-verkeerde-spoor/",
-   "date": "2026-12-02T06:00:00.000Z",
-   "desc": "De keuze van de NS om applicaties naar Microsoft Azure te brengen, stuit op kritiek van internetdeskundige en techcommentator Bert Hubert. Volgens hem verschuilt de spoorvervoerder zich te gemakkelijk achter het argument dat er geen Europees alternatief bestaat.",
-   "cats": [
     "Cloud & Infrastructure",
-    "Azure",
-    "Data Privacy",
-    "NIS2",
+    "Data Analytics",
+    "Datacenter & Infrastructure",
+    "Insights & BI",
+    "IT Industry news",
+    "IT Strategy & Governance",
     "Overheid",
-    "Public Cloud",
-    "Regulatory Compliance",
     "Security & Risk",
-    "cloud",
-    "cloud act",
-    "soevereiniteit"
+    "Software & Development",
+    "ChatGPT",
+    "Datacenter",
+    "Hack",
+    "HR-software",
+    "Investering",
+    "Kort",
+    "Phishing",
+    "Rechtszaak",
+    "SEO",
+    "startup"
    ]
   },
   {
@@ -2485,6 +2422,22 @@
     "Maatschappij",
     "Overheid"
    ]
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in Android-componenten: update zo snel mogelijk",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-android-componenten-update-zo-snel-mogelijk",
+   "date": "2026-12-03T14:25:19.000Z",
+   "desc": "Google heeft meerdere kwetsbaarheden ontdekt in diverse onderdelen van Android, zoals UriGrantsManagerService en WifiServiceImpl. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare beveiligingsupdates van Google zo snel mogelijk te installeren.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Ga aan de slag met de migratie naar post-quantumcryptografie",
+   "link": "https://www.ncsc.nl/nieuws/ga-aan-de-slag-met-de-migratie-naar-post-quantumcryptografie",
+   "date": "2026-12-03T14:04:44.000Z",
+   "desc": "De Amerikaanse inlichtingendienst NSA roept organisaties op om sneller te migreren naar post-quantumcryptografie. Ontwikkelingen op het gebied van AI verkorten mogelijk de duur waarmee bestaande beveiligingsmethoden in de toekomst kwetsbaar kunnen worden. Het Nationaal Cyber Security Centrum (NCSC) en het programma Quantumveilige Cryptografie NL (QvC-NL) roepen organisaties op om zich voor te bere",
+   "cats": []
   },
   {
    "source": "NCSC",
