@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:18:01.920Z",
+ "updated": "2026-12-04T16:43:45.978Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,17 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "NCSC roept op om te migreren naar post-quantumcryptografie vanwege AI",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/ncsc-roept-op-om-te-migreren-naar-post-quantumcryptografie",
+   "date": "2026-12-04T09:53:12.000Z",
+   "desc": "Een halve dag eerder deed de Amerikaanse inlichtingendienst NSA een soortgelijk oproep.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "‘Investeren met publiek geld vraagt om voorspelbaar rendement’",
@@ -1650,17 +1661,6 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Denemarken stopt stilzwijgend met alternatief voor Microsoft Office",
-   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/denemarken-stopt-stilzwijgend-alternatief-voor-microsoft",
-   "date": "2026-10-21T11:00:00.000Z",
-   "desc": "Een evaluatie van de proef met opensourcesoftware blijft uit, waardoor onduidelijk is waarom het project strandde.",
-   "cats": [
-    "Overheid in Transitie",
-    "Politiek en beleid"
-   ]
-  },
-  {
    "source": "Digitale Overheid",
    "title": "“Elke partij had een taak en toch ging het niet goed”",
    "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/elke-partij-had-een-taak-en-toch-ging-het-niet-goed/",
@@ -1814,6 +1814,61 @@
     "samenwerking",
     "Secure Multi-Party Computation",
     "verantwoordelijk"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Interregionale samenwerking moet Nederland hightech hotspot maken",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/interregionale-samenwerking-maakt-nederland-hightechhotspot",
+   "date": "2026-12-04T14:00:00.000Z",
+   "desc": "Eindhoven en Amsterdam nemen als techregio’s een toppositie in Europa in. Toch is er veel winst te behalen als ze meer zouden samenwerken. De overheid kan veel doen om daarbij te helpen. ‘Nederland is te klein om als regio’s met elkaar te concurreren.’ Daarbij is ook een rol weggelegd voor Almere.",
+   "cats": [
+    "digitaal",
+    "autonomie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Gemeenten ontwikkelen AI-tool tegen ingewikkelde overheidstaal",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeenten-ontwikkelen-ai-tool-tegen-overheidstaal",
+   "date": "2026-12-04T12:00:00.000Z",
+   "desc": "Vier gemeenten en twee provincies hebben samen met onderzoekers van drie hogescholen een AI-toepassing ontwikkeld die ambtenaren moet helpen bij het schrijven van begrijpelijke teksten. Opvallend aan de schrijfassistent is dat deze niet alleen suggesties doet voor betere formuleringen, maar ambtenaren ook inzicht geeft in wat hun teksten ingewikkeld maakt.",
+   "cats": [
+    "digitaal",
+    "kunstmatige intelligentie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "NCSC roept op om te migreren naar post-quantumcryptografie vanwege AI",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/ncsc-roept-op-om-te-migreren-naar-post-quantumcryptografie",
+   "date": "2026-12-04T11:00:00.000Z",
+   "desc": "In navolging van de Amerikaanse inlichtingendienst NSA roept het Nationaal Cyber Security Centrum (NCSC) organisaties op de versleuteling van digitale systemen te verbeteren. Ontwikkelingen op het gebied van AI verkorten volgens het NCSC mogelijk de duur waarmee bestaande beveiligingsmethoden in de toekomst kwetsbaar kunnen worden.",
+   "cats": [
+    "digitaal",
+    "cyberveiligheid"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Gemeentepassen voor minima getroffen door cyberaanval",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeentepassen-voor-minima-getroffen-door-cyberaanval",
+   "date": "2026-12-04T09:59:00.000Z",
+   "desc": "De cyberaanval bij Intersolve, een bedrijf dat systemen bouwt achter cadeaukaarten en loyaliteitsprogramma's, heeft ook een storing veroorzaakt bij tal van gemeentepassen voor minima. Doordat het bedrijf zijn platform preventief buiten werking stelde, werkten de kortings- en gemeentepassen in onder meer Rotterdam, Amsterdam, Utrecht, Leiden en Groningen donderdag niet.",
+   "cats": [
+    "digitaal",
+    "cyberveiligheid"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Gemeenten moeten zichzelf opnieuw uitvinden om digitaal onafhankelijk te worden",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/hoe-gemeenten-hun-digitale-macht-kunnen-terugwinnen",
+   "date": "2026-12-04T09:00:00.000Z",
+   "desc": "Geopolitieke ontwikkelingen hebben digitalisering tot een strategisch vraagstuk voor gemeenten gemaakt. De omslag naar meer digitale autonomie vraagt echter veel meer dan het vervangen van Amerikaanse technologie. Gemeenten moeten anders inkopen, leveranciers hun dienstverlening aanpassen en de overheid leren investeren in alternatieven.",
+   "cats": [
+    "digitaal",
+    "autonomie"
    ]
   },
   {
@@ -2070,25 +2125,30 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Datacenters verbruikten vorig jaar 5 procent Nederlandse stroom",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/datacenters-verbruikten-in-2025-5-procent-nederlandse-stroom",
-   "date": "2026-11-18T09:13:45.000Z",
-   "desc": "Datacenters verbruikten vorig jaar 5 procent van alle elektriciteit in Nederland, tegenover 4,6 procent een jaar eerder. In totaal ging het om ruim 5600 gigawattuur. Nederland heeft daarmee na Ierland het hoogste aandeel elektriciteitsverbruik door datacenters binnen de Europese Unie, meldt het Centraal Bureau voor de Statistiek (CBS).",
+   "source": "Gemeente.nu",
+   "title": "Overheidsaansprakelijkheid",
+   "link": "https://www.gemeente.nu/agenda/overheidsaansprakelijkheid-3/",
+   "date": "2026-12-04T13:58:57.000Z",
+   "desc": "De overheid wordt steeds vaker aansprakelijk gesteld voor schade die het gevolg is van haar handelen. Dit handelen heeft allerlei verschillende verschijningsvormen, zoals onrechtmatige besluitvorming, onjuiste informatieverstrekking of het niet nakomen van toezeggingen. Ook het nalaten om handhavend op te treden tegen overtredingen of het nalaten om een weg deugdelijk te onderhouden, kan bijvoorbe",
    "cats": [
-    "digitaal",
-    "duurzaamheid"
+    "Aansprakelijkheid",
+    "Agenda",
+    "Bestuurs(proces)recht",
+    "Overheid Bestuur",
+    "Overheid Ruimte & milieu",
+    "schade en verzekering"
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "In Doesburg neemt AI de telefoon op",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/in-doesburg-neemt-ai-de-telefoon-op",
-   "date": "2026-11-18T08:00:00.000Z",
-   "desc": "Wie de gemeente Doesburg belt, krijgt Iris aan de telefoon: een AI-agent. Kunstmatige intelligentie helpt de Gelderse gemeente om de werkdruk bij de receptie te verlagen en om inwoners beter van dienst te zijn.",
+   "source": "Gemeente.nu",
+   "title": "Kabinet houdt strafrecht bij schoolverzuim voorlopig in stand",
+   "link": "https://www.gemeente.nu/sociaal/onderwijs/kabinet-houdt-strafrecht-bij-schoolverzuim-voorlopig-in-stand/",
+   "date": "2026-12-04T08:42:26.000Z",
+   "desc": "Het kabinet wil de strafrechtelijke vervolging van jongeren wegens schoolverzuim zoveel mogelijk terugdringen, maar ziet vooralsnog onvoldoende mogelijkheden om het strafrecht volledig los te laten. De nadruk komt meer te liggen op preventie, vroegtijdige hulpverlening en een uniforme aanpak door gemeenten.",
    "cats": [
-    "digitaal",
-    "kunstmatige intelligentie"
+    "Onderwijs",
+    "Leerplicht",
+    "schoolverzuim"
    ]
   },
   {
@@ -2193,28 +2253,54 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Meer ondersteuning nodig om mantelzorg vol te houden",
-   "link": "https://www.gemeente.nu/sociaal/meer-ondersteuning-nodig-om-mantelzorg-vol-te-houden/",
-   "date": "2026-11-30T14:54:07.000Z",
-   "desc": "Het kabinet wil de ondersteuning van mantelzorgers verbeteren, de combinatie van werk en mantelzorg vergemakkelijken en de samenwerking tussen mantelzorgers en zorgprofessionals versterken. Ook wordt onderzoek gedaan naar uitbreiding van betaald zorgverlof en gerichte ondersteuning van mensen die langdurig en intensief mantelzorg verlenen. Dat schrijft minister Sterk van Langdurige Zorg, Jeugd en ",
+   "source": "Computable",
+   "title": "Van hulp tot hallucinatie: dit zijn de kansen en risico’s van chatbots",
+   "link": "https://www.computable.nl/2026/12/04/van-hulp-tot-hallucinatie-dit-zijn-de-kansen-en-risicos-van-chatbots/",
+   "date": "2026-12-04T16:00:00.000Z",
+   "desc": "Van een besparing van tachtig procent op klantenservicepersoneel tot slechts tien procent van de gesprekken waarin een gemeentechatbot het juiste antwoord geeft. De kansen en risico’s van chatbots zijn enorm.",
    "cats": [
-    "Sociaal",
-    "mantelzorg",
-    "Wmo",
-    "zorgprofessionals"
+    "Data & AI",
+    "AI & Automation",
+    "AI Governance",
+    "Artificial Intelligence",
+    "Data & AI Governance",
+    "Data Quality",
+    "Generative AI",
+    "Overheid",
+    "chatbot"
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Meer aandacht voor valpreventie, maar resultaten blijven achter",
-   "link": "https://www.gemeente.nu/sociaal/meer-aandacht-voor-valpreventie-maar-resultaten-blijven-achter/",
-   "date": "2026-11-30T10:36:32.000Z",
-   "desc": "Steeds meer gemeenten zetten zich in voor valpreventie bij ouderen. In 2025 besteedden 318 van de 342 gemeenten hier aandacht aan. Ook worden meer ouderen met een verhoogd valrisico opgespoord en volgden ruim 27.000 ouderen een valpreventiecursus. Toch is nog geen afvlakking zichtbaar in het aantal bezoeken aan de spoedeisende hulp en ziekenhuisopnames als gevolg van valongevallen.",
+   "source": "Computable",
+   "title": "Kort: PostNL zet ai in voor extra pakketautomaten, drone verbindt ziekenhuizen over landsgrenzen (en meer)",
+   "link": "https://www.computable.nl/2026/12/04/kort-postnl-zet-ai-in-voor-extra-pakketautomaten-drone-verbindt-ziekenhuizen-over-landsgrenzen-en-meer/",
+   "date": "2026-12-04T11:30:00.000Z",
+   "desc": "PostNL voorspelt met ai waar 5.600 nieuwe pakketautomaten nodig zijn, Isaca dicht kloof tussen cybersecuritykennis en praktijk, app vergelijkt tank- en laadprijzen inclusief omrijkosten, en Yorizon breidt werkplekonderzoek uit via Coppa Group.",
    "cats": [
-    "Sociaal",
-    "ouderen",
-    "valpreventie"
+    "Logistiek",
+    "Application Architecture",
+    "Onderwijs",
+    "Overheid",
+    "Security & Risk",
+    "Zorg",
+    "Drone",
+    "Kort"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Elon Musk wappert bij ASML met lange bestellijst",
+   "link": "https://www.computable.nl/2026/12/04/elon-musk-wappert-bij-asml-met-lange-bestellijst/",
+   "date": "2026-12-04T10:16:13.000Z",
+   "desc": "Elon Musk heeft bij ASML aangeklopt met een order van enkele tientallen miljarden dollars voor de levering van honderd EUV-systemen voor de vervaardiging van chips. Die zouden tussen komend jaar en 2030 moeten worden afgeleverd.",
+   "cats": [
+    "Overheid",
+    "AI & Automation",
+    "Cloud & Infrastructure",
+    "Data & AI",
+    "Datacenter & Infrastructure",
+    "Chips",
+    "Datacenter"
    ]
   },
   {
@@ -2422,6 +2508,14 @@
     "Maatschappij",
     "Overheid"
    ]
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in Zimbra Collaboration Suite, update snel",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-zimbra-collaboration-suite-update-snel",
+   "date": "2026-12-04T13:46:10.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Zimbra Collaboration Suite, specifiek in versies 10.1.0 tot en met 10.1.21. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om de risicos te beperken.",
+   "cats": []
   },
   {
    "source": "NCSC",
