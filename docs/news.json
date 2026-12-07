@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:41:04.296Z",
+ "updated": "2026-12-07T16:44:43.345Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,72 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Organisaties eisen stop opslag Palestijnse data bij Microsoft in Nederland",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/organisaties-eisen-stop-opslag-palestijnse-data-in-nederland",
+   "date": "2026-12-07T15:25:45.000Z",
+   "desc": "De Israëlische app Al Munasseq verzamelt meer gegevens dan nodig en deelt die met Israëlische inlichtingendiensten.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Talent behouden is de kern van digitale slagkracht",
+   "link": "https://ibestuur.nl/overheid-in-transitie/management-en-bedrijfsvoering/talent-behouden-is-de-kern-van-digitale-slagkracht",
+   "date": "2026-12-07T13:47:58.000Z",
+   "desc": "Voorkom dat Slagvaardige Overheid leidt tot uitstroom van IT-kennis. Investeren in scholing loont.",
+   "cats": [
+    "Overheid in Transitie",
+    "Management en bedrijfsvoering"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "‘Tweedeling dreigt in samenleving door AI’",
+   "link": "https://ibestuur.nl/data-en-ai/ethiek/tweedeling-dreigt-in-samenleving-door-ai",
+   "date": "2026-12-07T10:35:42.000Z",
+   "desc": "De Autoriteit Persoonsgegevens slaat alarm over de snelheid van de AI-ontwikkelingen.",
+   "cats": [
+    "Data en AI",
+    "Ethiek"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Nieuwe uitzendwet dreigt ICT-bedrijven weg te jagen bij overheid",
+   "link": "https://ibestuur.nl/markt-en-overheid/arbeidsmarkt/nieuwe-uitzendwet-dreigt-ict-bedrijven-weg-te-jagen",
+   "date": "2026-12-07T10:28:47.000Z",
+   "desc": "Een wet die malafide uitzendbureaus van de arbeidsmarkt moet weren dreigt ook de inzet van ICT-specialisten bij de overheid te bemoeilijken.",
+   "cats": [
+    "Markt en Overheid",
+    "Arbeidsmarkt"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Van gluurbril naar hulpbril",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/van-gluurbril-naar-hulpbril",
+   "date": "2026-12-07T10:13:12.000Z",
+   "desc": "Hoe zorgen we ervoor dat mensen met vertrouwen gebruik kunnen maken van alle digitale innovaties die de wereld ons biedt?",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Rijkswaterstaat terug naar oude software na problemen met nieuw ICT-systeem",
+   "link": "https://ibestuur.nl/markt-en-overheid/ict-projecten/rijkswaterstaat-door-problemen-terug-naar-oude-software",
+   "date": "2026-12-07T09:45:12.000Z",
+   "desc": "Het nieuwe verkeersmanagementsysteem van Rijkswaterstaat sluit onvoldoende aan op de dagelijkse werkzaamheden van verkeersleiders.",
+   "cats": [
+    "Markt en Overheid",
+    "ICT-projecten"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "NCSC roept op om te migreren naar post-quantumcryptografie vanwege AI",
@@ -1595,69 +1661,29 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Cynthia Liem: ‘AI is een vaag containerbegrip’",
-   "link": "https://ibestuur.nl/data-en-ai/ethiek/cynthia-liem-ai-is-een-vaag-containerbegrip",
-   "date": "2026-10-24T04:00:00.000Z",
-   "desc": "Cynthia Liem, lector Responsible Digital Society bij Hogeschool Inholland, pleit voor een beter AI-bewustzijn onder overheden.",
+   "source": "Digitale Overheid",
+   "title": "Nieuwe app helpt vergroten digitale autonomie",
+   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-vergroten-digitale-autonomie/",
+   "date": "2026-12-07T13:39:08.000Z",
+   "desc": "Plannen om nieuwe IT-producten aanschaffen? De gratis Soeverein-app helpt overheidsorganisaties om bewuste keuzes te maken op het gebied van digitale autonomie.",
    "cats": [
-    "Data en AI",
-    "Ethiek"
+    "Nieuws",
+    "app",
+    "digitale autonomie",
+    "digitale soevereiniteit"
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Defensie gunt soevereine cloud aan SAP, maar Amerikaanse invloed blijft punt van zorg",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/defensie-gunt-soevereine-cloud-aan-sap",
-   "date": "2026-10-23T10:15:10.000Z",
-   "desc": "Defensie wil met een Nederlandse cloudomgeving minder afhankelijk worden. Volgens experts blijft Amerikaanse inmenging mogelijk.",
+   "source": "Digitale Overheid",
+   "title": "AI en publieke dienstverlening: 3 inzichten",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/ai-en-publieke-dienstverlening-3-inzichten/",
+   "date": "2026-12-07T07:42:59.000Z",
+   "desc": "Steeds meer burgers en ondernemers gebruiken AI in hun contact met de overheid. Nieuw onderzoek brengt de kansen en aandachtspunten voor dienstverleners in beeld.",
    "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Tientallen gemeentelijke websites nog kwetsbaar na groot PHP-lek",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/tientallen-gemeentelijke-websites-nog-kwetsbaar",
-   "date": "2026-10-23T09:28:02.000Z",
-   "desc": "Onderzoek van BNR wijst uit dat meer dan vijftig gemeentelijke websites mogelijk nog kwetsbaar zijn. De VNG benadrukt de urgentie.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Wappie",
-   "link": "https://ibestuur.nl/data-en-ai/ethiek/wappie",
-   "date": "2026-10-22T10:00:00.000Z",
-   "desc": "Een schoolvader noemde mij ‘wappie’ toen ik voorstelde Signal te gaan gebruiken als communicatiekanaal voor de ouders.",
-   "cats": [
-    "Data en AI",
-    "Ethiek"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "NCSC ziet nog geen misbruik van PHP-lekken, experts vrezen maandenlange gevolgen",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/ncsc-ziet-nog-geen-misbruik-van-php-lekken",
-   "date": "2026-10-22T07:39:25.000Z",
-   "desc": "De beveiligingsupdates zijn beschikbaar en websites komen weer online, maar volgens cyberexperts is het gevaar voorlopig niet geweken.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Overheidswebsites na urenlange uitval weer bereikbaar",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/overheidswebsites-na-urenlange-uitval-weer-bereikbaar",
-   "date": "2026-10-22T07:10:51.000Z",
-   "desc": "Veel overheidswebsites gingen woensdag uit voorzorg offline vanwege kritieke kwetsbaarheden in PHP. Na enkele uren waren ze weer bereikbaar.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
+    "Achtergrond",
+    "achtergrond",
+    "AI (Artificial Intelligence)",
+    "Dienstverlening"
    ]
   },
   {
@@ -1781,39 +1807,58 @@
    ]
   },
   {
-   "source": "Digitale Overheid",
-   "title": "Dienstverlening dichtbij: 4 lessen uit Brugge",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/dienstverlening-dichtbij-4-lessen-uit-brugge/",
-   "date": "2026-11-20T12:04:09.000Z",
-   "desc": "Vlaamse stad Brugge is voorloper in overheidsbrede dienstverlening dichtbij de inwoner. Ze was één van de pioniers in de ontwikkeling van het Draagbaar Loket.",
+   "source": "Binnenlands Bestuur",
+   "title": "‘Tweedeling dreigt in samenleving door AI’",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/tweedeling-dreigt-in-samenleving-door-ai",
+   "date": "2026-12-07T10:27:06.000Z",
+   "desc": "De ontwikkeling en het gebruik van AI gaan sneller dan verwacht. Dat kan leiden tot een nieuwe tweedeling in de samenleving, schrijft de Autoriteit Persoonsgegevens (AP) in een maandag verschenen rapportage. De AP maant het kabinet tot spoed met het inrichten het toezicht op de AI-verordening in Nederland.",
    "cats": [
-    "Achtergrond",
-    "Brugge",
-    "Dienstverlening",
-    "Loketfunctie",
-    "Loketten",
-    "nieuwsbrief-20-2026",
-    "overheidsbrede dienstverlening"
+    "digitaal",
+    "kunstmatige intelligentie"
    ]
   },
   {
-   "source": "Digitale Overheid",
-   "title": "Nieuwe techniek voor veiliger dataonderzoek",
-   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-techniek-voor-veiliger-dataonderzoek/",
-   "date": "2026-11-18T12:15:05.000Z",
-   "desc": "Het CBS, RIVM en Roseman Labs testten een methode om versleutelde gegevens te analyseren. De pilot laat zien hoe organisaties veilig kunnen samenwerken met data.",
+   "source": "Binnenlands Bestuur",
+   "title": "Valkenburg aan de Geul onderzoekt digitaal autonome werkplek",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/valkenburg-aan-de-geul-onderzoekt-digitaal-autonome-werkplek",
+   "date": "2026-12-07T08:00:00.000Z",
+   "desc": "De gemeente Valkenburg aan de Geul doet met een aantal partners onderzoek naar een volledig soevereine werkomgeving, waarin opslag, samenwerking en AI binnen de eigen omgeving blijven. ‘De behoefte aan meer digitale onafhankelijkheid is schreeuwend groot.’",
    "cats": [
-    "Nieuws",
-    "CBS",
-    "data",
-    "data delen",
-    "MPC",
-    "nieuwsbrief-20-2026",
-    "privacybescherming",
-    "RIVM",
-    "samenwerking",
-    "Secure Multi-Party Computation",
-    "verantwoordelijk"
+    "digitaal",
+    "autonomie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Hoe vast zitten we aan Big Tech? Overheden meten hun digitale onafhankelijkheid",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/overheden-meten-hun-digitale-onafhankelijkheid",
+   "date": "2026-12-07T07:45:00.000Z",
+   "desc": "Volwassenheidsmodel, soevereiniteitsscan, stappenplan digitale autonomie, SEAL, Safari, Gartner. Er zijn veel tools op de markt voor het meten van digitale onafhankelijkheid. De vier tools hieronder hebben één ding gemeen. Ze geven handvatten om onderbouwd een gesprek te voeren over vervolgstappen.",
+   "cats": [
+    "digitaal",
+    "cyberveiligheid"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Gaat het om gebrek aan autonomie of om een leiderschapsfout?",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/gaat-het-om-gebrek-aan-autonomie-of-om-een-leiderschapsfout",
+   "date": "2026-12-07T05:00:00.000Z",
+   "desc": "Er is weinig zo in zwang als digitale autonomie. Gelukkig maar. Maar ook rijkelijk laat. Volgens mij is het geen datavraagstuk. Het is een leiderschapsvraagstuk waarbij hele stomme fouten zijn gemaakt. Laten we die fouten niet meer maken.",
+   "cats": [
+    "digitaal",
+    "autonomie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Essay: Blijven hangen in het heden",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/essay-blijven-hangen-in-het-heden",
+   "date": "2026-12-06T09:00:00.000Z",
+   "desc": "Gemeenten en provincies benaderen de digitale transformatie vaak vanuit ‘het nu’. De werkwijzen, regels en systemen van overheden zijn immers gevormd door eerdere maatschappelijke keuzes, wetgeving en publieke waarden. Maar wie zich vooral richt op het verbeteren van de bestaande organisatie, loopt het risico belangrijke ontwikkelingen over het hoofd te zien en kansen te missen, betoogt lector Anj",
+   "cats": [
+    "digitaal",
+    "ethiek"
    ]
   },
   {
@@ -2114,14 +2159,42 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Gegevens duizend inwoners Dordrecht jarenlang onwettig gedeeld",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/gegevens-1000-inwoners-dordrecht-jarenlang-onwettig-gedeeld",
-   "date": "2026-11-18T13:00:00.000Z",
-   "desc": "De gemeente Dordrecht heeft de persoonsgegevens van ruim duizend inwoners niet goed gedeeld, beschermd en bewaard. Om overlast aan te pakken werden gegevens van mensen die dit veroorzaakten door de gemeente tussen 2018 en 2025 gedeeld met partners. Uit onderzoek blijkt nu dat die gegevens niet zorgvuldig zijn verwerkt, meldt de Zuid-Hollandse gemeente in een persbericht.",
+   "source": "Gemeente.nu",
+   "title": "Minister Van Weel wil bestaande controles op subsidies beter benutten",
+   "link": "https://www.gemeente.nu/bedrijfsvoering/minister-van-weel-wil-bestaande-controles-op-subsidies-beter-benutten/",
+   "date": "2026-12-07T12:02:34.000Z",
+   "desc": "Minister Van Weel wil samen met gemeenten bekijken hoe bestaande controlemogelijkheden bij subsidieverlening nog beter kunnen worden ingezet. Zowel binnen Preventie met Gezag als andere programma’s. Dat blijkt uit de beantwoording van Kamervragen over de mogelijke betrokkenheid van het Amsterdamse jongerenwerk bij een witwasconstructie. De minister vindt het volstrekt onacceptabel dat criminelen p",
    "cats": [
-    "digitaal",
-    "privacy"
+    "Bedrijfsvoering",
+    "Amsterdam",
+    "bibob",
+    "jongerenwerk",
+    "subsidiegeld"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Sportdeelname in gemeenten sterk bepaald door samenstelling bevolking",
+   "link": "https://www.gemeente.nu/sociaal/sport/sportdeelname-in-gemeenten-sterk-bepaald-door-samenstelling-bevolking/",
+   "date": "2026-12-07T08:45:23.000Z",
+   "desc": "In de meeste gemeenten sport tussen de 45 en 65 procent van de volwassenen wekelijks. Verschillen tussen gemeenten hangen vooral samen met de samenstelling van de bevolking naar opleiding: hoe meer hoger opgeleiden, hoe hoger de sportdeelname. Ook de samenstelling naar inkomen, leeftijd en beperking is van invloed op de sportdeelname. Dat blijkt uit een ... lees verder",
+   "cats": [
+    "Sport",
+    "bewegen",
+    "sportbeleid"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Nieuwe bevoegdheden voor online informatievergaring bij rellen",
+   "link": "https://www.gemeente.nu/veiligheid/nieuwe-bevoegdheden-voor-online-informatievergaring-bij-rellen/",
+   "date": "2026-12-07T07:08:29.000Z",
+   "desc": "Het kabinet heeft het wetsvoorstel Wet gegevensvergaring openbare orde naar de Tweede Kamer gestuurd. Het wetsvoorstel maakt het mogelijk voor de politie om onder gezag van de burgemeester online informatie te verzamelen bij ernstige verstoringen van de openbare orde of aanwijzingen daarvoor.",
+   "cats": [
+    "Veiligheid",
+    "handhaving",
+    "ordeverstoring",
+    "rellen"
    ]
   },
   {
@@ -2216,40 +2289,53 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Uitvoering inkomensondersteuning kost jaarlijks € 2,4 miljard",
-   "link": "https://www.gemeente.nu/sociaal/uitvoering-inkomensondersteuning-kost-jaarlijks-e-24-miljard/",
-   "date": "2026-12-01T06:51:54.000Z",
-   "desc": "De uitvoering van de Nederlandse inkomensondersteuning kost naar schatting € 2,4 miljard per jaar en vraagt een personele inzet van ongeveer 25.000 fte. Bij gemeenten werkt er ongeveer 5.600 fte aan inkomensondersteuning.",
+   "source": "Computable",
+   "title": "Ai dreigt ongelijkheid fors te vergroten, waarschuwt AP",
+   "link": "https://www.computable.nl/2026/12/07/ai-dreigt-ongelijkheid-fors-te-vergroten-waarschuwt-ap/",
+   "date": "2026-12-07T12:35:19.000Z",
+   "desc": "Ai versnelt bijna onbeheersbaar. De ontwikkeling gaat razendsnel. Dit biedt grote kansen voor onze economie en samenleving, maar niet iedereen kan hier evenveel van profiteren. Omdat we hier onvoldoende op zijn voorbereid, dreigt ai de bestaande ongelijkheid in rap tempo te vergroten.",
    "cats": [
-    "Sociaal",
-    "inkomensondersteuning",
-    "Participatiewet"
+    "Data & AI",
+    "AI & Automation",
+    "AI Governance",
+    "Artificial Intelligence",
+    "Data & AI Governance",
+    "Generative AI",
+    "Large Language Models",
+    "Overheid",
+    "Maatschappij"
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Mensen met lage financiële welvaart ervaren minder sociale steun",
-   "link": "https://www.gemeente.nu/sociaal/mensen-met-lage-financiele-welvaart-ervaren-minder-sociale-steun/",
-   "date": "2026-12-01T06:32:48.000Z",
-   "desc": "In 2025 zag 17 procent van de mensen weinig mogelijkheden om sociale steun uit hun directe omgeving te krijgen. Vooral praktische steun van buren krijgen is lastig, meldt het CBS op basis van nieuwe cijfers uit de Gezondheidsenquête. Veel mensen hoeven er niet bij stil te staan op hoeveel personen dicht om hen heen ze ... lees verder",
+   "source": "Computable",
+   "title": "Kort: Logius kiest Info Support voor nieuwe Berichtenbox, jongste miljardair sluit zich aan bij filantropische ai-elite (en meer)",
+   "link": "https://www.computable.nl/2026/12/07/kort-logius-kiest-info-support-voor-nieuwe-berichtenbox/",
+   "date": "2026-12-07T11:30:00.000Z",
+   "desc": "In dit nieuwsoverzicht: Beheer Berichtenbox naar Info Support, Intellicare en Horizon IT brengen Topics AI breed op de markt, hack legt stadspassen en cadeaukaarten plat, Vesta Software Group stapt in Virtuagym en Nijmeegse miljardair koppelt ai-succes aan filantropie.",
    "cats": [
-    "Sociaal",
-    "Buren",
-    "sociaal domein",
-    "sociale steun"
+    "IT Strategy & Governance",
+    "Data & AI",
+    "IT Industry news",
+    "Overheid",
+    "Security & Risk",
+    "AI",
+    "Hack",
+    "Kort",
+    "Overname",
+    "Wie gunt wat"
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit",
-   "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
-   "date": "2026-12-01T06:15:33.000Z",
-   "desc": "Het kabinet wil een inkomens- en vermogensafhankelijke eigen bijdrage invoeren voor aanvullende jeugdhulp. In het ontwerpbesluit eigen bijdrage Jeugdwet worden nadere regels gesteld over de hoogte, vaststelling en inning van de bijdrage, evenals de mogelijkheden voor vrijstelling en ontheffing.",
+   "source": "Computable",
+   "title": "'WTTA-regeldruk jaagt jonge it-bedrijven weg bij overheid'",
+   "link": "https://www.computable.nl/2026/12/07/wtta-regeldruk-jaagt-jonge-it-bedrijven-weg-bij-overheid/",
+   "date": "2026-12-07T06:00:00.000Z",
+   "desc": "NLdigital luidt de noodklok over de Wet toelating terbeschikkingstelling van arbeidskrachten (WTTA). Volgens directeur Dagmar Lens dreigt de nieuwe wet de it-sector en de bredere economie klem te zetten met onwerkbare administratieve lasten en rechtsonzekerheid.",
    "cats": [
-    "Jeugdzorg",
-    "jeugdhulp",
-    "jeugdzorg"
+    "Overheid",
+    "arbeidsmarkt",
+    "Startups",
+    "wtta"
    ]
   },
   {
@@ -2301,36 +2387,6 @@
     "Datacenter & Infrastructure",
     "Chips",
     "Datacenter"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Kort: Icecat sleept OpenAI voor de rechter, ruim 7 miljoen voor InSpace (en meer)",
-   "link": "https://www.computable.nl/2026/12/03/kort-icecat-sleept-openai-voor-de-rechter-ruim-7-miljoen-voor-inspace-en-meer/",
-   "date": "2026-12-03T11:00:00.000Z",
-   "desc": "In dit nieuwsoverzicht: Icecat pakt OpenAI aan, nieuwe cyberincidenten gemeld, ontheffing voor datacenter Aalsmeer, Homerun haalt banden aan met Jobtoolz en InSpace haalt 7,5 miljoen op.",
-   "cats": [
-    "Data & AI",
-    "Business Applications",
-    "Cloud & Infrastructure",
-    "Data Analytics",
-    "Datacenter & Infrastructure",
-    "Insights & BI",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Overheid",
-    "Security & Risk",
-    "Software & Development",
-    "ChatGPT",
-    "Datacenter",
-    "Hack",
-    "HR-software",
-    "Investering",
-    "Kort",
-    "Phishing",
-    "Rechtszaak",
-    "SEO",
-    "startup"
    ]
   },
   {
@@ -2499,15 +2555,20 @@
    ]
   },
   {
-   "source": "AG Connect",
-   "title": "Kabinet akkoord met strengere Europese regels voor datacenters rond drinkwater, rapportage en duurzaamheid",
-   "link": "https://www.agconnect.nl/maatschappij/overheid/kabinet-staat-open-voor-strengere-regels-datacenters",
-   "date": "2026-10-22T07:00:00.000Z",
-   "desc": "Het kabinet deelt de zorgen over het gebruik van hoogwaardig drinkwater voor de proceskoeling van datacenters.",
-   "cats": [
-    "Maatschappij",
-    "Overheid"
-   ]
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in TeamViewer Remote, Tensor en ONE clients, update nu",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-teamviewer-remote-tensor-en-one-clients-update-nu",
+   "date": "2026-12-07T13:50:17.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in TeamViewer Remote, Tensor en ONE clients. Deze kwetsbaarheden maken het mogelijk dat een aanvaller van buitenaf zonder inloggegevens de controle over het systeem kan krijgen. De kans op misbruik is gemiddeld, maar de mogelijke schade is groot.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in Veeam Backup & Replication, update nu",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-veeam-backup-replication-update-nu",
+   "date": "2026-12-07T11:40:26.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Veeam Backup &amp; Replication en gerelateerde producten zoals Veeam Agent voor Linux en Mac. Deze kwetsbaarheden kunnen leiden tot ernstige problemen zoals het uitvoeren van ongewenste acties met hoge rechten. De kans op misbruik wordt als middelmatig beoordeeld en de mogelijke schade als hoog.",
+   "cats": []
   },
   {
    "source": "NCSC",
