@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:44:43.345Z",
+ "updated": "2026-12-08T05:34:27.599Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -2290,6 +2290,42 @@
   },
   {
    "source": "Computable",
+   "title": "Nederlandse vuist op tafel in Washington vanwege ASML",
+   "link": "https://www.computable.nl/2026/12/07/nederlandse-vuist-op-tafel-in-washington-vanwege-asml/",
+   "date": "2026-12-07T16:44:42.000Z",
+   "desc": "Met gezwinde spoed vertrekt minister Sjoerd Sjoerdsma (Buitenlandse Handel) woensdag aanstaande naar Washington. Doel van zijn missie is het Amerikaanse Congres ervan te weerhouden het wetsvoorstel Match Act aan te nemen. Dit voorstel legt chipmachinemaker ASML nieuwe exportbeperkingen op.",
+   "cats": [
+    "Overheid",
+    "Cloud & Infrastructure",
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "China",
+    "Chips",
+    "EUV",
+    "geopolitiek",
+    "kabinet-Jetten"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "‘Microsoft moet stoppen met dataopslag Israëlische surveillance-app’",
+   "link": "https://www.computable.nl/2026/12/07/microsoft-moet-stoppen-met-dataopslag-israelische-surveillance-app/",
+   "date": "2026-12-07T15:09:31.000Z",
+   "desc": "Mensenrechtenorganisaties The Rights Forum en Ekō hebben bij de Autoriteit Persoonsgegevens (AP) een handhavingsverzoek ingediend tegen Microsoft.",
+   "cats": [
+    "Cloud & Infrastructure",
+    "Data & AI",
+    "Data & AI Governance",
+    "Data Governance",
+    "Datacenter",
+    "Datacenter & Infrastructure",
+    "Overheid",
+    "data",
+    "Privacy"
+   ]
+  },
+  {
+   "source": "Computable",
    "title": "Ai dreigt ongelijkheid fors te vergroten, waarschuwt AP",
    "link": "https://www.computable.nl/2026/12/07/ai-dreigt-ongelijkheid-fors-te-vergroten-waarschuwt-ap/",
    "date": "2026-12-07T12:35:19.000Z",
@@ -2371,22 +2407,6 @@
     "Zorg",
     "Drone",
     "Kort"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Elon Musk wappert bij ASML met lange bestellijst",
-   "link": "https://www.computable.nl/2026/12/04/elon-musk-wappert-bij-asml-met-lange-bestellijst/",
-   "date": "2026-12-04T10:16:13.000Z",
-   "desc": "Elon Musk heeft bij ASML aangeklopt met een order van enkele tientallen miljarden dollars voor de levering van honderd EUV-systemen voor de vervaardiging van chips. Die zouden tussen komend jaar en 2030 moeten worden afgeleverd.",
-   "cats": [
-    "Overheid",
-    "AI & Automation",
-    "Cloud & Infrastructure",
-    "Data & AI",
-    "Datacenter & Infrastructure",
-    "Chips",
-    "Datacenter"
    ]
   },
   {
