@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:34:27.599Z",
+ "updated": "2026-12-08T20:08:01.278Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,61 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "AI-gebruik bij contact met overheid raakt ingeburgerd",
+   "link": "https://ibestuur.nl/overheid-in-transitie/dienstverlening/ai-gebruik-bij-contact-met-overheid-raakt-ingeburgerd",
+   "date": "2026-12-08T14:08:19.000Z",
+   "desc": "Moet de overheid zelf een AI-assistent ontwikkelen? Niet per se, maar de meeste mensen zouden hem onder voorwaarden wel gebruiken.",
+   "cats": [
+    "Overheid in Transitie",
+    "Dienstverlening"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Overheid moet grenzen aan kunstmatige intimiteit beter borgen",
+   "link": "https://ibestuur.nl/data-en-ai/ethiek/grenzen-aan-kunstmatige-intimiteit-beter-borgen",
+   "date": "2026-12-08T14:02:44.000Z",
+   "desc": "Het risico bestaat dat AI-apps die vermarkt worden als sociaal, in werkelijkheid sociale verbanden juist uithollen.",
+   "cats": [
+    "Data en AI",
+    "Ethiek"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Big Tech te machtig? Geef het publiek een aandeel",
+   "link": "https://ibestuur.nl/markt-en-overheid/digitale-infrastructuur/big-tech-te-machtig-geef-het-publiek-een-aandeel",
+   "date": "2026-12-08T11:50:35.000Z",
+   "desc": "Reijer Passchier: ‘Er is een debat nodig over hoe technologie zich verhoudt tot onze democratische rechtsstaat.’",
+   "cats": [
+    "Markt en Overheid",
+    "Digitale infrastructuur"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Europa vreest afhankelijkheid van VS bij nieuwe dreiging voor encryptie",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/europa-vreest-afhankelijkheid-van-vs-bij-encryptiedreiging",
+   "date": "2026-12-08T10:07:01.000Z",
+   "desc": "De NSA wil mogelijk beperkingen opleggen aan AI-onderzoek naar encryptie. Europese beveiligingsexperts vrezen afhankelijkheid van de VS.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Brussel wijst Amazon en Microsoft aan als poortwachters op de cloudmarkt",
+   "link": "https://ibestuur.nl/markt-en-overheid/digitale-infrastructuur/brussel-wijst-amazon-en-microsoft-aan-als-poortwachters",
+   "date": "2026-12-08T09:17:44.000Z",
+   "desc": "Amazon verwacht dat de aanwijzing investeringen in Europese cloudinfrastructuur ontmoedigt en de kosten voor Europese klanten opdrijft.",
+   "cats": [
+    "Markt en Overheid",
+    "Digitale infrastructuur"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Organisaties eisen stop opslag Palestijnse data bij Microsoft in Nederland",
@@ -1606,71 +1661,17 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Staatssecretaris Eric van der Burg: ‘Eerst investeren, dan kan de overheid besparen’",
-   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/eric-van-der-burg-eerst-investeren-dan-besparen",
-   "date": "2026-10-26T13:30:00.000Z",
-   "desc": "‘Tot en met 2035 moeten we 3,5 miljard euro bezuinigen én we moeten de overheid slagvaardiger maken, wat vraagt om investeringen.'",
-   "cats": [
-    "Overheid in Transitie",
-    "Politiek en beleid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Als “digitale onafhankelijkheid” niets mag kosten",
-   "link": "https://ibestuur.nl/markt-en-overheid/inkoop-en-aanbesteding/als-digitale-onafhankelijkheid-niets-mag-kosten",
-   "date": "2026-10-26T13:00:49.000Z",
-   "desc": "PHP, een open sourceoplossing waar veel overheden op leunen, krijgt van geen enkele Europese overheid noemenswaardige steun.",
-   "cats": [
-    "Markt en Overheid",
-    "Inkoop en aanbesteding"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Waag lanceert alternatief voor Amerikaanse sociale media",
-   "link": "https://ibestuur.nl/digitale-toekomst-eu/projecten/waag-lanceert-alternatief-voor-amerikaanse-sociale-media",
-   "date": "2026-10-26T12:47:13.000Z",
-   "desc": "Oso.social is niet zozeer een nieuw sociaal netwerk, maar vooral een toegangspoort tot een breder netwerk van onderling verbonden diensten.",
-   "cats": [
-    "Digitale Toekomst EU",
-    "Projecten"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Niet 35.000, maar 25.000 ambtenaren minder",
-   "link": "https://ibestuur.nl/overheid-in-transitie/management-en-bedrijfsvoering/niet-35000-maar-25000-ambtenaren-minder",
-   "date": "2026-10-26T12:38:38.000Z",
-   "desc": "Het aantal rijksambtenaren moet fors omlaag, maar in plaats van 22 procent gaat het om een 16 procent minder, al zijn er uitschieters.",
-   "cats": [
-    "Overheid in Transitie",
-    "Management en bedrijfsvoering"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Bijna helft onderzochte PHP-applicaties draait op verouderde of getroffen versie",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/tienduizenden-php-applicaties-draaien-op-getroffen-versie",
-   "date": "2026-10-26T10:03:55.000Z",
-   "desc": "De gevolgen van de PHP-lekken zijn nog onduidelijk. Volgens onderzoek draaien duizenden webapplicaties op verouderde of getroffen software.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
    "source": "Digitale Overheid",
-   "title": "Nieuwe app helpt vergroten digitale autonomie",
-   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-vergroten-digitale-autonomie/",
+   "title": "Nieuwe app helpt bij vergroten digitale autonomie",
+   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-bij-vergroten-digitale-autonomie/",
    "date": "2026-12-07T13:39:08.000Z",
-   "desc": "Plannen om nieuwe IT-producten aanschaffen? De gratis Soeverein-app helpt overheidsorganisaties om bewuste keuzes te maken op het gebied van digitale autonomie.",
+   "desc": "Plannen om nieuwe IT-producten in te kopen? De gratis Soeverein-app helpt overheidsorganisaties om bewuste keuzes te maken op het gebied van digitale autonomie.",
    "cats": [
     "Nieuws",
     "app",
     "digitale autonomie",
-    "digitale soevereiniteit"
+    "digitale soevereiniteit",
+    "nieuwsbrief-21-2026"
    ]
   },
   {
@@ -1683,7 +1684,8 @@
     "Achtergrond",
     "achtergrond",
     "AI (Artificial Intelligence)",
-    "Dienstverlening"
+    "Dienstverlening",
+    "nieuwsbrief-21-2026"
    ]
   },
   {
@@ -1697,6 +1699,7 @@
     "1 overheid",
     "Dienstverlening",
     "Digitale Dienstverlening",
+    "nieuwsbrief-21-2026",
     "overheidsbrede dienstverlening",
     "VNG"
    ]
@@ -1711,7 +1714,8 @@
     "Nieuws",
     "AI",
     "Innovatie",
-    "innovatiebudget"
+    "innovatiebudget",
+    "nieuwsbrief-21-2026"
    ]
   },
   {
@@ -1723,6 +1727,7 @@
    "cats": [
     "Nieuws",
     "Monitor",
+    "nieuwsbrief-21-2026",
     "open source",
     "provincies",
     "Zuid-Holland"
@@ -1749,7 +1754,7 @@
    "title": "Evaluatie BIO2: uitvoering grootste uitdaging",
    "link": "https://www.digitaleoverheid.nl/nieuws/evaluatie-bio2-uitvoering-grootste-uitdaging/",
    "date": "2026-11-25T08:15:19.000Z",
-   "desc": "De inhoud van de BIO2 voldoet grotendeels. De toepassing vraagt nog wel aandacht. De resultaten van de evaluatie dragen bij aan de ontwikkeling van versie 2.0.",
+   "desc": "Zo hebben organisaties vragen over de toepassing van maatregelen op basis van risico's. Resultaten van de evaluatie helpen bij de ontwikkeling van BIO-versie 2.0.",
    "cats": [
     "Nieuws",
     "AI",
@@ -1757,6 +1762,7 @@
     "cybersecurity",
     "digitale autonomie",
     "digitale weerbaarheid",
+    "nieuwsbrief-21-2026",
     "Quantumveilige cryptografie"
    ]
   },
@@ -1804,6 +1810,28 @@
     "Digitalisering Rijksinkoop",
     "nieuwsbrief-20-2026",
     "RIEA"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Europa vreest afhankelijkheid van VS bij nieuwe dreiging voor encryptie",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/europa-vreest-afhankelijkheid-van-vs-bij-encryptiedreiging",
+   "date": "2026-12-08T16:00:00.000Z",
+   "desc": "De Amerikaanse inlichtingendienst NSA heeft Google, OpenAI en Anthropic gevraagd hun AI-onderzoek naar cryptografie stil te leggen. De bedrijven hebben daar volgens Reuters nog gehoor aan gegeven. De NSA overweegt verdergaande beperkingen, nadat AI-bedrijven ontdekkingen met de Amerikaanse overheid hadden gedeeld die gevolgen hebben voor de veiligheid van een deel van de bestaande cryptografie.",
+   "cats": [
+    "digitaal",
+    "autonomie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "AI-gebruik bij contact met overheid raakt ingeburgerd",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/ai-gebruik-bij-contact-met-overheid-raakt-ingeburgerd",
+   "date": "2026-12-08T14:00:00.000Z",
+   "desc": "Het ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK) liet onderzoeken hoe inwoners en ondernemers nieuwe technologieën, waaronder AI, inzetten bij hun contacten met de overheid. Ook wilde het ministerie weten of het wenselijk en zinvol is om zelf een alternatieve AI-assistent voor burgers te ontwikkelen.",
+   "cats": [
+    "digitaal",
+    "informatiehuishouding"
    ]
   },
   {
@@ -2160,6 +2188,90 @@
   },
   {
    "source": "Gemeente.nu",
+   "title": "Overheden moeten eind 2027 actieplan digitale autonomie hebben",
+   "link": "https://www.gemeente.nu/bedrijfsvoering/digitalisering/overheden-moeten-eind-2027-actieplan-digitale-autonomie-hebben/",
+   "date": "2026-12-08T14:21:04.000Z",
+   "desc": "Het kabinet wil ongewenste digitale afhankelijkheden van de overheid verminderen, de technologische keuzevrijheid vergroten en Nederlandse en Europese digitale alternatieven stimuleren. Van overheidsorganisaties wordt verwacht dat zij uiterlijk eind 2027 een eigen actieplan digitale autonomie opstellen. Dat schrijft staatssecretaris Aerdts van Economische Zaken en Klimaat bij de aanbieding van de ",
+   "cats": [
+    "Digitalisering",
+    "digitale autonomie"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Boa’s vanaf 2027 landelijk inzetbaar tegen seksuele intimidatie",
+   "link": "https://www.gemeente.nu/veiligheid/boas-vanaf-2027-landelijk-inzetbaar-tegen-seksuele-intimidatie/",
+   "date": "2026-12-08T13:48:41.000Z",
+   "desc": "Gemeenten krijgen per 1 januari 2027 de mogelijkheid om buitengewoon opsporingsambtenaren (boa’s) in te zetten voor de handhaving van seksuele intimidatie in het openbaar. Minister Van Weel van Justitie en Veiligheid voegt hiervoor de strafbaarstelling van seksuele intimidatie toe aan domein I van de Regeling domeinlijsten boa. Gemeenten bepalen zelf of en in welke mate zij boa’s hiervoor inzetten",
+   "cats": [
+    "Veiligheid",
+    "BOA",
+    "straatintimidatie"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Borging kwaliteitseisen integriteitsonderzoek",
+   "link": "https://www.gemeente.nu/bedrijfsvoering/borging-kwaliteitseisen-integriteitsonderzoek/",
+   "date": "2026-12-08T12:45:23.000Z",
+   "desc": "Minister Heerma wil de kwaliteit van integriteitsonderzoeken naar decentrale politieke ambtsdragers verbeteren met een modelprotocol en een convenant met onderzoeksbureaus. Als deze maatregelen onvoldoende effect hebben, sluit de minister meer verplichtende maatregelen en eventueel wetgeving niet uit.",
+   "cats": [
+    "Bedrijfsvoering",
+    "integriteit",
+    "integriteitsonderzoek"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Basiscursus Subsidierecht online cursus",
+   "link": "https://www.gemeente.nu/agenda/basiscursus-subsidierecht-online-cursus-2/",
+   "date": "2026-12-08T12:17:02.000Z",
+   "desc": "Krijg grip op de juridische spelregels van subsidies Om succesvol om te gaan met het subsidierecht is het belangrijk te weten wat de grondslag is, hoe procedures werken. De docent van deze cursus neemt jou mee in de wettelijke kaders en juridische mogelijkheden die de Algemene wet bestuursrecht (Awb) biedt voor subsidies. Aandacht wordt besteed ... lees verder",
+   "cats": [
+    "Agenda",
+    "Overheid Bedrijfsvoering",
+    "Overheid Bestuur"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Driedaagse cursus staatssteunrecht",
+   "link": "https://www.gemeente.nu/agenda/driedaagse-cursus-staatssteunrecht-4/",
+   "date": "2026-12-08T12:13:32.000Z",
+   "desc": "Helemaal op de hoogte van alle ins en outs van het staatssteunrecht Staatssteun relevanter dan ooit!Oneerlijke concurrentie als gevolg van financiële steun vanuit overheden voorkomen, dat is het doel van het staatssteunrecht. Het staatssteunrecht bestaat uit bijzondere regels, die steeds belangrijker lijken te worden. Niet alleen gedurende de COVID-19 pandemie, maar ook nu is staatssteun ... lees ",
+   "cats": [
+    "Agenda",
+    "Overheid Bedrijfsvoering",
+    "Overheid Bestuur"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Een op de vijf gemeenten verlaagt parkeernormen bij nieuwbouw",
+   "link": "https://www.gemeente.nu/ruimte-milieu/wonen/een-op-de-vijf-gemeenten-verlaagt-parkeernormen-bij-nieuwbouw/",
+   "date": "2026-12-08T06:34:53.000Z",
+   "desc": "Gemeenten wijken steeds vaker af van de parkeerrichtlijnen om woningbouwprojecten financieel haalbaar te maken. Een op de vijf gemeenten neemt waar nodig genoegen met minder parkeerplaatsen bij nieuwbouw. Dit gebeurt vooral bij woningen in het betaalbare segment.",
+   "cats": [
+    "Wonen",
+    "nieuwbouw",
+    "parkeerbeleid"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Bouw chalets camping Vogelenzang niet in strijd met omgevingsplan",
+   "link": "https://www.gemeente.nu/ruimte-milieu/omgevingswet/bouw-chalets-camping-vogelenzang-niet-in-strijd-met-omgevingsplan/",
+   "date": "2026-12-08T05:20:00.000Z",
+   "desc": "Voor de bouw van nieuwe chalets op camping Vogelenzang in de gemeente Bloemendaal is volgens het voorlopige oordeel van de voorzieningenrechter van de rechtbank Noord-Holland geen omgevingsvergunning nodig. De gemeente heeft voldoende onderbouwd dat de bouw van de chalets niet in strijd is met het omgevingsplan. De provincie Noord-Holland vreest dat camping Vogelenzang wordt omgevormd ... lees ver",
+   "cats": [
+    "Omgevingswet",
+    "Bloemendaal",
+    "camping",
+    "omgevingsplan"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
    "title": "Minister Van Weel wil bestaande controles op subsidies beter benutten",
    "link": "https://www.gemeente.nu/bedrijfsvoering/minister-van-weel-wil-bestaande-controles-op-subsidies-beter-benutten/",
    "date": "2026-12-07T12:02:34.000Z",
@@ -2198,94 +2310,64 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Overheidsaansprakelijkheid",
-   "link": "https://www.gemeente.nu/agenda/overheidsaansprakelijkheid-3/",
-   "date": "2026-12-04T13:58:57.000Z",
-   "desc": "De overheid wordt steeds vaker aansprakelijk gesteld voor schade die het gevolg is van haar handelen. Dit handelen heeft allerlei verschillende verschijningsvormen, zoals onrechtmatige besluitvorming, onjuiste informatieverstrekking of het niet nakomen van toezeggingen. Ook het nalaten om handhavend op te treden tegen overtredingen of het nalaten om een weg deugdelijk te onderhouden, kan bijvoorbe",
+   "source": "Computable",
+   "title": "Amazon en Microsoft mogen dominantie in cloud niet meer uitbuiten",
+   "link": "https://www.computable.nl/2026/12/08/amazon-en-microsoft-mogen-dominantie-in-cloud-niet-meer-uitbuiten/",
+   "date": "2026-12-08T12:30:00.000Z",
+   "desc": "De Europese Commissie heeft Amazon en Microsoft, de grootste cloudaanbieders in de EU, definitief aangewezen als gatekeepers op gebied van cloud computing. Dit betekent dat beide bedrijven voor deze diensten waar veel bedrijven sterk afhankelijk van zijn, onder de wet DMA vallen.",
    "cats": [
-    "Aansprakelijkheid",
-    "Agenda",
-    "Bestuurs(proces)recht",
-    "Overheid Bestuur",
-    "Overheid Ruimte & milieu",
-    "schade en verzekering"
+    "IT Strategy & Governance",
+    "AWS",
+    "Azure",
+    "Cloud & Infrastructure",
+    "Datacenter & Infrastructure",
+    "Google Cloud",
+    "IT Industry news",
+    "Overheid",
+    "Public Cloud",
+    "Sourcing & Vendor Management",
+    "Vendor Management",
+    "Cloud",
+    "DMA",
+    "EU Data Act"
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Kabinet houdt strafrecht bij schoolverzuim voorlopig in stand",
-   "link": "https://www.gemeente.nu/sociaal/onderwijs/kabinet-houdt-strafrecht-bij-schoolverzuim-voorlopig-in-stand/",
-   "date": "2026-12-04T08:42:26.000Z",
-   "desc": "Het kabinet wil de strafrechtelijke vervolging van jongeren wegens schoolverzuim zoveel mogelijk terugdringen, maar ziet vooralsnog onvoldoende mogelijkheden om het strafrecht volledig los te laten. De nadruk komt meer te liggen op preventie, vroegtijdige hulpverlening en een uniforme aanpak door gemeenten.",
+   "source": "Computable",
+   "title": "Quantumbedrijven slaan alarm: ai en quantum, een gevaarlijk stel",
+   "link": "https://www.computable.nl/2026/12/08/quantumbedrijven-slaan-alarm-ai-en-quantum-een-gevaarlijk-stel/",
+   "date": "2026-12-08T06:15:00.000Z",
+   "desc": "Een groep Europese bedrijven, die werken aan quantumbeveiliging, waarschuwt dat de EU zijn digitale communicatie sneller moet beschermen tegen toekomstige cyberdreigingen. Ze doen dat in navolging van Amerikaanse veiligheidsdiensten zoals NSA en CISA die eveneens tot haast manen.",
    "cats": [
-    "Onderwijs",
-    "Leerplicht",
-    "schoolverzuim"
+    "Cryptography & Quantum Security",
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "Overheid",
+    "Security & Risk",
+    "Cryptografie",
+    "Quantum computing"
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Rli: natuurbeleid uit impasse helpen",
-   "link": "https://www.gemeente.nu/ruimte-milieu/rli-natuurbeleid-uit-impasse-helpen/",
-   "date": "2026-12-03T08:31:08.000Z",
-   "desc": "Nederlanders vinden natuur belangrijk, maar toch gaat het slecht met de natuur en biodiversiteit in Nederland. Dat concludeert de Raad voor de leefomgeving en infrastructuur (Rli) in de verkenning Natuur uit de impasse. De raad zoekt de uitweg niet in nieuwe regels, maar wil ruimte bieden aan positieve verhalen over wat er wel mogelijk is.",
+   "source": "Computable",
+   "title": "Navo zoekt 300 tech­me­de­wer­kers: ‘Voldoende middelen, maar geen tijd’",
+   "link": "https://www.computable.nl/2026/12/08/navo-zoekt-300-techmedewerkers-voldoende-middelen-maar-geen-tijd/",
+   "date": "2026-12-08T06:00:00.000Z",
+   "desc": "De Nato Communications Information Agency (Ncia) heeft driehonderd openstaande technische functies. De organisatie, die ongeveer 4.500 medewerkers telt, wil haar digitale capaciteiten versneld uitbreiden. ‘Met ai kunnen we de aanbestedingstrajecten mogelijk flink verkorten.’",
    "cats": [
-    "Ruimte & Milieu",
-    "natuur",
-    "natuurbehoud",
-    "praktijkvoorbeelden",
-    "samenwerking"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Extra maatregelen voor veiliger verkeer",
-   "link": "https://www.gemeente.nu/verkeer/extra-maatregelen-voor-veiliger-verkeer/",
-   "date": "2026-12-03T06:27:31.000Z",
-   "desc": "Het kabinet wil de stijgende trend van het aantal verkeersslachtoffers ombuigen naar een daling. Met een aangescherpte aanpak van de verkeersveiligheid streeft het kabinet naar 17 tot 21% minder verkeersslachtoffers in 2035 dan op basis van de huidige prognoses wordt verwacht. Daarbij wordt ingezet op veiligere wegen, gedragsverandering, veiligere voertuigen en intensievere handhaving.",
-   "cats": [
-    "Verkeer",
-    "fatbikeverbod",
-    "Verkeersveiligheid"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Slachtoffers huiselijk geweld stuiten op onrechtmatige urgentie-eisen",
-   "link": "https://www.gemeente.nu/sociaal/slachtoffers-huiselijk-geweld-stuiten-op-onrechtmatige-urgentie-eisen/",
-   "date": "2026-12-02T07:09:03.000Z",
-   "desc": "Slachtoffers van huiselijk geweld die in de vrouwenopvang verblijven, hebben bij gemeenten met een urgentieregeling wettelijk voorrang op een sociale huurwoning. Toch stellen veel gemeenten aanvullende voorwaarden die in strijd zijn met de Huisvestingswet. Hierdoor wordt de uitstroom uit de vrouwenopvang belemmerd en blijven schaarse opvangplekken langer bezet. Dat blijkt uit gezamenlijk onderzoek",
-   "cats": [
-    "Sociaal",
-    "huiselijk geweld",
-    "urgentieverklaring",
-    "vrouwenopvang",
-    "woning"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Sensoren op openbaar vervoer maken luchtkwaliteitsmetingen representatiever",
-   "link": "https://www.gemeente.nu/ruimte-milieu/leefomgeving/sensoren-op-openbaar-vervoer-maken-luchtkwaliteitsmetingen-representatiever/",
-   "date": "2026-12-02T05:15:00.000Z",
-   "desc": "Het uitrusten van bussen en trams met mobiele sensoren kan gemeenten helpen om de luchtkwaliteit effectiever en representatiever te meten. Uit onderzoek van het MIT Senseable City Lab, TU Delft en AMS Institute blijkt dat met een beperkt aantal mobiele sensoren meer inzicht kan worden verkregen in de blootstelling van verschillende bevolkingsgroepen aan luchtvervuiling. Nu ... lees verder",
-   "cats": [
-    "Leefomgeving",
-    "luchtkwaliteit",
-    "luchtvervuiling"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Eerste jaarwisseling met vuurwerkverbod: gemeenten en politie bereiden zich voor",
-   "link": "https://www.gemeente.nu/veiligheid/eerste-jaarwisseling-met-vuurwerkverbod-gemeenten-en-politie-bereiden-zich-voor/",
-   "date": "2026-12-01T13:48:21.000Z",
-   "desc": "Gemeenten, politie en andere betrokken partijen bereiden zich voor op de eerste jaarwisseling waarbij het landelijke vuurwerkverbod geldt. Het kabinet zet in op handhaving, bescherming van hulpverleners en de internationale aanpak van illegale vuurwerkhandel. Daarnaast komen er aanvullende maatregelen om de veiligheid van vuurwerkopslagen te verbeteren. Dat blijkt uit de Verzamelbrief vuurwerk van",
-   "cats": [
-    "Veiligheid",
-    "vuurwerk",
-    "vuurwerkverbod"
+    "Carrière",
+    "Digital Transformation",
+    "IT Careers",
+    "IT Industry news",
+    "IT Leadership",
+    "IT Strategy & Governance",
+    "IT Strategy & Transformation",
+    "Leadership & organisation",
+    "Overheid",
+    "AI",
+    "Cloud",
+    "Personeel",
+    "transformatie"
    ]
   },
   {
@@ -2325,88 +2407,14 @@
    ]
   },
   {
-   "source": "Computable",
-   "title": "Ai dreigt ongelijkheid fors te vergroten, waarschuwt AP",
-   "link": "https://www.computable.nl/2026/12/07/ai-dreigt-ongelijkheid-fors-te-vergroten-waarschuwt-ap/",
-   "date": "2026-12-07T12:35:19.000Z",
-   "desc": "Ai versnelt bijna onbeheersbaar. De ontwikkeling gaat razendsnel. Dit biedt grote kansen voor onze economie en samenleving, maar niet iedereen kan hier evenveel van profiteren. Omdat we hier onvoldoende op zijn voorbereid, dreigt ai de bestaande ongelijkheid in rap tempo te vergroten.",
+   "source": "AG Connect",
+   "title": "Strengere EU-regels voor clouddiensten Amazon en Microsoft",
+   "link": "https://www.agconnect.nl/maatschappij/overheid/strengere-eu-regels-voor-clouddiensten-amazon-en-microsoft",
+   "date": "2026-12-08T09:10:06.000Z",
+   "desc": "De clouddiensten van Amazon en Microsoft zijn zo dominant dat ze onder strengere EU-regels voor digitale diensten gaan vallen.",
    "cats": [
-    "Data & AI",
-    "AI & Automation",
-    "AI Governance",
-    "Artificial Intelligence",
-    "Data & AI Governance",
-    "Generative AI",
-    "Large Language Models",
-    "Overheid",
-    "Maatschappij"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Kort: Logius kiest Info Support voor nieuwe Berichtenbox, jongste miljardair sluit zich aan bij filantropische ai-elite (en meer)",
-   "link": "https://www.computable.nl/2026/12/07/kort-logius-kiest-info-support-voor-nieuwe-berichtenbox/",
-   "date": "2026-12-07T11:30:00.000Z",
-   "desc": "In dit nieuwsoverzicht: Beheer Berichtenbox naar Info Support, Intellicare en Horizon IT brengen Topics AI breed op de markt, hack legt stadspassen en cadeaukaarten plat, Vesta Software Group stapt in Virtuagym en Nijmeegse miljardair koppelt ai-succes aan filantropie.",
-   "cats": [
-    "IT Strategy & Governance",
-    "Data & AI",
-    "IT Industry news",
-    "Overheid",
-    "Security & Risk",
-    "AI",
-    "Hack",
-    "Kort",
-    "Overname",
-    "Wie gunt wat"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "'WTTA-regeldruk jaagt jonge it-bedrijven weg bij overheid'",
-   "link": "https://www.computable.nl/2026/12/07/wtta-regeldruk-jaagt-jonge-it-bedrijven-weg-bij-overheid/",
-   "date": "2026-12-07T06:00:00.000Z",
-   "desc": "NLdigital luidt de noodklok over de Wet toelating terbeschikkingstelling van arbeidskrachten (WTTA). Volgens directeur Dagmar Lens dreigt de nieuwe wet de it-sector en de bredere economie klem te zetten met onwerkbare administratieve lasten en rechtsonzekerheid.",
-   "cats": [
-    "Overheid",
-    "arbeidsmarkt",
-    "Startups",
-    "wtta"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Van hulp tot hallucinatie: dit zijn de kansen en risico’s van chatbots",
-   "link": "https://www.computable.nl/2026/12/04/van-hulp-tot-hallucinatie-dit-zijn-de-kansen-en-risicos-van-chatbots/",
-   "date": "2026-12-04T16:00:00.000Z",
-   "desc": "Van een besparing van tachtig procent op klantenservicepersoneel tot slechts tien procent van de gesprekken waarin een gemeentechatbot het juiste antwoord geeft. De kansen en risico’s van chatbots zijn enorm.",
-   "cats": [
-    "Data & AI",
-    "AI & Automation",
-    "AI Governance",
-    "Artificial Intelligence",
-    "Data & AI Governance",
-    "Data Quality",
-    "Generative AI",
-    "Overheid",
-    "chatbot"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Kort: PostNL zet ai in voor extra pakketautomaten, drone verbindt ziekenhuizen over landsgrenzen (en meer)",
-   "link": "https://www.computable.nl/2026/12/04/kort-postnl-zet-ai-in-voor-extra-pakketautomaten-drone-verbindt-ziekenhuizen-over-landsgrenzen-en-meer/",
-   "date": "2026-12-04T11:30:00.000Z",
-   "desc": "PostNL voorspelt met ai waar 5.600 nieuwe pakketautomaten nodig zijn, Isaca dicht kloof tussen cybersecuritykennis en praktijk, app vergelijkt tank- en laadprijzen inclusief omrijkosten, en Yorizon breidt werkplekonderzoek uit via Coppa Group.",
-   "cats": [
-    "Logistiek",
-    "Application Architecture",
-    "Onderwijs",
-    "Overheid",
-    "Security & Risk",
-    "Zorg",
-    "Drone",
-    "Kort"
+    "Maatschappij",
+    "Overheid"
    ]
   },
   {
@@ -2573,6 +2581,22 @@
     "Maatschappij",
     "Overheid"
    ]
+  },
+  {
+   "source": "NCSC",
+   "title": "Meerdere kwetsbaarheden in SAP-producten: update zo snel mogelijk",
+   "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-sap-producten-update-zo-snel-mogelijk",
+   "date": "2026-12-08T15:29:00.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in diverse SAP-producten, zoals SAP NetWeaver, SAP Cloud Connector en SAP Business One. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates van SAP zo snel mogelijk te installeren.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheid in Microsoft Exchange Server Outlook on the web: voer snel mitigerende maatregelen uit",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-microsoft-exchange-server-outlook-on-the-web-voer-snel-mitigerende",
+   "date": "2026-12-08T09:00:28.000Z",
+   "desc": "Er is een kwetsbaarheid gevonden in Microsoft Exchange Server, specifiek in Outlook on the web. Deze kwetsbaarheid staat bekend als CVE-2026-145693 en heeft een middelmatige kans op misbruik met een hoge mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de door Microsoft uitgebrachte mitigerende maatregelen zo snel mogelijk te installeren om risicos te beperken.",
+   "cats": []
   },
   {
    "source": "NCSC",
