@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:08:01.278Z",
+ "updated": "2026-12-09T18:44:34.940Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,50 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Wie betreden als eersten de Dutch AI Regulatory Sandbox (DARS)?",
+   "link": "https://ibestuur.nl/overheid-in-transitie/toezicht/wie-betreden-als-eersten-de-dutch-ai-regulatory-sandbox",
+   "date": "2026-12-09T13:37:41.000Z",
+   "desc": "In de ‘zandbak’ helpen de toezichthouders AI-ontwikkelaars om aan de regels te voldoen.",
+   "cats": [
+    "Overheid in Transitie",
+    "Toezicht"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Europese berusting?",
+   "link": "https://ibestuur.nl/data-en-ai/economie/europese-berusting",
+   "date": "2026-12-09T13:09:32.000Z",
+   "desc": "Europa loopt achter met AI. Dat is in te halen. Zorgelijker is dat de politieke top genoegen lijkt te nemen met die achterstand.",
+   "cats": [
+    "Data en AI",
+    "Economie"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Als overheidsinformatie een eigen leven gaat leiden",
+   "link": "https://ibestuur.nl/digitalisering-en-democratie/desinformatie/als-overheidsinformatie-een-eigen-leven-gaat-leiden",
+   "date": "2026-12-09T12:15:00.000Z",
+   "desc": "Soms wordt overheidsinformatie wordt uit context gehaald om misleiding geloofwaardig te maken. Patricia Moeskops onderzoekt hoe dat werkt.",
+   "cats": [
+    "Digitalisering en Democratie",
+    "Desinformatie"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Routekaart Digitale Autonomie: richtinggevend, maar niet vrijblijvend",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/routekaart-digitale-autonomie-niet-vrijblijvend",
+   "date": "2026-12-09T10:48:18.000Z",
+   "desc": "Alle overheidsorganisaties moeten eind 2027 een actieplan digitale autonomie hebben opgesteld.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "AI-gebruik bij contact met overheid raakt ingeburgerd",
@@ -1617,50 +1661,6 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Amerikaanse techbedrijven mogen diensten blijven leveren aan Internationaal Strafhof",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/amerikaanse-techbedrijven-mogen-diensten-leveren-aan-icc",
-   "date": "2026-10-27T08:34:03.000Z",
-   "desc": "Het Strafhof zelf blijft ondertussen werken aan het afbouwen van zijn afhankelijkheid van de Amerikaanse technologie.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Kabinet ziet niets in verbod op superintelligente AI",
-   "link": "https://ibestuur.nl/data-en-ai/ethiek/kabinet-ziet-niets-in-verbod-op-superintelligente-ai",
-   "date": "2026-10-26T15:42:41.000Z",
-   "desc": "Ondanks zorgen over de veiligheidsrisico's van steeds krachtigere AI-systemen wil het kabinet geen verbod of tijdelijke ontwikkelpauze.",
-   "cats": [
-    "Data en AI",
-    "Ethiek"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Meer ondersteuning nodig bij invulling Algoritmeregister",
-   "link": "https://ibestuur.nl/data-en-ai/toepassingen/meer-ondersteuning-nodig-bij-invulling-algoritmeregister",
-   "date": "2026-10-26T15:30:00.000Z",
-   "desc": "De Auditdienst Rijk onderzocht hoe goed het Algoritmeregister wordt ingevuld en ook of organisaties het Algoritmekader kennen.",
-   "cats": [
-    "Data en AI",
-    "Toepassingen"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Wat kunnen gemeenten doen tegen ongewenste buitenlandse inmenging?",
-   "link": "https://ibestuur.nl/digitalisering-en-democratie/desinformatie/wat-te-doen-tegen-ongewenste-buitenlandse-inmenging",
-   "date": "2026-10-26T15:00:00.000Z",
-   "desc": "Individuen kunnen ernstige onveiligheid ervaren en binnen gemeenschappen kunnen spanningen, conflicten en wantrouwen ontstaan.",
-   "cats": [
-    "Digitalisering en Democratie",
-    "Desinformatie"
-   ]
-  },
-  {
    "source": "Digitale Overheid",
    "title": "Nieuwe app helpt bij vergroten digitale autonomie",
    "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-bij-vergroten-digitale-autonomie/",
@@ -2165,25 +2165,41 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Straks krijgen gemeenten geen boze burgers aan de balie, maar boze AI-agents",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/geen-boze-burgers-aan-de-balie-maar-boze-ai-agents",
-   "date": "2026-11-20T14:00:00.000Z",
-   "desc": "In de Verenigde Staten heeft ondernemer Joe Thomas zichzelf gedegradeerd tot het hulpje van zijn eigen AI-agent. Die bepaalt zijn juridische strategie, deelt opdrachten uit en vertelt hem wie hij moet benaderen. Thomas gehoorzaamt. Zijn belangrijkste taak is inmiddels het dragen van een telefoon waarop zijn AI-agent BabyMia woont.",
+   "source": "Gemeente.nu",
+   "title": "Even naar de wc? In de meeste gemeenten lastig, stappenplan moet helpen",
+   "link": "https://www.gemeente.nu/ruimte-milieu/even-naar-de-wc-in-de-meeste-gemeenten-lastig-stappenplan-moet-helpen/",
+   "date": "2026-12-09T13:28:56.000Z",
+   "desc": "Eén op de vier Nederlanders blijft regelmatig thuis uit angst om onderweg geen wc te vinden. Gemeenten kunnen dat veranderen, maar slechts 13 van de 342 gemeenten halen een voldoende voor wc-vriendelijkheid. Een vernieuwd WC Stappenplan, gemaakt met inbreng van de VNG, moet gemeenten op weg helpen.",
    "cats": [
-    "digitaal",
-    "kunstmatige intelligentie"
+    "Leefomgeving",
+    "Ruimte & Milieu",
+    "inclusie",
+    "toegankelijkheid",
+    "toiletten",
+    "VNG",
+    "wc-beleid"
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Provincies en waterschappen worstelen met archivering mails en chats",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/provincies-en-waterschappen-worstelen-met-mails-en-chats",
-   "date": "2026-11-20T12:00:00.000Z",
-   "desc": "Provincies en waterschappen hebben het beheer van e-mails en chatberichten vaak nog niet geregeld. Ook worden veel verzoeken op grond van de Wet open overheid (Woo) niet binnen de gestelde termijn afgehandeld. Dat blijkt uit nieuwe monitors van&nbsp;het Interprovinciaal Overleg (IPO) en de Unie van Waterschappen.",
+   "source": "Gemeente.nu",
+   "title": "Nieuwe aanpak moet scootmobielen veiliger maken",
+   "link": "https://www.gemeente.nu/verkeer/nieuwe-aanpak-moet-scootmobielen-veiliger-maken/",
+   "date": "2026-12-09T09:15:59.000Z",
+   "desc": "Minister Karremans van Infrastructuur en Waterstaat wil de verkeersveiligheid van gehandicaptenvoertuigen verbeteren en oneigenlijk gebruik tegengaan. De minister kiest voor een integrale aanpak, gericht op infrastructuur, voertuigveiligheid, gebruikers en samenwerking. Een aparte nationale typegoedkeuring voor snelle gehandicaptenvoertuigen komt er niet. In Nederland zijn naar schatting 250.000 g",
    "cats": [
-    "digitaal",
-    "informatiehuishouding"
+    "Verkeer",
+    "scootmobiel",
+    "Verkeersveiligheid"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "De vijf beste detacheringsbureaus voor beleidsadviseurs en juristen bij gemeenten vergeleken (2026)",
+   "link": "https://www.gemeente.nu/bedrijfsvoering/de-vijf-beste-detacheringsbureaus-voor-beleidsadviseurs-en-juristen-bij-gemeenten-vergeleken-2026/",
+   "date": "2026-12-09T08:47:43.000Z",
+   "desc": "Overweeg je als beleidsadviseur of jurist de stap naar detachering bij gemeenten? Dan kies je eerst een bureau. We scoorden vijf partijen op zes vaste criteria, met een duidelijke winnaar. Neem Noor. Ze werkt drie jaar als jurist bezwaar en beroep bij een middelgrote gemeente. Ze is goed in haar werk, maar wil breder kijken: ... lees verder",
+   "cats": [
+    "Bedrijfsvoering"
    ]
   },
   {
@@ -2271,42 +2287,45 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Minister Van Weel wil bestaande controles op subsidies beter benutten",
-   "link": "https://www.gemeente.nu/bedrijfsvoering/minister-van-weel-wil-bestaande-controles-op-subsidies-beter-benutten/",
-   "date": "2026-12-07T12:02:34.000Z",
-   "desc": "Minister Van Weel wil samen met gemeenten bekijken hoe bestaande controlemogelijkheden bij subsidieverlening nog beter kunnen worden ingezet. Zowel binnen Preventie met Gezag als andere programma’s. Dat blijkt uit de beantwoording van Kamervragen over de mogelijke betrokkenheid van het Amsterdamse jongerenwerk bij een witwasconstructie. De minister vindt het volstrekt onacceptabel dat criminelen p",
+   "source": "Computable",
+   "title": "Navo-startups (6) testen ruimtetechnologie op ISS",
+   "link": "https://www.computable.nl/2026/12/09/navo-startups-6-testen-ruimtetechnologie-op-iss/",
+   "date": "2026-12-09T15:00:00.000Z",
+   "desc": "Zes technologiebedrijven uit vijf Navo-landen bundelen hun krachten om vanaf volgend jaar nieuwe technologieën in de ruimte te testen. Met de gezamenlijke missie Silver Arrow I willen ze de kosten en doorlooptijd van experimenten in een baan om de aarde terugdringen.",
    "cats": [
-    "Bedrijfsvoering",
-    "Amsterdam",
-    "bibob",
-    "jongerenwerk",
-    "subsidiegeld"
+    "Overheid",
+    "Industry & OT",
+    "Robotics",
+    "robots",
+    "Ruimtevaart",
+    "Satelliet"
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Sportdeelname in gemeenten sterk bepaald door samenstelling bevolking",
-   "link": "https://www.gemeente.nu/sociaal/sport/sportdeelname-in-gemeenten-sterk-bepaald-door-samenstelling-bevolking/",
-   "date": "2026-12-07T08:45:23.000Z",
-   "desc": "In de meeste gemeenten sport tussen de 45 en 65 procent van de volwassenen wekelijks. Verschillen tussen gemeenten hangen vooral samen met de samenstelling van de bevolking naar opleiding: hoe meer hoger opgeleiden, hoe hoger de sportdeelname. Ook de samenstelling naar inkomen, leeftijd en beperking is van invloed op de sportdeelname. Dat blijkt uit een ... lees verder",
+   "source": "Computable",
+   "title": "Spoelstra Spreekt: Nationale hartverzakking",
+   "link": "https://www.computable.nl/2026/12/09/spoelstra-spreekt-nationale-hartverzakking/",
+   "date": "2026-12-09T11:30:00.000Z",
+   "desc": "Je schrikt je elke keer toch dood als dat NL-Alert afgaat. Je raakt ook direct in paniek omdat je beseft dat je je noodpakket al voor de helft hebt opgegeten. Zo ook weer afgelopen maandag. Het was uiteraard een test, maar het klonk alsof de Russische raketten al onderweg waren.",
    "cats": [
-    "Sport",
-    "bewegen",
-    "sportbeleid"
+    "Overheid"
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Nieuwe bevoegdheden voor online informatievergaring bij rellen",
-   "link": "https://www.gemeente.nu/veiligheid/nieuwe-bevoegdheden-voor-online-informatievergaring-bij-rellen/",
-   "date": "2026-12-07T07:08:29.000Z",
-   "desc": "Het kabinet heeft het wetsvoorstel Wet gegevensvergaring openbare orde naar de Tweede Kamer gestuurd. Het wetsvoorstel maakt het mogelijk voor de politie om onder gezag van de burgemeester online informatie te verzamelen bij ernstige verstoringen van de openbare orde of aanwijzingen daarvoor.",
+   "source": "Computable",
+   "title": "Alarmmelding Microsoft Exchange Server en meerdere SAP-producten",
+   "link": "https://www.computable.nl/2026/12/09/alarmmelding-microsoft-exchange-server-en-meerdere-sap-producten/",
+   "date": "2026-12-09T06:00:00.000Z",
+   "desc": "Het Nationaal Cyber Security Centrum waarschuwt voor een kwetsbaarheid (CVE-2026-145693) in Microsoft Exchange Server, specifiek in Outlook on the web. De schade kan mogelijk hoog uitvallen, terwijl de kans op misbruik als middelmatig wordt gekwalificeerd. Ook SAP-software kent kwetsbaarheden.",
    "cats": [
-    "Veiligheid",
-    "handhaving",
-    "ordeverstoring",
-    "rellen"
+    "Security & Risk",
+    "Overheid",
+    "Beveiligingslek",
+    "Cyberaanval",
+    "ERP",
+    "Microsoft Exchange",
+    "Outlook",
+    "Patch management"
    ]
   },
   {
@@ -2333,77 +2352,14 @@
    ]
   },
   {
-   "source": "Computable",
-   "title": "Quantumbedrijven slaan alarm: ai en quantum, een gevaarlijk stel",
-   "link": "https://www.computable.nl/2026/12/08/quantumbedrijven-slaan-alarm-ai-en-quantum-een-gevaarlijk-stel/",
-   "date": "2026-12-08T06:15:00.000Z",
-   "desc": "Een groep Europese bedrijven, die werken aan quantumbeveiliging, waarschuwt dat de EU zijn digitale communicatie sneller moet beschermen tegen toekomstige cyberdreigingen. Ze doen dat in navolging van Amerikaanse veiligheidsdiensten zoals NSA en CISA die eveneens tot haast manen.",
+   "source": "AG Connect",
+   "title": "AI-gebruik bij contact met overheid raakt ingeburgerd",
+   "link": "https://www.agconnect.nl/maatschappij/overheid/ai-gebruik-bij-contact-met-overheid-raakt-ingeburgerd",
+   "date": "2026-12-09T14:13:18.000Z",
+   "desc": "Moet de overheid zelf een AI-assistent ontwikkelen? Niet per se, maar de meeste mensen zouden hem onder voorwaarden wel gebruiken.",
    "cats": [
-    "Cryptography & Quantum Security",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Overheid",
-    "Security & Risk",
-    "Cryptografie",
-    "Quantum computing"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Navo zoekt 300 tech­me­de­wer­kers: ‘Voldoende middelen, maar geen tijd’",
-   "link": "https://www.computable.nl/2026/12/08/navo-zoekt-300-techmedewerkers-voldoende-middelen-maar-geen-tijd/",
-   "date": "2026-12-08T06:00:00.000Z",
-   "desc": "De Nato Communications Information Agency (Ncia) heeft driehonderd openstaande technische functies. De organisatie, die ongeveer 4.500 medewerkers telt, wil haar digitale capaciteiten versneld uitbreiden. ‘Met ai kunnen we de aanbestedingstrajecten mogelijk flink verkorten.’",
-   "cats": [
-    "Carrière",
-    "Digital Transformation",
-    "IT Careers",
-    "IT Industry news",
-    "IT Leadership",
-    "IT Strategy & Governance",
-    "IT Strategy & Transformation",
-    "Leadership & organisation",
-    "Overheid",
-    "AI",
-    "Cloud",
-    "Personeel",
-    "transformatie"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Nederlandse vuist op tafel in Washington vanwege ASML",
-   "link": "https://www.computable.nl/2026/12/07/nederlandse-vuist-op-tafel-in-washington-vanwege-asml/",
-   "date": "2026-12-07T16:44:42.000Z",
-   "desc": "Met gezwinde spoed vertrekt minister Sjoerd Sjoerdsma (Buitenlandse Handel) woensdag aanstaande naar Washington. Doel van zijn missie is het Amerikaanse Congres ervan te weerhouden het wetsvoorstel Match Act aan te nemen. Dit voorstel legt chipmachinemaker ASML nieuwe exportbeperkingen op.",
-   "cats": [
-    "Overheid",
-    "Cloud & Infrastructure",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "China",
-    "Chips",
-    "EUV",
-    "geopolitiek",
-    "kabinet-Jetten"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "‘Microsoft moet stoppen met dataopslag Israëlische surveillance-app’",
-   "link": "https://www.computable.nl/2026/12/07/microsoft-moet-stoppen-met-dataopslag-israelische-surveillance-app/",
-   "date": "2026-12-07T15:09:31.000Z",
-   "desc": "Mensenrechtenorganisaties The Rights Forum en Ekō hebben bij de Autoriteit Persoonsgegevens (AP) een handhavingsverzoek ingediend tegen Microsoft.",
-   "cats": [
-    "Cloud & Infrastructure",
-    "Data & AI",
-    "Data & AI Governance",
-    "Data Governance",
-    "Datacenter",
-    "Datacenter & Infrastructure",
-    "Overheid",
-    "data",
-    "Privacy"
+    "Maatschappij",
+    "Overheid"
    ]
   },
   {
@@ -2572,15 +2528,36 @@
    ]
   },
   {
-   "source": "AG Connect",
-   "title": "Staatssecretaris Eric van der Burg: ‘Eerst investeren, dan kan de overheid besparen’",
-   "link": "https://www.agconnect.nl/maatschappij/overheid/eric-van-der-burg-eerst-investeren-dan-besparen",
-   "date": "2026-10-27T08:52:52.000Z",
-   "desc": "‘Tot en met 2035 moeten we 3,5 miljard euro bezuinigen én we moeten de overheid slagvaardiger maken, wat vraagt om investeringen.'",
-   "cats": [
-    "Maatschappij",
-    "Overheid"
-   ]
+   "source": "NCSC",
+   "title": "Ernstige kwetsbaarheden in Microsoft .NET Framework en Windows HTTP.sys",
+   "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-microsoft-net-framework-en-windows-httpsys",
+   "date": "2026-12-09T12:13:38.000Z",
+   "desc": "Er zijn twee ernstige kwetsbaarheden gevonden in Microsoft .NET Framework en Windows HTTP.sys, met CVE-nummers CVE-2026-142748 en CVE-2026-145705. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en mogelijke schade als hoog, vooral omdat er al pogingen tot misbruik worden waargenomen.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Meerdere kwetsbaarheden in Google Android-componenten",
+   "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-google-android-componenten",
+   "date": "2026-12-09T10:34:24.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in diverse onderdelen van Google Android. Deze kwetsbaarheden kunnen leiden tot ernstige problemen zoals systeemovername of het lekken van informatie. De kans op misbruik wordt als gemiddeld beoordeeld, terwijl de mogelijke schade hoog is.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Meerdere kwetsbaarheden in Adobe ColdFusion: update aanbevolen",
+   "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-adobe-coldfusion-update-aanbevolen",
+   "date": "2026-12-09T10:31:09.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe ColdFusion, een softwareproduct van Adobe. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik als gemiddeld en de mogelijke schade als hoog. Het advies is om de beschikbare beveiligingsupdates van Adobe zo snel mogelijk te installeren om de risicos te beperken.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Cybercriminelen misbruikten ticketstraat van Van Gogh Museum",
+   "link": "https://www.ncsc.nl/ondernemersverhalen/cybercriminelen-misbruikten-ticketstraat-van-van-gogh-museum",
+   "date": "2026-12-09T08:21:12.000Z",
+   "desc": "Het Van Gogh Museum in hartje Amsterdam is met 2 miljoen bezoekers per jaar een van ’s lands best bezochte musea. Sinds 2007 verkoopt het museum tickets online, sinds maart 2018 zelfs uitsluitend. Die digitale ticketstraat bleek in 2024 interessant voor cybercriminelen. Zij gebruikten het systeem op grote schaal om gestolen creditcardgegevens te testen. De schade voor het museum liep op tot ruim e",
+   "cats": []
   },
   {
    "source": "NCSC",
