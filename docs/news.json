@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:40:30.943Z",
+ "updated": "2026-12-11T21:47:03.304Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,61 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Gemeenten akkoord over Common Ground, maar niet over geld",
+   "link": "https://ibestuur.nl/overheid-in-transitie/standaardisering/gemeenten-akkoord-over-common-ground-maar-niet-over-geld",
+   "date": "2026-12-11T14:19:14.000Z",
+   "desc": "'Techniek is politiek geworden' , zei Peter Snijders namens het VNG-bestuur in reactie op een wijzigingsvoorstel.",
+   "cats": [
+    "Overheid in Transitie",
+    "Standaardisering"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Te weinig strategische autonomie in ruimtelijk beleid",
+   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/te-weinig-strategische-autonomie-in-ruimtelijk-beleid",
+   "date": "2026-12-11T13:40:30.000Z",
+   "desc": "De Raad voor de leefomgeving en infrastructuur (Rli) presenteert een nieuw advies.",
+   "cats": [
+    "Overheid in Transitie",
+    "Politiek en beleid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Over Groundhog Day en digitale archieven",
+   "link": "https://ibestuur.nl/overheid-in-transitie/informatiehuishouding/over-groundhog-day-en-digitale-archieven",
+   "date": "2026-12-11T13:14:13.000Z",
+   "desc": "Er is te weinig kennis over archivistiek en dat heeft gevolgen voor onze weerbaarheid.",
+   "cats": [
+    "Overheid in Transitie",
+    "Informatiehuishouding"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Defensie blijft producten van Palantir uitproberen",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/defensie-blijft-producten-van-palantir-uitproberen",
+   "date": "2026-12-11T11:12:34.000Z",
+   "desc": "Het ‘op gecontroleerde wijze gebruiken van de software van Palantir’ is onderdeel van het beleid.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Vijftig VNG' ers gaan dagelijks werken met digitaal autonome werkplek",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/vijftig-vng-ers-testen-digitaal-autonome-werkplek",
+   "date": "2026-12-11T09:53:48.000Z",
+   "desc": "De deelnemers kunnen met MijnBureau onder meer tekstverwerken, mailen en videobellen. Het pakket bestaat uit Europese opensourcesoftware.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Regie of ontzorgen? Debat over digitale autonomie legt spanning bloot",
@@ -1606,58 +1661,18 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Op naar quantumbestendige cryptografie: verken eerst wat je in huis hebt",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/quantumbestendige-cryptografie-verken-eerst-wat-je-hebt",
-   "date": "2026-10-28T10:30:04.000Z",
-   "desc": "Mine Temürhan (ODI): 'Je moet eigenlijk een heel systeem gaan migreren met alle verantwoordelijkheden en relaties van dien.’",
+   "source": "Digitale Overheid",
+   "title": "De PQC-transitie: “We hebben nog maar een paar jaar”",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/de-pqc-transitie-we-hebben-nog-maar-een-paar-jaar/",
+   "date": "2026-12-11T09:52:45.000Z",
+   "desc": "De overstap naar quantumveilige cryptografie is urgent. Tijdens een bijeenkomst in Den Haag deelden experts ontwikkelingen én tips rondom Post-Quantum Cryptografie.",
    "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Eefje Zents (NCSC): ‘Open zijn over kwetsbaarheden cruciaal voor cyberweerbaarheid’",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/open-over-kwetsbaarheden-cruciaal-voor-cyberweerbaarheid",
-   "date": "2026-10-28T10:08:56.000Z",
-   "desc": "'Als diverse partijen het lef hebben om te spreken over wat er misgaat, dan versterk je het hele ecosysteem.'",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Minder ambtenaren en regels is een stuk makkelijker gezegd dan gedaan",
-   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/minder-ambtenaren-en-regels-is-makkelijker-gezegd-dan-gedaan",
-   "date": "2026-10-28T09:37:19.000Z",
-   "desc": "Drie suggesties om als overheid efficiënter te kunnen werken. Begin eens met de cultuur van scoringsdrang van politici te doorbreken.",
-   "cats": [
-    "Overheid in Transitie",
-    "Politiek en beleid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Vergeet de EU de belangen van burgers niet in het faciliteren van de AI race?",
-   "link": "https://ibestuur.nl/data-en-ai/ethiek/vergeet-de-eu-de-belangen-van-burgers-niet-in-ai-race",
-   "date": "2026-10-27T16:23:02.000Z",
-   "desc": "Wil jij al jouw WhatsApp berichten met de AI van Meta delen? Moeten we mensen misschien ook niet een beetje voor zichzelf beschermen?",
-   "cats": [
-    "Data en AI",
-    "Ethiek"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Rijk wil met inkoop digitale afhankelijkheden terugdringen",
-   "link": "https://ibestuur.nl/markt-en-overheid/inkoop-en-aanbesteding/rijk-wil-met-inkoop-digitale-afhankelijkheden-terugdringen",
-   "date": "2026-10-27T14:49:51.000Z",
-   "desc": "Nieuwe Visie op Rijksinkoop zet standaardisering en centralisering centraal. Ook moeten er meer kansen komen voor kleinere IT-bedrijven.",
-   "cats": [
-    "Markt en Overheid",
-    "Inkoop en aanbesteding"
+    "Achtergrond",
+    "PQC",
+    "PQC-transitie",
+    "quantumcomputer",
+    "Quantumveilige cryptografie",
+    "weerbaarheid"
    ]
   },
   {
@@ -1795,19 +1810,36 @@
    ]
   },
   {
-   "source": "Digitale Overheid",
-   "title": "\"De NDS heeft ons anders leren werken en denken\"",
-   "link": "https://www.digitaleoverheid.nl/nieuws-nds/de-nds-heeft-ons-anders-leren-werken-en-denken/",
-   "date": "2026-11-23T14:27:59.000Z",
-   "desc": "Dick Jense neemt het stokje over van NDS-programmadirecteur Erik-Jan Boon. Tijdens zijn presentatie op het NL Digitaal Festival blikte Jense terug én vooruit.",
+   "source": "Binnenlands Bestuur",
+   "title": "Gemeenten akkoord over Common Ground, maar niet over geld",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeenten-akkoord-over-common-ground-maar-niet-over-geld",
+   "date": "2026-12-11T14:06:23.000Z",
+   "desc": "De leden van de Vereniging van Nederlandse Gemeenten (VNG) hebben vrijdag ingestemd met de Common Ground-standaard. Deze legt vast hoe gemeentelijke software gegevens moet kunnen uitwisselen. De VNG gaat de afspraken beheren. Pas in juni 2027 stemmen de leden over wie namens gemeenten de bouw en het onderhoud van gezamenlijke software aanstuurt en hoe ze dat betalen. Het is dan ruim&nbsp;twee jaar",
    "cats": [
-    "NDS nieuws",
-    "Dick Jense",
-    "NDS",
-    "ndsnieuwsbrief-5-2026",
-    "Nederlandse Digitaliseringsstrategie",
-    "soevereine cloud",
-    "Willemijn Aerdts"
+    "digitaal",
+    "autonomie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Hoe de Leidse regio al zes jaar worstelt met boekhoudsoftware",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/hoe-de-leidse-regio-al-jaren-worstelt-met-boekhoudsoftware",
+   "date": "2026-12-11T12:00:00.000Z",
+   "desc": "Het boekhoudprogramma van de samenwerkende gemeenten Leiden, Leiderdorp, Oegstgeest en Zoeterwoude was in 2020 bijna twintig jaar oud. Hoog tijd voor een vervanger dus, vond Servicepunt71 dat de financiële administratie verzorgt voor de Leidse regio. Het nieuwe systeem moest op 1 januari 2022 draaien. Nog altijd zijn boekhoudproblemen niet volledig opgelost. Maar pas vier jaar na de geplande overs",
+   "cats": [
+    "digitaal",
+    "informatiehuishouding"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Vijftig VNG' ers gaan dagelijks werken met digitaal autonome werkplek",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/vijftig-vng-ers-testen-digitaal-autonome-werkplek",
+   "date": "2026-12-11T09:51:14.000Z",
+   "desc": "Zo’n vijftig medewerkers van de Vereniging van Nederlandse Gemeenten (VNG) gaan dagelijks werken op een laptop met DAWO en MijnBureau. De proef loopt tot en met juni 2027. Nathan Ducastel, directeur-bestuurder van VNG Realisatie, doet ook mee. Hij kreeg de eerste laptop op 10 december bij de afsluiting van de OneGOV-hackathon.",
+   "cats": [
+    "digitaal",
+    "autonomie"
    ]
   },
   {
@@ -2086,36 +2118,16 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Gemeenten ontvingen vorig jaar ruim 13.000 Woo-verzoeken",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeenten-ontvingen-vorig-jaar-ruim-13000-woo-verzoeken",
-   "date": "2026-11-25T11:55:49.000Z",
-   "desc": "Het aantal Woo-verzoeken neemt toe, terwijl gemeenten nog altijd grote moeite hebben om hun informatiehuishouding op orde te brengen. Gemeenten slagen er slechts in 62 procent van de Woo-verzoeken binnen de beslistermijn af te handelen en zijn daarmee nog ver verwijderd van de doelstelling om in 2026 90 procent van de verzoeken tijdig af te handelen.",
+   "source": "Gemeente.nu",
+   "title": "Meer mogelijkheden voor tijdelijke verhuur",
+   "link": "https://www.gemeente.nu/ruimte-milieu/wonen/meer-mogelijkheden-voor-tijdelijke-verhuur/",
+   "date": "2026-12-11T13:57:20.000Z",
+   "desc": "Het kabinet wil het stelsel van huurcontracten aanpassen om verhuurders in specifieke situaties meer flexibiliteit te bieden. Huurcontracten voor onbepaalde tijd blijven de norm. Daarnaast wordt voorgesteld om korte-duur-verhuur (short-stay) te beperken tot maximaal 30 nachten en de mogelijkheden voor locatie- en doelgroepgebonden huurcontracten te verruimen.",
    "cats": [
-    "digitaal",
-    "informatiehuishouding"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Waterschappen maken samen afspraken over datastrategie",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/waterschappen-maken-afspraken-over-data",
-   "date": "2026-11-24T17:00:00.000Z",
-   "desc": "De 21 waterschappen hebben 20 november jl. hun gezamenlijke datastrategie vastgesteld. Sectorbreed hebben ze afspraken gemaakt over volwassenheid, datadelen en digitale autonomie. Of die afspraken ook landen, moet nog wel blijken: elk waterschap is zelf verantwoordelijk voor de uitvoering, een overkoepelendd uitvoeringsplan ontbreekt nog. Daar wordt het komende jaar aan gewerkt.",
-   "cats": [
-    "digitaal",
-    "informatiehuishouding"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Onderzoek: ambtenaren ervaren meer werkdruk door inzet AI",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/onderzoek-ambtenaren-ervaren-meer-werkdruk-door-ai",
-   "date": "2026-11-24T16:00:00.000Z",
-   "desc": "Het was de ultieme belofte van generatieve AI: efficiënter werken en dus meer tijd om je bezig te houden met de niet-routinematige klussen. Voor gemeenteambtenaren blijkt de realiteit een andere:&nbsp;de inzet van chatbots levert méér werk op, dat al dan niet met behulp van AI moet worden opgepakt.&nbsp;",
-   "cats": [
-    "digitaal",
-    "kunstmatige intelligentie"
+    "Wonen",
+    "huurwoningen",
+    "studenten",
+    "studentenhuisvesting"
    ]
   },
   {
@@ -2232,15 +2244,38 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Driedaagse cursus staatssteunrecht",
-   "link": "https://www.gemeente.nu/agenda/driedaagse-cursus-staatssteunrecht-4/",
-   "date": "2026-12-08T12:13:32.000Z",
-   "desc": "Helemaal op de hoogte van alle ins en outs van het staatssteunrecht Staatssteun relevanter dan ooit!Oneerlijke concurrentie als gevolg van financiële steun vanuit overheden voorkomen, dat is het doel van het staatssteunrecht. Het staatssteunrecht bestaat uit bijzondere regels, die steeds belangrijker lijken te worden. Niet alleen gedurende de COVID-19 pandemie, maar ook nu is staatssteun ... lees ",
+   "source": "Computable",
+   "title": "Opensource helpt overheid met privacy en uitvoering toeslagen",
+   "link": "https://www.computable.nl/2026/12/11/opensource-helpt-overheid-met-privacy-en-uitvoering-toeslagen/",
+   "date": "2026-12-11T14:15:00.000Z",
+   "desc": "Het Innovatiebudget Digitale Overheid heeft dertien digitaliseringsprojecten een vliegende start gegeven. Twee opvallende resultaten zijn een opensourcetool voor automatische anonimisering van documenten en een flexibel rekenhart voor de uitvoering van complexe overheidsregelingen.",
    "cats": [
-    "Agenda",
-    "Overheid Bedrijfsvoering",
-    "Overheid Bestuur"
+    "Overheid",
+    "Artificial Intelligence",
+    "Data Privacy",
+    "Regulatory Compliance",
+    "chatbot",
+    "Opensource",
+    "subsidie"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Kort: NCSC maant tot actie na misbruik Microsoft-lek, HP isoleert ai-agents (en meer)",
+   "link": "https://www.computable.nl/2026/12/11/kort-ncsc-maant-tot-actie-na-misbruik-microsoft-lek-hp-isoleert-ai-agents-en-meer/",
+   "date": "2026-12-11T11:30:00.000Z",
+   "desc": "NCSC spoort bedrijven aan na misbruik Microsoft-lek, HP maakt schaduw-ai zichtbaar en isoleert ai-agents, Brabant House of Cyber helpt fabrikanten met productbeveiliging, Ignite Group breidt dienstverlening aan it-bedrijven uit, en Leopol.ai combineert verkeersinformatie met digitale blaastest.",
+   "cats": [
+    "AI Agents",
+    "Application Architecture",
+    "Artificial Intelligence",
+    "Network Security",
+    "Overheid",
+    "Security & Risk",
+    "Threat Detection",
+    "Apps",
+    "Beveiligingslek",
+    "Kort"
    ]
   },
   {
@@ -2254,82 +2289,6 @@
     "Financiële dienstverlening",
     "IT Financial Management",
     "Overheid"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Kort: 3,4 miljoen voor deftechbedrijf LiveDrop, Dutch AI Regulatory Sandbox geopend (en meer)",
-   "link": "https://www.computable.nl/2026/12/10/kort-34-miljoen-voor-deftechbedrijf-livedrop-dutch-ai-regulatory-sandbox-geopend-en-meer/",
-   "date": "2026-12-10T11:00:00.000Z",
-   "desc": "In dit nieuwsoverzicht: Groeikapitaal voor LiveDrop, Aon biedt cyberverzekering mkb, Microsoft wil wettelijke grenzen aan ai, Keylane winkelt in Duitsland en toezichthouders helpen ontwikkelaars door ai-regelwoud.",
-   "cats": [
-    "IT Industry news",
-    "AI Governance",
-    "Business Applications",
-    "Data & AI",
-    "Data & AI Governance",
-    "Data Operations",
-    "Financiële dienstverlening",
-    "IT Strategy & Governance",
-    "Overheid",
-    "Security & Risk",
-    "Software & Development",
-    "AI Act",
-    "Cyberverzekering",
-    "Deftech",
-    "Developer",
-    "ERP",
-    "ethiek",
-    "Fintech",
-    "Guardrails",
-    "Kort",
-    "Overname",
-    "Sandbox"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Amerikaanse Match Act bijna voldongen feit",
-   "link": "https://www.computable.nl/2026/12/10/amerikaanse-match-act-bijna-voldongen-feit/",
-   "date": "2026-12-10T06:30:00.000Z",
-   "desc": "ASML lijkt het grootste slachtoffer te worden van het Nvidia-schandaal waarbij massaal exportbeperkingen werden omzeild en voor vele miljarden dollars aan ai-chips naar China werden gesmokkeld.",
-   "cats": [
-    "Cloud & Infrastructure",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Overheid",
-    "China",
-    "Chips",
-    "EUV"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "App wijst organisaties weg naar digitale autonomie",
-   "link": "https://www.computable.nl/2026/12/10/app-wijst-organisaties-weg-naar-digitale-autonomie/",
-   "date": "2026-12-10T06:00:00.000Z",
-   "desc": "Organisaties die meer grip willen krijgen op hun digitale afhankelijkheden, kunnen voortaan gebruikmaken van de nieuwe app Soeverein. De applicatie vertaalt digitale autonomie naar concrete acties en eisen voor technologie, inkoop en beleid.",
-   "cats": [
-    "IT Strategy & Governance",
-    "Overheid",
-    "Soevereiniteit",
-    "autonomie",
-    "soevereiniteit"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Navo-startups (6) testen ruimtetechnologie op ISS",
-   "link": "https://www.computable.nl/2026/12/09/navo-startups-6-testen-ruimtetechnologie-op-iss/",
-   "date": "2026-12-09T15:00:00.000Z",
-   "desc": "Zes technologiebedrijven uit vijf Navo-landen bundelen hun krachten om vanaf volgend jaar nieuwe technologieën in de ruimte te testen. Met de gezamenlijke missie Silver Arrow I willen ze de kosten en doorlooptijd van experimenten in een baan om de aarde terugdringen.",
-   "cats": [
-    "Overheid",
-    "Industry & OT",
-    "Robotics",
-    "robots",
-    "Ruimtevaart",
-    "Satelliet"
    ]
   },
   {
@@ -2510,18 +2469,58 @@
   },
   {
    "source": "NCSC",
-   "title": "Ernstige kwetsbaarheden in Citrix NetScaler ADC en Gateway",
-   "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-citrix-netscaler-adc-en-gateway",
-   "date": "2026-12-10T15:45:24.000Z",
-   "desc": "In Citrix NetScaler ADC, NetScaler Gateway en NetScaler SVM zijn meerdere ernstige kwetsbaarheden gevonden. Aanvallers kunnen hierdoor ongeoorloofd toegang krijgen tot systemen, systemen laten uitvallen of gevoelige informatie buitmaken. De kwetsbaarheden hebben ernstscores tot 9,4 op een schaal van 10. Zowel de kans op misbruik als de mogelijke schade is groot. Citrix heeft beveiligingsupdates ui",
+   "title": "Update: actief misbruik van kwetsbaarheid in Microsoft .NET Framework",
+   "link": "https://www.ncsc.nl/alerts/update-actief-misbruik-van-kwetsbaarheid-in-microsoft-net-framework",
+   "date": "2026-12-11T15:53:00.000Z",
+   "desc": "Sinds het bericht van 9 december is er aanvullende informatie beschikbaar. Het gaat met name om bevestigde scan- en aanvalspogingen op CVE-2026-142748, publiek beschikbare aanvalscode, en extra maatregelen om herhaald misbruik te voorkomen.",
    "cats": []
   },
   {
    "source": "NCSC",
-   "title": "Update: actief misbruik van kwetsbaarheid in Microsoft .NET Framework",
-   "link": "https://www.ncsc.nl/alerts/update-actief-misbruik-van-kwetsbaarheid-in-microsoft-net-framework",
-   "date": "2026-12-10T16:37:00.000Z",
-   "desc": "Sinds het bericht van 9 december is er aanvullende informatie beschikbaar. Het gaat met name om bevestigde scan en aanvalspogingen op CVE-2026-142748, publiek beschikbare aanvalscode, en extra maatregelen om herhaald misbruik te voorkomen.",
+   "title": "Kwetsbaarheden in Microsoft Windows Admin Center en DFS: update nu",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-microsoft-windows-admin-center-en-dfs-update-nu",
+   "date": "2026-12-11T14:11:13.000Z",
+   "desc": "Er zijn drie kwetsbaarheden gevonden in Microsoft Windows Admin Center, Windows Distributed File System (DFS) en Microsoft AutoUpdate (MAU). Deze kwetsbaarheden hebben een middelgrote kans op misbruik en kunnen leiden tot hoge schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de risicos als middelgroot qua kans en hoog qua mogelijke schade. We adviseren om zo snel mogelijk te updaten.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Meerdere kwetsbaarheden in GitLab Enterprise Edition",
+   "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-gitlab-enterprise-edition",
+   "date": "2026-12-11T11:30:54.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in GitLab Enterprise Edition (EE) met verschillende CVE-nummers. Deze kwetsbaarheden hebben een gemiddelde kans op misbruik en kunnen leiden tot ernstige schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om risicos te beperken.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in SolarWinds Web Help Desk: update aanbevolen",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-solarwinds-web-help-desk-update-aanbevolen",
+   "date": "2026-12-11T10:53:22.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in SolarWinds Web Help Desk, waaronder CVE-2026-28332, CVE-2026-28333, CVE-2026-28334 en CVE-2026-127238. Deze kwetsbaarheden hebben een gemiddelde kans op misbruik en kunnen leiden tot ernstige schade. Het NCSC beoordeelt de kans op misbruik als medium en de mogelijke schade als hoog. Het advies is om de beschikbare updates zo snel mogelijk te installeren ",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Cybercriminelen misbruiken ticketstraat Van Gogh Museum",
+   "link": "https://www.ncsc.nl/ondernemersverhalen/cybercriminelen-misbruiken-ticketstraat-van-gogh-museum",
+   "date": "2026-12-11T09:12:12.000Z",
+   "desc": "Het Van Gogh Museum in hartje Amsterdam is met 2 miljoen bezoekers per jaar een van ’s lands best bezochte musea. Sinds 2007 verkoopt het museum tickets online, sinds maart 2018 zelfs uitsluitend. Die digitale ticketstraat bleek in 2024 interessant voor cybercriminelen. Zij gebruikten het systeem op grote schaal om gestolen creditcardgegevens te testen. De schade voor het museum liep op tot ruim e",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheid in Microsoft IIS met actief misbruik: update nu",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-microsoft-iis-met-actief-misbruik-update-nu",
+   "date": "2026-12-11T08:30:14.000Z",
+   "desc": "Er is een ernstige kwetsbaarheid gevonden in Microsoft Internet Information Services (IIS), met het nummer CVE-2026-105519. Deze kwetsbaarheid heeft een hoge risicoscore en wordt actief misbruikt. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als hoog. Het advies is om de beveiligingsupdate van Microsoft zo snel mogelijk te installeren.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Ernstige kwetsbaarheden in Citrix NetScaler ADC en Gateway",
+   "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-citrix-netscaler-adc-en-gateway",
+   "date": "2026-12-10T15:45:24.000Z",
+   "desc": "In Citrix NetScaler ADC, NetScaler Gateway en NetScaler SVM zijn meerdere ernstige kwetsbaarheden gevonden. Aanvallers kunnen hierdoor ongeoorloofd toegang krijgen tot systemen, systemen laten uitvallen of gevoelige informatie buitmaken. De kwetsbaarheden hebben ernstscores tot 9,4 op een schaal van 10. Zowel de kans op misbruik als de mogelijke schade is groot. Citrix heeft beveiligingsupdates ui",
    "cats": []
   },
   {
@@ -2578,14 +2577,6 @@
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-f5-networks-big-ip-access-policy-manager-actief-misbruikt",
    "date": "2026-12-10T08:59:46.000Z",
    "desc": "Er is een ernstige kwetsbaarheid gevonden in F5 Networks BIG-IP Access Policy Manager (APM), bekend als CVE-2026-145717. Deze kwetsbaarheid wordt actief misbruikt door aanvallers. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als hoog. Het advies is om de updates van F5 Networks zo snel mogelijk te installeren of de mitigerende maatregelen toe te",
-   "cats": []
-  },
-  {
-   "source": "NCSC",
-   "title": "Cybercriminelen misbruiken ticketstraat Van Gogh Museum",
-   "link": "https://www.ncsc.nl/ondernemersverhalen/cybercriminelen-misbruiken-ticketstraat-van-gogh-museum",
-   "date": "2026-12-10T08:21:12.000Z",
-   "desc": "Het Van Gogh Museum in hartje Amsterdam is met 2 miljoen bezoekers per jaar een van ’s lands best bezochte musea. Sinds 2007 verkoopt het museum tickets online, sinds maart 2018 zelfs uitsluitend. Die digitale ticketstraat bleek in 2024 interessant voor cybercriminelen. Zij gebruikten het systeem op grote schaal om gestolen creditcardgegevens te testen. De schade voor het museum liep op tot ruim e",
    "cats": []
   },
   {
