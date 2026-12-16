@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:52:20.644Z",
+ "updated": "2026-12-16T23:22:04.976Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,17 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "BelastingTelefoon naar Amerikaanse cloud",
+   "link": "https://ibestuur.nl/markt-en-overheid/inkoop-en-aanbesteding/belastingtelefoon-naar-amerikaanse-cloud",
+   "date": "2026-12-16T15:59:11.000Z",
+   "desc": "Staatssecretaris Eerenberg zet de huidige aanbesteding voor een nieuw klantcontactcentrum voort.",
+   "cats": [
+    "Markt en Overheid",
+    "Inkoop en aanbesteding"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Technologie leidt vaak niet tot minder werk: wie productiever wil worden, zal erop moeten sturen",
@@ -1650,17 +1661,6 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Rijk legt de lat voor inzet van sociale mediaplatforms hoger dan VNG",
-   "link": "https://ibestuur.nl/overheid-in-transitie/standaardisering/rijk-legt-lat-inzet-sociale-mediaplatforms-hoger-dan-vng",
-   "date": "2026-11-02T13:00:00.000Z",
-   "desc": "Dat is in ieder geval het voornemen, want het afwegingskader voor de rijksoverheid is nog niet klaar.",
-   "cats": [
-    "Overheid in Transitie",
-    "Standaardisering"
-   ]
-  },
-  {
    "source": "Binnenlands Bestuur",
    "title": "Van de 32 blockchainprojecten kwam alleen Emmen verder dan een pilot",
    "link": "https://www.binnenlandsbestuur.nl/digitaal/van-de-32-blockchainprojecten-kwam-er-1-verder-dan-een-pilot",
@@ -2131,23 +2131,6 @@
     "Sourcing & Vendor Management",
     "Vendor Management",
     "Rechtszaak"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Politie schakelt beruchte ransomware-groep Akira uit",
-   "link": "https://www.computable.nl/2026/12/15/politie-schakelt-beruchte-ransomware-groep-akira-uit/",
-   "date": "2026-12-15T10:41:12.000Z",
-   "desc": "Aan Akira, een van de grootste criminele organisaties op gebied van ransomware, is een gevoelige klap uitgedeeld. Belangrijk wapenfeit is dat de Nederlandse Politie de bulletproof hosting-provider m00nservice, die gebruikmaakt van Nederlandse digitale infrastructuur, heeft neergehaald.",
-   "cats": [
-    "Security & Risk",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Overheid",
-    "Cybercrime",
-    "Hack",
-    "losgeld",
-    "Ransomware"
    ]
   },
   {
