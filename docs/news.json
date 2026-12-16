@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:06:46.357Z",
+ "updated": "2026-12-16T00:57:41.448Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,50 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Overheid test digitale identiteitswallet in de zorg",
+   "link": "https://ibestuur.nl/overheid-in-transitie/dienstverlening/overheid-test-digitale-identiteitswallet-in-de-zorg",
+   "date": "2026-12-15T13:00:00.000Z",
+   "desc": "Zorgmedewerkers moeten straks met een digitale portemonnee kunnen aantonen wie ze zijn en welke beroepsrol ze vervullen.",
+   "cats": [
+    "Overheid in Transitie",
+    "Dienstverlening"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Geef mantelzorgers digitale vrijheid",
+   "link": "https://ibestuur.nl/data-en-ai/datagedreven-werken/geef-mantelzorgers-digitale-vrijheid",
+   "date": "2026-12-15T13:00:00.000Z",
+   "desc": "Mantelzorgers zijn onmisbaar, maar digitaal bestaan ze nauwelijks. Tijd voor een debat over wie namens de patiënt mag inloggen.",
+   "cats": [
+    "Data en AI",
+    "Datagedreven werken"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Kabinet gaat voorlopig geen grote cloudstresstest uitvoeren",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/kabinet-gaat-voorlopig-geen-grote-cloudstresstest-uitvoeren",
+   "date": "2026-12-15T09:49:07.000Z",
+   "desc": "De Microsoft-storing van november onderstreept volgens het kabinet de noodzaak van een alternatief voor Amerikaanse clouddiensten.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Bestuurders van grote bedrijven hebben ernstige zorgen over de dreiging van cyberaanvallen",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/grote-bedrijven-hebben-zorgen-over-dreiging-cyberaanvallen",
+   "date": "2026-12-15T09:31:52.000Z",
+   "desc": "Kan het bedrijfsleven rekenen op actieve steun van het kabinet, of is het zelf verantwoordelijk voor cybersecurity?",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Weinig zicht op effectiviteit cursussen digitaal burgerschap",
@@ -1617,198 +1661,6 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "E-zine Zorgvuldig & Open",
-   "link": "https://ibestuur.nl/overheid-in-transitie/informatiehuishouding/e-zine-zorgvuldig-en-open",
-   "date": "2026-10-29T10:26:34.000Z",
-   "desc": "Het rijksbrede programma Open Overheid en Informatiehuishouding loopt eind 2026 af. Maar het werk gaat door.",
-   "cats": [
-    "Overheid in Transitie",
-    "Informatiehuishouding"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Rijksambtenaren willen informatie goed bewaren, maar werkdruk zit in de weg",
-   "link": "https://ibestuur.nl/overheid-in-transitie/informatiehuishouding/te-veel-werkdruk-om-informatie-goed-te-kunnen-bewaren",
-   "date": "2026-10-29T10:00:00.000Z",
-   "desc": "Rijksmedewerkers vinden zorgvuldig omgaan met overheidsinformatie belangrijk. Toch lukt het niet altijd om documenten goed op te slaan",
-   "cats": [
-    "Overheid in Transitie",
-    "Informatiehuishouding"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Coalitie van twaalf maatschappelijke organisaties: Rijk moet stoppen met Facebook",
-   "link": "https://ibestuur.nl/digitalisering-en-democratie/desinformatie/maatschappelijke-coalitie-rijk-moet-stoppen-met-facebook",
-   "date": "2026-10-29T09:21:00.000Z",
-   "desc": "Volgens de coalitie blijven ernstige privacyrisico’s onopgelost en maakt het kabinet zich voor informatievoorziening afhankelijk van Meta.",
-   "cats": [
-    "Digitalisering en Democratie",
-    "Desinformatie"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Onderzoek: digitale afhankelijkheid Europa neemt alleen maar verder toe",
-   "link": "https://ibestuur.nl/markt-en-overheid/digitale-infrastructuur/digitale-afhankelijkheid-europa-neemt-alleen-maar-verder-toe",
-   "date": "2026-10-29T08:42:29.000Z",
-   "desc": "Voor besturingssystemen, zoekmachines en clouddiensten zijn Europese landen vrijwel volledig aangewezen op buitenlandse aanbieders.",
-   "cats": [
-    "Markt en Overheid",
-    "Digitale infrastructuur"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "NL Wallet: van ontwikkeling naar praktijk",
-   "link": "https://www.digitaleoverheid.nl/nieuws/nl-wallet-van-ontwikkeling-naar-praktijk/",
-   "date": "2026-12-14T08:36:47.000Z",
-   "desc": "Hoe kunnen professionals de NL Wallet gebruiken in hun dagelijkse werk? Een praktijktest in de zorg richt zich op digitaal identificeren, inloggen en ondertekenen.",
-   "cats": [
-    "Nieuws",
-    "Dezi",
-    "eIDAS",
-    "NL Wallet",
-    "praktijk"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "De PQC-transitie: “We hebben nog maar een paar jaar”",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/de-pqc-transitie-we-hebben-nog-maar-een-paar-jaar/",
-   "date": "2026-12-11T09:52:45.000Z",
-   "desc": "De overstap naar quantumveilige cryptografie is urgent. Tijdens een bijeenkomst in Den Haag deelden experts ontwikkelingen én tips rondom Post-Quantum Cryptografie.",
-   "cats": [
-    "Achtergrond",
-    "PQC",
-    "PQC-transitie",
-    "quantumcomputer",
-    "Quantumveilige cryptografie",
-    "weerbaarheid"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Digitalisering in 2026: dit waren onze hoogtepunten",
-   "link": "https://www.digitaleoverheid.nl/nieuws/digitalisering-in-2026-dit-waren-onze-hoogtepunten/",
-   "date": "2026-12-10T17:10:04.000Z",
-   "desc": "Van cyberveiligheid tot de opmars van AI, en meer aandacht voor digitale autonomie. In 2026 gebeurde er genoeg op het gebied van digitalisering bij de overheid.",
-   "cats": [
-    "Nieuws",
-    "2026",
-    "digitalisering",
-    "ontwikkelingen"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Nieuwe app helpt bij vergroten digitale autonomie",
-   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-bij-vergroten-digitale-autonomie/",
-   "date": "2026-12-07T13:39:08.000Z",
-   "desc": "Plannen om nieuwe IT-producten in te kopen? De gratis Soeverein-app helpt overheidsorganisaties om bewuste keuzes te maken op het gebied van digitale autonomie.",
-   "cats": [
-    "Nieuws",
-    "app",
-    "digitale autonomie",
-    "digitale soevereiniteit",
-    "nieuwsbrief-21-2026"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "AI en publieke dienstverlening: 3 inzichten",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/ai-en-publieke-dienstverlening-3-inzichten/",
-   "date": "2026-12-07T07:42:59.000Z",
-   "desc": "Steeds meer burgers en ondernemers gebruiken AI in hun contact met de overheid. Nieuw onderzoek brengt de kansen en aandachtspunten voor dienstverleners in beeld.",
-   "cats": [
-    "Achtergrond",
-    "achtergrond",
-    "AI (Artificial Intelligence)",
-    "Dienstverlening",
-    "nieuwsbrief-21-2026"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "“Elke partij had een taak en toch ging het niet goed”",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/elke-partij-had-een-taak-en-toch-ging-het-niet-goed/",
-   "date": "2026-12-03T07:23:08.000Z",
-   "desc": "Aldus Aart Los, opgavemanager Digitale Dienstverlening bij de VNG. Hij vertelt meer over verantwoordelijkheden verdelen en hoe je dat op een goede manier kunt doen.",
-   "cats": [
-    "Achtergrond",
-    "1 overheid",
-    "Dienstverlening",
-    "Digitale Dienstverlening",
-    "nieuwsbrief-21-2026",
-    "overheidsbrede dienstverlening",
-    "VNG"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Impact van digitale innovatie in beeld",
-   "link": "https://www.digitaleoverheid.nl/nieuws/impact-van-digitale-innovatie-in-beeld/",
-   "date": "2026-12-01T08:13:34.000Z",
-   "desc": "Verschillende innovaties konden in 2025 een vliegende start maken met hulp van het Innovatiebudget. Benieuwd naar de resultaten? Lees dan de nieuwe publicatie.",
-   "cats": [
-    "Nieuws",
-    "AI",
-    "Innovatie",
-    "innovatiebudget",
-    "nieuwsbrief-21-2026"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Zuid-Holland deelt digitale ontwikkelingen via monitor",
-   "link": "https://www.digitaleoverheid.nl/nieuws/zuid-holland-deelt-digitale-ontwikkelingen-via-monitor/",
-   "date": "2026-11-30T09:01:56.000Z",
-   "desc": "Welke digitale ambities heeft de provincie en wat speelt op het gebied van AI, digitale autonomie en informatieveiligheid? Bekijk het in de nieuwe Monitor Digitaal.",
-   "cats": [
-    "Nieuws",
-    "Monitor",
-    "nieuwsbrief-21-2026",
-    "open source",
-    "provincies",
-    "Zuid-Holland"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Beluister de nieuwe IPO-podcast over digitale autonomie",
-   "link": "https://www.digitaleoverheid.nl/nieuws-nds/beluister-de-nieuwe-ipo-podcast-over-digitale-autonomie/",
-   "date": "2026-11-26T10:24:32.000Z",
-   "desc": "Hoe komen we van de bestuurlijke dynamiek rondom digitale autonomie tot veranderingen in de praktijk? Je hoort het in deze podcast van het Interprovinciaal Overleg.",
-   "cats": [
-    "NDS nieuws",
-    "digitale autonomie",
-    "Interprovenciaal Overleg",
-    "IPO",
-    "ndsnieuwsbrief-5-2026",
-    "podcast",
-    "provincies"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Evaluatie BIO2: uitvoering grootste uitdaging",
-   "link": "https://www.digitaleoverheid.nl/nieuws/evaluatie-bio2-uitvoering-grootste-uitdaging/",
-   "date": "2026-11-25T08:15:19.000Z",
-   "desc": "Zo hebben organisaties vragen over de toepassing van maatregelen op basis van risico's. Resultaten van de evaluatie helpen bij de ontwikkeling van BIO-versie 2.0.",
-   "cats": [
-    "Nieuws",
-    "AI",
-    "BIO2",
-    "cybersecurity",
-    "digitale autonomie",
-    "digitale weerbaarheid",
-    "nieuwsbrief-21-2026",
-    "Quantumveilige cryptografie"
-   ]
-  },
-  {
    "source": "Binnenlands Bestuur",
    "title": "Weinig zicht op effectiviteit cursussen digitaal burgerschap",
    "link": "https://www.binnenlandsbestuur.nl/digitaal/weinig-zicht-op-effectiviteit-cursussen-digitaal-burgerschap",
@@ -2128,25 +1980,28 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Hack bij 82 Vlaamse gemeenten leidt tot roep om collectieve cyberveiligheid",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/hack-bij-82-vlaamse-gemeenten-leidt-tot-oproep",
-   "date": "2026-11-27T12:00:00.000Z",
-   "desc": "Een grootschalige cyberaanval bij een ICT-leverancier van 82 Vlaamse gemeenten heeft geleid tot de diefstal van persoonsgegevens van naar schatting 1,2 miljoen inwoners. De Vereniging van Vlaamse Steden en Gemeenten (VVSG) grijpt het incident aan om bij de Vlaamse overheid aan te dringen op een collectieve aanpak van cyberveiligheid. Gemeenten zijn volgens de vereniging onvoldoende in staat om zel",
+   "source": "Gemeente.nu",
+   "title": "Kabinet trekt extra miljoenen uit voor aanpak energiearmoede",
+   "link": "https://www.gemeente.nu/ruimte-milieu/energie/kabinet-trekt-extra-miljoenen-uit-voor-aanpak-energiearmoede/",
+   "date": "2026-12-15T08:35:39.000Z",
+   "desc": "Het kabinet wil met een meerjarig energiearmoedeoffensief voorkomen dat huishoudens uit angst voor een hoge energierekening in de kou zitten. Naast financiële ondersteuning vanuit het Noodfonds Energie zet het kabinet in op de aanpak van verborgen energiearmoede en de verduurzaming van woningen. Dat schrijft minister Vijlbrief van Sociale Zaken en Werkgelegenheid aan de Tweede Kamer. ... lees verd",
    "cats": [
-    "digitaal",
-    "cyberveiligheid"
+    "Energie",
+    "energiearmoede",
+    "energierekening"
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Wie beschermt slachtoffers wanneer hun data op straat liggen?",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/bescherming-slachtoffers-bij-datadiefstal",
-   "date": "2026-11-27T09:06:55.000Z",
-   "desc": "Zij zet zich in voor vrouwen en minderheden die extra hard worden geraakt bij een datalek. Hij is een vertrouwd gezicht in de vaste Kamercommissie Digitale Zaken. Cybersecurityexpert Chantal Stekelenburg en Henk Vermeer, fractievoorzitter van de BoerBurgerBeweging (BBB), beschouwen zichzelf allebei als kritisch techoptimist. En ze hebben wel meer gemeen.",
+   "source": "Gemeente.nu",
+   "title": "Onderwijsongelijkheid reikt verder dan het ouderlijk gezin",
+   "link": "https://www.gemeente.nu/sociaal/onderwijs/onderwijsongelijkheid-reikt-verder-dan-het-ouderlijk-gezin/",
+   "date": "2026-12-15T07:22:09.000Z",
+   "desc": "Kinderen van hoogopgeleide ouders presteren gemiddeld beter op school. Uit nieuw onderzoek onder leiding van de Vrije Universiteit Amsterdam (VU) blijkt dat niet alleen erfelijkheid en opvoeding, maar ook de bredere familieomgeving hierbij een belangrijke rol spelen. Onderzoekers onder leiding van VU-biologisch psycholoog Elsje van Bergen analyseerden gegevens van ruim een half miljoen Noorse kind",
    "cats": [
-    "digitaal",
-    "cyberveiligheid"
+    "Onderwijs",
+    "kinderopvang",
+    "onderwijs",
+    "school"
    ]
   },
   {
@@ -2251,31 +2106,53 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Even naar de wc? In de meeste gemeenten lastig, stappenplan moet helpen",
-   "link": "https://www.gemeente.nu/ruimte-milieu/even-naar-de-wc-in-de-meeste-gemeenten-lastig-stappenplan-moet-helpen/",
-   "date": "2026-12-09T13:28:56.000Z",
-   "desc": "Eén op de vier Nederlanders blijft regelmatig thuis uit angst om onderweg geen wc te vinden. Gemeenten kunnen dat veranderen, maar slechts 13 van de 342 gemeenten halen een voldoende voor wc-vriendelijkheid. Een vernieuwd WC Stappenplan, gemaakt met inbreng van de VNG, moet gemeenten op weg helpen.",
+   "source": "Computable",
+   "title": "8Vance sleept UWV voor de rechter",
+   "link": "https://www.computable.nl/2026/12/15/8vance-sleept-uwv-voor-de-rechter/",
+   "date": "2026-12-15T11:59:31.000Z",
+   "desc": "8Vance heeft een kort geding aangespannen tegen het UWV (Uitvoeringsinstituut Werknemersverzekeringen). De rechtszaak staat voor morgenmiddag op de rol. In deze procedure heeft het matchingsoftwarebedrijf onder andere gevorderd dat de uitvoeringsorganisatie het besluit om te stoppen met de Bemiddeli",
    "cats": [
-    "Leefomgeving",
-    "Ruimte & Milieu",
-    "inclusie",
-    "toegankelijkheid",
-    "toiletten",
-    "VNG",
-    "wc-beleid"
+    "IT Strategy & Governance",
+    "IT Governance & Control",
+    "IT Industry news",
+    "Outsourcing",
+    "Overheid",
+    "Sourcing & Vendor Management",
+    "Vendor Management",
+    "Rechtszaak"
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Nieuwe aanpak moet scootmobielen veiliger maken",
-   "link": "https://www.gemeente.nu/verkeer/nieuwe-aanpak-moet-scootmobielen-veiliger-maken/",
-   "date": "2026-12-09T09:15:59.000Z",
-   "desc": "Minister Karremans van Infrastructuur en Waterstaat wil de verkeersveiligheid van gehandicaptenvoertuigen verbeteren en oneigenlijk gebruik tegengaan. De minister kiest voor een integrale aanpak, gericht op infrastructuur, voertuigveiligheid, gebruikers en samenwerking. Een aparte nationale typegoedkeuring voor snelle gehandicaptenvoertuigen komt er niet. In Nederland zijn naar schatting 250.000 g",
+   "source": "Computable",
+   "title": "Politie schakelt beruchte ransomware-groep Akira uit",
+   "link": "https://www.computable.nl/2026/12/15/politie-schakelt-beruchte-ransomware-groep-akira-uit/",
+   "date": "2026-12-15T10:41:12.000Z",
+   "desc": "Aan Akira, een van de grootste criminele organisaties op gebied van ransomware, is een gevoelige klap uitgedeeld. Belangrijk wapenfeit is dat de Nederlandse Politie de bulletproof hosting-provider m00nservice, die gebruikmaakt van Nederlandse digitale infrastructuur, heeft neergehaald.",
    "cats": [
-    "Verkeer",
-    "scootmobiel",
-    "Verkeersveiligheid"
+    "Security & Risk",
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "Overheid",
+    "Cybercrime",
+    "Hack",
+    "losgeld",
+    "Ransomware"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Nieuwe Surfcert BV wordt Csirt voor hogescholen en universiteiten",
+   "link": "https://www.computable.nl/2026/12/15/nieuwe-surfcert-bv-wordt-csirt-voor-hogescholen-en-universiteiten/",
+   "date": "2026-12-15T06:15:00.000Z",
+   "desc": "Surf krijgt een nieuwe dochter die het Computer Security Incident Response Team (Csirt) wordt voor door de overheid gefinancierde hogescholen en universiteiten. Minister Rianne Letschert (Onderwijs, Cultuur en Wetenschap) wil Surfcert BV oprichten. Dat blijkt uit een brief aan de Tweede Kamer.",
+   "cats": [
+    "IT Strategy & Governance",
+    "IT Industry news",
+    "Overheid",
+    "Security & Risk",
+    "Csirt",
+    "security",
+    "weerbaarheid"
    ]
   },
   {
@@ -2290,36 +2167,6 @@
     "Data Protection",
     "Overheid",
     "Fintech"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Overheid moet eind 2027 plan voor digitale autonomie hebben",
-   "link": "https://www.computable.nl/2026/12/14/overheid-moet-eind-2027-plan-voor-digitale-autonomie-hebben/",
-   "date": "2026-12-14T06:15:00.000Z",
-   "desc": "Het kabinet wil de digitale afhankelijkheid van niet-Europese technologiebedrijven terugdringen. Daarvoor is een routekaart opgesteld voor de periode 2026 tot 2030. Alle overheidsorganisaties moeten uiterlijk eind 2027 een eigen actieplan voor digitale autonomie hebben.",
-   "cats": [
-    "IT Strategy & Governance",
-    "Overheid",
-    "Soevereiniteit",
-    "digitale autonomie",
-    "Open standaarden"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Opensource helpt overheid met privacy en uitvoering toeslagen",
-   "link": "https://www.computable.nl/2026/12/11/opensource-helpt-overheid-met-privacy-en-uitvoering-toeslagen/",
-   "date": "2026-12-11T14:15:00.000Z",
-   "desc": "Het Innovatiebudget Digitale Overheid heeft dertien digitaliseringsprojecten een vliegende start gegeven. Twee opvallende resultaten zijn een opensourcetool voor automatische anonimisering van documenten en een flexibel rekenhart voor de uitvoering van complexe overheidsregelingen.",
-   "cats": [
-    "Overheid",
-    "Artificial Intelligence",
-    "Data Privacy",
-    "Regulatory Compliance",
-    "chatbot",
-    "Opensource",
-    "subsidie"
    ]
   },
   {
@@ -2477,22 +2324,11 @@
    ]
   },
   {
-   "source": "AG Connect",
-   "title": "Teun van der Vorm, algemeen directeur DICTU: ‘Vakmanschap is het uitgangspunt’",
-   "link": "https://www.agconnect.nl/maatschappij/overheid/vakmanschap-is-het-uitgangspunt",
-   "date": "2026-10-29T08:29:58.000Z",
-   "desc": "‘Het is een soort common understanding dat we meer moeten samenwerken.'",
-   "cats": [
-    "Maatschappij",
-    "Overheid"
-   ]
-  },
-  {
    "source": "NCSC",
-   "title": "Update: actief misbruik van kwetsbaarheid in Microsoft .NET Framework",
-   "link": "https://www.ncsc.nl/alerts/update-actief-misbruik-van-kwetsbaarheid-in-microsoft-net-framework",
-   "date": "2026-12-11T15:53:00.000Z",
-   "desc": "Sinds het bericht van 9 december is er aanvullende informatie beschikbaar. Het gaat met name om bevestigde scan- en aanvalspogingen op CVE-2026-142748, publiek beschikbare aanvalscode, en extra maatregelen om herhaald misbruik te voorkomen.",
+   "title": "Update: actief misbruik van kwetsbaarheid in Microsoft .NET Framework (NemesIIS)",
+   "link": "https://www.ncsc.nl/alerts/update-actief-misbruik-van-kwetsbaarheid-in-microsoft-net-framework-nemesiis",
+   "date": "2026-12-15T16:30:00.000Z",
+   "desc": "Dit is de tweede update op dit bericht, omdat sinds 15 december nieuwe ontwikkelingen zijn bevestigd. Zo is er grootschalig misbruik van de kwetsbaarheid met CVE-2026-142748. Ook is er een NemesIIS-worm waargenomen waardoor aanvallen ook vanuit gecompromitteerde systemen plaatsvinden. Om het risico te beperken moeten beide patches worden geïnstalleerd en servers worden herstart. Systemen die niet ",
    "cats": []
   },
   {
