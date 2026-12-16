@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:57:41.448Z",
+ "updated": "2026-12-16T15:52:20.644Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,83 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Technologie leidt vaak niet tot minder werk: wie productiever wil worden, zal erop moeten sturen",
+   "link": "https://ibestuur.nl/overheid-in-transitie/management-en-bedrijfsvoering/wie-productiever-wil-worden-zal-erop-moeten-sturen",
+   "date": "2026-12-16T14:00:00.000Z",
+   "desc": "Wouter Welling zou graag zien dat het topmanagement productiviteitswinst als indicator gebruikt en dat middenmanagers daar op gaan sturen.",
+   "cats": [
+    "Overheid in Transitie",
+    "Management en bedrijfsvoering"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Meer grip op IT-programma’s met ‘integrale inhoudelijke regie’",
+   "link": "https://ibestuur.nl/overheid-in-transitie/management-en-bedrijfsvoering/grip-op-it-programmas-met-integrale-inhoudelijke-regie",
+   "date": "2026-12-16T14:00:00.000Z",
+   "desc": "Richt een’Veranderkern’ in: een klein, multidisciplinair team dat in een groot IT-programma de inhoudelijke samenhang bewaakt",
+   "cats": [
+    "Overheid in Transitie",
+    "Management en bedrijfsvoering"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "VNG wil scherper digitaal toezicht op eigen ambtenaren",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/vng-wil-scherper-digitaal-toezicht-op-eigen-ambtenaren",
+   "date": "2026-12-16T13:10:28.000Z",
+   "desc": "Gemeenten moeten afwijkend gebruik van hun informatiesystemen eerder signaleren om misbruik door eigen medewerkers tegen te gaan.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Gemeentelijke organisaties houden AI-gebruik ambtenaren niet bij",
+   "link": "https://ibestuur.nl/data-en-ai/toepassingen/gemeenten-houden-ai-gebruik-ambtenaren-niet-bij",
+   "date": "2026-12-16T13:06:37.000Z",
+   "desc": "Van de ondervraagde medewerkers in de gemeentelijke sector gebruikt 95 procent AI tijdens het werk, bijna de helft zelfs dagelijks.",
+   "cats": [
+    "Data en AI",
+    "Toepassingen"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Van de 32 blockchainprojecten kwam er 1 verder dan een pilot",
+   "link": "https://ibestuur.nl/markt-en-overheid/innovatie/van-de-32-blockchainprojecten-kwam-er-1-verder-dan-een-pilot",
+   "date": "2026-12-16T11:24:54.000Z",
+   "desc": "Tien jaar na de blockchainhype is de vraag nog steeds relevant: 'waarom doen we dit met deze technologie?'",
+   "cats": [
+    "Markt en Overheid",
+    "Innovatie"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Handen uit de mouwen, voordat we compleet de moeder gehackt worden",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/handen-uit-de-mouwen-voordat-we-compleet-gehackt-worden",
+   "date": "2026-12-16T10:13:08.000Z",
+   "desc": "Echte mensen moeten met hun handen aan kwetsbare en fragiele systemen gaan zitten, en wel nu.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Gemeenten krijgen rechtstreeks toegang tot politiegegevens voor aanpak zorgfraude",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/fraude/gemeenten-krijgen-toegang-politiegegevens-voor-zorgfraude",
+   "date": "2026-12-16T09:42:59.000Z",
+   "desc": "Onder meer de Arbeidsinspectie, de FIOD en de Marechaussee kunnen later dit jaar de gegevens met gemeenten delen",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Fraude"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Overheid test digitale identiteitswallet in de zorg",
@@ -1584,80 +1661,36 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Kabinet steunt EU Kids Act",
-   "link": "https://ibestuur.nl/digitale-toekomst-eu/eu-wetgeving/kabinet-steunt-eu-kids-act",
-   "date": "2026-11-02T11:32:38.000Z",
-   "desc": "De voorgestelde leeftijdscontrole en het verplichte ouderlijk toezicht roepen wel vragen op over privacy, grondrechten en kansengelijkheid",
+   "source": "Binnenlands Bestuur",
+   "title": "Van de 32 blockchainprojecten kwam alleen Emmen verder dan een pilot",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/van-de-32-blockchainprojecten-kwam-er-1-verder-dan-een-pilot",
+   "date": "2026-12-16T14:00:00.000Z",
+   "desc": "Promovendus Koen van Hove, specialist op het gebied van computernetwerken en distributed computing, doet vanuit de Universiteit Twente onderzoek naar de blockchainpilots die ongeveer 10 jaar geleden bij de overheid als paddenstoelen uit de grond schoten. Zijn conclusie: van de 32 projecten is er slechts één verder gekomen dan de pilot.",
    "cats": [
-    "Digitale Toekomst EU",
-    "EU-wetgeving"
+    "digitaal",
+    "privacy"
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Reconstructie: Hoe het Rijk jarenlang worstelde met Meta en uiteindelijk verloor",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/hoe-het-rijk-jarenlang-worstelde-met-meta-en-verloor",
-   "date": "2026-11-02T11:02:06.000Z",
-   "desc": "Privacyjuristen wilden stoppen met Facebook, maar communicatiebelangen gaven de doorslag om toch te blijven.",
+   "source": "Binnenlands Bestuur",
+   "title": "Gemeentelijke organisaties houden AI-gebruik ambtenaren niet bij",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeenten-houden-ai-gebruik-ambtenaren-niet-bij",
+   "date": "2026-12-16T12:00:00.000Z",
+   "desc": "Het gebruik van kunstmatige intelligentie op de gemeentelijke werkvloer loopt ver vooruit op de organisatorische inbedding ervan. Van de ondervraagde medewerkers in de gemeentelijke sector gebruikt 95 procent AI tijdens het werk, bijna de helft zelfs dagelijks. Slechts 4 procent ziet AI als structureel ingebed in de eigen organisatie.",
    "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
+    "digitaal",
+    "kunstmatige intelligentie"
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "335 dagen na Solvinity-verbod: hebben we meer zeggenschap?",
-   "link": "https://ibestuur.nl/markt-en-overheid/inkoop-en-aanbesteding/335-dagen-na-solvinity-verbod-hebben-we-meer-zeggenschap",
-   "date": "2026-11-02T09:26:39.000Z",
-   "desc": "De overheid heeft ingegrepen, maar hoeveel groter is daarmee haar feitelijke handelingsruimte geworden?",
+   "source": "Binnenlands Bestuur",
+   "title": "VNG wil scherper digitaal toezicht op eigen ambtenaren",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/vng-wil-scherper-digitaal-toezicht-op-eigen-ambtenaren",
+   "date": "2026-12-16T11:00:00.000Z",
+   "desc": "&nbsp;Gemeenten moeten niet alleen beducht zijn op hackers van buitenaf, maar ook scherper toezien op het digitale gedrag van hun eigen medewerkers. De Vereniging van Nederlandse Gemeenten (VNG) pleit voor doorlopende monitoring van gemeentelijke informatiesystemen, zodat ongebruikelijke raadplegingen van persoonsgegevens en verdachte wijzigingen in basisregistraties eerder aan het licht komen. Da",
    "cats": [
-    "Markt en Overheid",
-    "Inkoop en aanbesteding"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "De kracht van collectieve intelligentie",
-   "link": "https://ibestuur.nl/markt-en-overheid/innovatie/de-kracht-van-collectieve-intelligentie",
-   "date": "2026-11-01T10:52:00.000Z",
-   "desc": "Bij LEF Future Centers ontstaan nieuwe perspectieven op vastgelopen dossiers en complexe maatschappelijke vraagstukken.",
-   "cats": [
-    "Markt en Overheid",
-    "Innovatie"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Autoriteit Persoonsgegevens heft verscherpt toezicht Zuid-Holland op",
-   "link": "https://ibestuur.nl/data-en-ai/ethiek/ap-heft-verscherpt-toezicht-zuid-holland-op",
-   "date": "2026-10-30T13:38:58.000Z",
-   "desc": "De provincie stond sinds begin 2024 onder extra toezicht, onder meer om de ondermaatse aanpak van een datalek.",
-   "cats": [
-    "Data en AI",
-    "Ethiek"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Ook ChatGPT-gesprekken van ambtenaren kunnen openbaar worden via Woo",
-   "link": "https://ibestuur.nl/data-en-ai/toepassingen/gesprekken-van-ambtenaren-met-chatgpt-kunnen-openbaar-worden",
-   "date": "2026-10-30T10:42:15.000Z",
-   "desc": "Bestaande wetgeving is in beginsel ook van toepassing op gesprekken met generatieve AI, toch ontstaan er ook nieuwe vraagstukken.",
-   "cats": [
-    "Data en AI",
-    "Toepassingen"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "SLM Cloud: Microsoft Edge scoort slechter op privacy dan alternatieven",
-   "link": "https://ibestuur.nl/markt-en-overheid/inkoop-en-aanbesteding/browser-edge-scoort-slechter-op-privacy-dan-alternatieven",
-   "date": "2026-10-30T09:35:38.000Z",
-   "desc": "Uit een onderzoek naar vier verschillende browsers komt Microsoft Edge for Business uit de bus als minst privacyvriendelijk.",
-   "cats": [
-    "Markt en Overheid",
-    "Inkoop en aanbesteding"
+    "digitaal",
+    "cyberveiligheid"
    ]
   },
   {
@@ -1925,58 +1958,16 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Overheden investeren in AI, maar meten zelden wat het oplevert",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/overheden-investeren-in-ai-meten-zelden-wat-het-oplevert",
-   "date": "2026-12-01T14:30:03.000Z",
-   "desc": "Overheden wereldwijd investeren flink in AI om hun dienstverlening te verbeteren en hun productiviteit te verhogen, maar bewijs dat de investeringen ook doen waarvoor ze bedoeld zijn, ontbreekt vaak. Dat concludeert de internationale Organisatie voor Economische Samenwerking en Ontwikkeling (OECD).",
+   "source": "Gemeente.nu",
+   "title": "Financiële reserves van gemeenten namen verder toe in 2025",
+   "link": "https://www.gemeente.nu/bedrijfsvoering/financien/financiele-reserves-van-gemeenten-namen-verder-toe-in-2025/",
+   "date": "2026-12-16T07:51:38.000Z",
+   "desc": "Gemeenten hebben in 2025 gezamenlijk een financieel overschot van € 2,78 miljard gerealiseerd, terwijl zij vooraf rekening hielden met een tekort van € 700 miljoen. De gemeentelijke reserves zijn inmiddels opgelopen tot € 46 miljard.",
    "cats": [
-    "digitaal",
-    "kunstmatige intelligentie"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Campagne tegen ‘sluipwetten’ roept op om burgemeester te mailen",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/campagne-tegen-sluipwetten-roept-op-burgemeester-te-mailen",
-   "date": "2026-11-30T13:03:28.000Z",
-   "desc": "Digitale burgerrechtenorganisatie Bits of Freedom richt de pijlen in een nieuwe campagne op burgemeesters. De campagne draait om twee ‘sluipwetten’, die volgens de organisatie moeten worden tegengehouden omdat ze een bedreiging zouden vormen voor fundamentele rechten van burgers.",
-   "cats": [
-    "digitaal",
-    "privacy"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Leidraad ACM en AP: Chatbot is geen vervanging voor een medewerker",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/acm-en-ap-chatbot-is-geen-vervanging-voor-een-medewerker",
-   "date": "2026-11-30T11:00:00.000Z",
-   "desc": "De overheid wil slagvaardiger en efficiënter werken en de chatbot lijkt daarvoor een voor de hand liggend middel. Altijd bereikbaar, direct antwoord, minder druk op het klantcontactcentrum. Maar de Autoriteit Consument & Markt (ACM) en de Autoriteit Persoonsgegevens (AP) plaatsen een fors voorbehoud.",
-   "cats": [
-    "digitaal",
-    "ethiek"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Cyber Security Raad: overheid legt te veel verantwoordelijkheid bij burger",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/overheid-legt-te-veel-verantwoordelijkheid-bij-burger",
-   "date": "2026-11-30T08:56:21.000Z",
-   "desc": "De overheid doet een te groot beroep op de zelfredzaamheid van burgers als het gaat om hun digitale veiligheid. In plaats van mensen met bewustwordingscampagnes voortdurend te wijzen op de gevaren van het internet, zouden de overheid en het bedrijfsleven veel meer moeten doen om die gevaren weg te nemen. Dat stelt de Cyber Security Raad (CSR) in het maandag verschenen adviesrapport Ongemerkt veili",
-   "cats": [
-    "digitaal",
-    "cyberveiligheid"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Open data worden pas bruikbaar in samenhang",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/open-data-worden-pas-bruikbaar-in-samenhang",
-   "date": "2026-11-30T05:00:00.000Z",
-   "desc": "Elke gemeente heeft data genoeg. CBS, Kadaster, RIVM, DUO en de Iv3 publiceren per gemeente, per buurt en vaak per pand. Die cijfers staan in begrotingen, nota's en monitors. Toch legt een gemeente deze bronnen zelden naast elkaar om haar eigen vragen uit te zoeken. Elke bron wordt gelezen in het domein waar hij vandaan komt: de energielabels bij duurzaamheid, het inkomen bij het sociaal domein, d",
-   "cats": [
-    "digitaal",
-    "informatiehuishouding"
+    "Financiën",
+    "begroting",
+    "financien",
+    "reserves"
    ]
   },
   {
@@ -2093,16 +2084,36 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Nieuw afwegingskader voor sloop en renovatie van huurwoningen",
-   "link": "https://www.gemeente.nu/ruimte-milieu/wonen/afwegingskader-voor-sloop-huurwoningen-moet-bewonersbelangen-borgen/",
-   "date": "2026-12-10T06:07:00.000Z",
-   "desc": "Woningcorporaties moeten bij een besluit over de sloop van sociale huurwoningen zorgvuldig afwegen of renovatie of bouwen op een andere locatie een alternatief is. Minister Boekholt-O’Sullivan van Volkshuisvesting en Ruimtelijke Ordening werkt aan een afwegingskader waarin ook de sociale waarde van bestaande gemeenschappen wordt meegenomen. Dat schrijft de minister in antwoord op Kamervragen over ",
+   "source": "Computable",
+   "title": "Nederlandse cyberoperaties tegen Rusland kwetsbaar door lek",
+   "link": "https://www.computable.nl/2026/12/16/nederlandse-cyberoperaties-tegen-rusland-kwetsbaar-door-lek/",
+   "date": "2026-12-16T10:24:20.000Z",
+   "desc": "Toekomstige offensieve cyberoperaties die Nederland uitvoert tegen Rusland, worden mogelijk minder effectief. Nu veel concrete details via de Volkskrant zijn uitgelekt, kan Rusland beter vaststellen hoe deze operaties worden uitgevoerd, onder welk mandaat en in welk samenwerkingsverband.",
    "cats": [
-    "Wonen",
-    "huisvestingsbeleid",
-    "sociale huurwoning",
-    "woningcorporatie"
+    "Security & Risk",
+    "Overheid",
+    "Security Operations",
+    "Cyberaanval"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Nederlands ai-veiligheidsinstituut broodnodig",
+   "link": "https://www.computable.nl/2026/12/16/nederlands-ai-veiligheidsinstituut-broodnodig/",
+   "date": "2026-12-16T07:00:00.000Z",
+   "desc": "Nederland moet een eigen 'AI Impact Safety Institute' (NL-Aisi) oprichten om beter voorbereid te zijn op de kansen en risico's van kunstmatige intelligentie. Het beste is om klein te beginnen met een wendbaar onderzoekslab dat zich richt op de impact van ai op nationale veiligheid en maatschappij.",
+   "cats": [
+    "Overheid",
+    "Data & AI",
+    "Data & AI Governance",
+    "IT Industry news",
+    "IT Strategy",
+    "IT Strategy & Governance",
+    "IT Strategy & Transformation",
+    "Leadership & organisation",
+    "Security & Risk",
+    "AI",
+    "weerbaarheid"
    ]
   },
   {
@@ -2137,36 +2148,6 @@
     "Hack",
     "losgeld",
     "Ransomware"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Nieuwe Surfcert BV wordt Csirt voor hogescholen en universiteiten",
-   "link": "https://www.computable.nl/2026/12/15/nieuwe-surfcert-bv-wordt-csirt-voor-hogescholen-en-universiteiten/",
-   "date": "2026-12-15T06:15:00.000Z",
-   "desc": "Surf krijgt een nieuwe dochter die het Computer Security Incident Response Team (Csirt) wordt voor door de overheid gefinancierde hogescholen en universiteiten. Minister Rianne Letschert (Onderwijs, Cultuur en Wetenschap) wil Surfcert BV oprichten. Dat blijkt uit een brief aan de Tweede Kamer.",
-   "cats": [
-    "IT Strategy & Governance",
-    "IT Industry news",
-    "Overheid",
-    "Security & Risk",
-    "Csirt",
-    "security",
-    "weerbaarheid"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Intersolve hervat deel diensten, cadeaukaarten nog onbruikbaar",
-   "link": "https://www.computable.nl/2026/12/14/intersolve-hervat-deel-diensten-cadeaukaarten-nog-onbruikbaar/",
-   "date": "2026-12-14T15:21:31.000Z",
-   "desc": "Betaaldienstverlener Intersolve hervat stapsgewijs een deel van zijn dienstverlening na de cyberaanval die het betalingsverkeer bij verschillende organisaties ontregelde. Cadeaukaarten blijven voorlopig onbruikbaar.",
-   "cats": [
-    "Security & Risk",
-    "Application & Data Security",
-    "Data Protection",
-    "Overheid",
-    "Fintech"
    ]
   },
   {
@@ -2325,10 +2306,26 @@
   },
   {
    "source": "NCSC",
+   "title": "Ernstige kwetsbaarheden in Oracle Database Server",
+   "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-oracle-database-server",
+   "date": "2026-12-16T14:09:49.000Z",
+   "desc": "Er zijn drie ernstige kwetsbaarheden gevonden in Oracle Database Server waaronder in de onderdelen Oracle Text en XML Database. Twee van deze kwetsbaarheden hebben een zeer hoge risicoscore van 9,8 en 9,9 op een schaal van 10. De kans op misbruik en de mogelijke schade worden door het NCSC als hoog beoordeeld.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in Apple macOS-producten en Safari",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-macos-producten-en-safari",
+   "date": "2026-12-16T13:21:39.000Z",
+   "desc": "Apple heeft meerdere kwetsbaarheden verholpen met het uitbrengen van macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het NCSC adviseert om de beschikbare software-updates zo snel mogelijk te installeren om risicos te be",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
    "title": "Update: actief misbruik van kwetsbaarheid in Microsoft .NET Framework (NemesIIS)",
    "link": "https://www.ncsc.nl/alerts/update-actief-misbruik-van-kwetsbaarheid-in-microsoft-net-framework-nemesiis",
    "date": "2026-12-15T16:30:00.000Z",
-   "desc": "Dit is de tweede update op dit bericht, omdat sinds 15 december nieuwe ontwikkelingen zijn bevestigd. Zo is er grootschalig misbruik van de kwetsbaarheid met CVE-2026-142748. Ook is er een NemesIIS-worm waargenomen waardoor aanvallen ook vanuit gecompromitteerde systemen plaatsvinden. Om het risico te beperken moeten beide patches worden geïnstalleerd en servers worden herstart. Systemen die niet ",
+   "desc": "Dit is de tweede update op dit bericht, omdat sinds 15 december nieuwe ontwikkelingen zijn bevestigd. Zo is er grootschalig misbruik van de kwetsbaarheid CVE-2026-142748. Ook is er een NemesIIS-worm waargenomen waardoor aanvallen ook vanuit gecompromitteerde systemen plaatsvinden. Om het risico te beperken moeten beide patches worden geïnstalleerd en servers worden herstart. Systemen die niet zijn",
    "cats": []
   },
   {
@@ -4872,7 +4869,7 @@
    "title": "Meerderheid ransomware-slachtoffers had geen back-up",
    "link": "https://www.ncsc.nl/nieuws/meerderheid-ransomware-slachtoffers-had-geen-back-up",
    "date": "2024-02-23T16:25:06.000Z",
-   "desc": "",
+   "desc": "Van de Nederlandse bedrijven en organisaties die in 2023 slachtoffer waren van ransomware, beschikte 58% niet over een back-up. Dit blijkt uit het Jaarbeeld Ransomware 2023, dat deze week gepubliceerd is. Voor dit jaarbeeld is gekeken naar Nederlandse bedrijven en organisaties met meer dan 100 medewerkers. In dit artikel zet het Digital Trust Center (DTC) een aantal opvallende zaken op een rij.",
    "cats": []
   },
   {
