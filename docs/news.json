@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:22:04.976Z",
+ "updated": "2026-12-17T11:30:20.606Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,28 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Kamer mist regie bij AI-dreiging, kabinet wil geen regeringscommissaris",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/kamer-mist-regie-bij-ai-dreiging",
+   "date": "2026-12-17T11:04:05.000Z",
+   "desc": "Sectorale taakverdeling tussen bewindslieden leidt tot frustratie bij Kamerleden over gebrek aan daadkracht.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Amsterdam verwacht hogere Microsoftrekening, ondanks streven naar onafhankelijkheid",
+   "link": "https://ibestuur.nl/markt-en-overheid/inkoop-en-aanbesteding/amsterdam-verwacht-hogere-microsoftrekening",
+   "date": "2026-12-17T09:51:39.000Z",
+   "desc": "Structurele gunstige financiële effecten van meer digitale autonomie worden pas na 2030 verwacht.",
+   "cats": [
+    "Markt en Overheid",
+    "Inkoop en aanbesteding"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "BelastingTelefoon naar Amerikaanse cloud",
@@ -1639,25 +1661,163 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Negatieve reacties op X grote aanjager van bereik overheidscommunicatie",
-   "link": "https://ibestuur.nl/digitalisering-en-democratie/desinformatie/negatieve-reacties-aanjager-van-bereik-overheidscommunicatie",
-   "date": "2026-11-02T15:00:00.000Z",
-   "desc": "Ambtenaren waarschuwden voor haat en polarisatie op het platform X. De communicatieafdeling wilde X behouden vanwege het grote bereik.",
+   "source": "Digitale Overheid",
+   "title": "Hoe verder na 5 jaar programma Open Overheid?",
+   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-verder-na-5-jaar-programma-open-overheid/",
+   "date": "2026-12-16T10:17:46.000Z",
+   "desc": "Na 5 jaar stopt het programma Open Overheid. Overheidsorganisaties bouwen verder aan een betere informatiehuishouding en openbaarmaking van overheidsinformatie.",
    "cats": [
-    "Digitalisering en Democratie",
-    "Desinformatie"
+    "Nieuws",
+    "Actieve openbaarmaking",
+    "Archiefwet",
+    "archiefwet 2026",
+    "Digitale informatievoorziening",
+    "informatiehuishouding",
+    "open overheid",
+    "Programma Open Overheid",
+    "RDDI",
+    "wet open overheid"
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Hoe stuur je de staatssecretaris Digitale Economie en Soevereiniteit een PDF?",
-   "link": "https://ibestuur.nl/overheid-in-transitie/dienstverlening/hoe-stuur-je-de-staatssecretaris-een-pdf",
-   "date": "2026-11-02T14:49:13.000Z",
-   "desc": "Wie de staatssecretaris een document wil sturen heeft een printer, een envelop en een postzegel nodig.",
+   "source": "Digitale Overheid",
+   "title": "Van tijdbesparende technologie naar concrete tijdwinst",
+   "link": "https://www.digitaleoverheid.nl/cio-rijk/van-tijdbesparende-technologie-naar-concrete-tijdwinst/",
+   "date": "2026-12-16T08:51:55.000Z",
+   "desc": "Hoe kan de overheid met technologie concrete tijdwinst boeken? Tijdens het CIO-café stonden procesvereenvoudiging, automatisering en de rol van CIO-offices centraal.",
    "cats": [
-    "Overheid in Transitie",
-    "Dienstverlening"
+    "CIO Rijk",
+    "CIO-café",
+    "CIO-stelsel",
+    "Digicampus",
+    "digitalisering",
+    "Innovatie",
+    "Procesautomatisering",
+    "RPA",
+    "SSC-ICT",
+    "Uitvoering van Beleid",
+    "uitvoeringsorganisaties"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Gevoelige gesprekken omzetten naar tekst, zonder big tech",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/gevoelige-gesprekken-omzetten-naar-tekst-zonder-big-tech/",
+   "date": "2026-12-15T09:46:30.000Z",
+   "desc": "TINA helpt overheidsorganisaties die gesprekken veilig willen omzetten van spraak naar een verslag zonder afhankelijkheid van big tech.",
+   "cats": [
+    "Achtergrond"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "NL Wallet: van ontwikkeling naar praktijk",
+   "link": "https://www.digitaleoverheid.nl/nieuws/nl-wallet-van-ontwikkeling-naar-praktijk/",
+   "date": "2026-12-14T08:36:47.000Z",
+   "desc": "Hoe kunnen professionals de NL Wallet gebruiken in hun dagelijkse werk? Een praktijktest in de zorg richt zich op digitaal identificeren, inloggen en ondertekenen.",
+   "cats": [
+    "Nieuws",
+    "Dezi",
+    "eIDAS",
+    "NL Wallet",
+    "praktijk"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "De PQC-transitie: “We hebben nog maar een paar jaar”",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/de-pqc-transitie-we-hebben-nog-maar-een-paar-jaar/",
+   "date": "2026-12-11T09:52:45.000Z",
+   "desc": "De overstap naar quantumveilige cryptografie is urgent. Tijdens een bijeenkomst in Den Haag deelden experts ontwikkelingen én tips rondom Post-Quantum Cryptografie.",
+   "cats": [
+    "Achtergrond",
+    "PQC",
+    "PQC-transitie",
+    "quantumcomputer",
+    "Quantumveilige cryptografie",
+    "weerbaarheid"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Digitalisering in 2026: dit waren onze hoogtepunten",
+   "link": "https://www.digitaleoverheid.nl/nieuws/digitalisering-in-2026-dit-waren-onze-hoogtepunten/",
+   "date": "2026-12-10T17:10:04.000Z",
+   "desc": "Van cyberveiligheid tot de opmars van AI, en meer aandacht voor digitale autonomie. In 2026 gebeurde er genoeg op het gebied van digitalisering bij de overheid.",
+   "cats": [
+    "Nieuws",
+    "2026",
+    "digitalisering",
+    "ontwikkelingen"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Nieuwe app helpt bij vergroten digitale autonomie",
+   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-bij-vergroten-digitale-autonomie/",
+   "date": "2026-12-07T13:39:08.000Z",
+   "desc": "Plannen om nieuwe IT-producten in te kopen? De gratis Soeverein-app helpt overheidsorganisaties om bewuste keuzes te maken op het gebied van digitale autonomie.",
+   "cats": [
+    "Nieuws",
+    "app",
+    "digitale autonomie",
+    "digitale soevereiniteit",
+    "nieuwsbrief-21-2026"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "AI en publieke dienstverlening: 3 inzichten",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/ai-en-publieke-dienstverlening-3-inzichten/",
+   "date": "2026-12-07T07:42:59.000Z",
+   "desc": "Steeds meer burgers en ondernemers gebruiken AI in hun contact met de overheid. Nieuw onderzoek brengt de kansen en aandachtspunten voor dienstverleners in beeld.",
+   "cats": [
+    "Achtergrond",
+    "achtergrond",
+    "AI (Artificial Intelligence)",
+    "Dienstverlening",
+    "nieuwsbrief-21-2026"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "“Elke partij had een taak en toch ging het niet goed”",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/elke-partij-had-een-taak-en-toch-ging-het-niet-goed/",
+   "date": "2026-12-03T07:23:08.000Z",
+   "desc": "Aldus Aart Los, opgavemanager Digitale Dienstverlening bij de VNG. Hij vertelt meer over verantwoordelijkheden verdelen en hoe je dat op een goede manier kunt doen.",
+   "cats": [
+    "Achtergrond",
+    "1 overheid",
+    "Dienstverlening",
+    "Digitale Dienstverlening",
+    "nieuwsbrief-21-2026",
+    "overheidsbrede dienstverlening",
+    "VNG"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Impact van digitale innovatie in beeld",
+   "link": "https://www.digitaleoverheid.nl/nieuws/impact-van-digitale-innovatie-in-beeld/",
+   "date": "2026-12-01T08:13:34.000Z",
+   "desc": "Verschillende innovaties konden in 2025 een vliegende start maken met hulp van het Innovatiebudget. Benieuwd naar de resultaten? Lees dan de nieuwe publicatie.",
+   "cats": [
+    "Nieuws",
+    "AI",
+    "Innovatie",
+    "innovatiebudget",
+    "nieuwsbrief-21-2026"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Amsterdam verwacht hogere Microsoftrekening, ondanks streven naar onafhankelijkheid",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/amsterdam-verwacht-hogere-microsoftrekening",
+   "date": "2026-12-17T09:00:54.000Z",
+   "desc": "Amsterdam verwacht vanaf volgend jaar opnieuw meer geld kwijt te zijn aan Microsoft. Dat terwijl de gemeente juist minder afhankelijk wil worden van de Amerikaanse techgigant. De overstap naar alternatieven kost de gemeente voorlopig nog extra geld. Dat blijkt uit de beantwoording van schriftelijke vragen van raadslid Elisabeth IJmker (PRO Amsterdam), naar aanleiding van onderzoek van Binnenlands ",
+   "cats": [
+    "digitaal",
+    "autonomie"
    ]
   },
   {
@@ -1947,14 +2107,57 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Onafhankelijk Limburg",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/onafhankelijk-limburg",
-   "date": "2026-12-02T10:00:00.000Z",
-   "desc": "De gemeente Valkenburg aan de Geul doet met een aantal partners onderzoek naar een volledig soevereine werkomgeving, waarin opslag, samenwerking en AI binnen de eigen omgeving blijven. ‘De behoefte aan meer digitale onafhankelijkheid is schreeuwend groot.’",
+   "source": "Gemeente.nu",
+   "title": "Slecht werkend DSO? Neem een regelanalist!",
+   "link": "https://www.gemeente.nu/ruimte-milieu/slecht-werkend-dso-neem-een-regelanalist/",
+   "date": "2026-12-17T09:00:00.000Z",
+   "desc": "Voor gemeenten die nog ploeteren met de Vergunningcheck en de aanvraagmodule op het DSO, klinkt een vanuit het veld glashelder advies door: neem een regelanalist. Een nieuwe functionaris in opkomst.",
    "cats": [
-    "digitaal",
-    "informatiehuishouding"
+    "Ruimte & Milieu",
+    "dso",
+    "regelanalist",
+    "vergunningen",
+    "waterschappen"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Daklozen in Nederland verder op achterstand",
+   "link": "https://www.gemeente.nu/sociaal/daklozen-in-nederland-verder-op-achterstand/",
+   "date": "2026-12-17T08:30:00.000Z",
+   "desc": "Ondanks landelijk beleid om het aantal daklozen in Nederland terug te brengen, moet een toenemend aantal mensen elke nacht opnieuw op zoek naar een plek om te slapen. Niet alleen zieke of verslaafde mensen die de grip op hun leven zijn kwijtgeraakt, maar ook steeds meer jongeren of mensen die wel werk hebben maar geen ... lees verder",
+   "cats": [
+    "Sociaal",
+    "Wonen",
+    "dakloosheid",
+    "daklozen"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Industrie en gezondheid: vijf acties krijgen vervolg",
+   "link": "https://www.gemeente.nu/ruimte-milieu/industrie-en-gezondheid-vijf-acties-krijgen-vervolg/",
+   "date": "2026-12-17T07:15:45.000Z",
+   "desc": "De overheid zet stappen om de gezondheid van omwonenden van industrie beter mee te wegen. In een voortgangsbrief schetst staatssecretaris Bertram hoe vijf acties uit de Actieagenda Industrie en Omwonenden worden uitgevoerd. Ook stelt zij dat het bestaande wettelijke instrumentarium voldoende mogelijkheden biedt om op te treden tegen ernstige milieuovertredingen.",
+   "cats": [
+    "Ruimte & Milieu",
+    "industrie",
+    "industrieterrein",
+    "milieudelict"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Volkshuisvesting: nieuwe regels, subsidies en steun voor woningbouw in voorbereiding",
+   "link": "https://www.gemeente.nu/ruimte-milieu/wonen/volkshuisvesting-nieuwe-regels-subsidies-en-steun-voor-woningbouw-in-voorbereiding/",
+   "date": "2026-12-17T04:31:00.000Z",
+   "desc": "Minister Boekholt-O'Sullivan werkt aan maatregelen om woningbouw te versnellen, verduurzaming te ondersteunen en gemeenten meer rekening te laten houden met de huisvestingsvraag van arbeidsmigranten. In 2027 worden onder meer nieuwe afspraken over bouwen bij netcongestie uitgewerkt, gaat een subsidie voor VvE’s later open en krijgt de Kamer meerdere onderzoeken en beleidsvoorstellen.",
+   "cats": [
+    "Wonen",
+    "netcongestie",
+    "nieuwbouw",
+    "woningbouw",
+    "woningcorporaties"
    ]
   },
   {
@@ -2033,54 +2236,25 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Rechter zet streep door milieueisen voor Amsterdamse parkeervergunning",
-   "link": "https://www.gemeente.nu/bedrijfsvoering/belastingen/rechter-zet-streep-door-milieueisen-voor-amsterdamse-parkeervergunning/",
-   "date": "2026-12-14T05:19:00.000Z",
-   "desc": "De gemeente Amsterdam mag op basis van de huidige wetgeving geen milieueisen stellen aan een bewonersparkeervergunning. Dat heeft de rechtbank Amsterdam geoordeeld. Volgens de rechtbank biedt de Gemeentewet hiervoor geen wettelijke basis. De gemeente moet daarom opnieuw beslissen over de aanvraag van een inwoner aan wie een kentekenwijziging op zijn parkeervergunning was geweigerd.",
+   "source": "Computable",
+   "title": "Kort: Fiscus blijft maar kiezen voor Amerikaanse cloud en AP ziet forse groei datalekken",
+   "link": "https://www.computable.nl/2026/12/17/kort-fiscus-blijft-maar-kiezen-voor-amerikaanse-cloud-en-ap-ziet-forse-groei-datalekken/",
+   "date": "2026-12-17T11:00:00.000Z",
+   "desc": "In dit nieuwsoverzicht: Belastingdienst zet omstreden cloudaanbesteding door, GoDutch haalt twaalf miljoen euro groeigeld op, MGF stapt in Innvolve, CGI biedt 1,1 miljard euro op Aubay en AP waarschuwt voor explosieve groei datalekken.",
    "cats": [
-    "Belastingen",
-    "Amsterdam",
-    "milieu",
-    "parkeerbeleid"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Meer mogelijkheden voor tijdelijke verhuur",
-   "link": "https://www.gemeente.nu/ruimte-milieu/wonen/meer-mogelijkheden-voor-tijdelijke-verhuur/",
-   "date": "2026-12-11T13:57:20.000Z",
-   "desc": "Het kabinet wil het stelsel van huurcontracten aanpassen om verhuurders in specifieke situaties meer flexibiliteit te bieden. Huurcontracten voor onbepaalde tijd blijven de norm. Daarnaast wordt voorgesteld om korte-duur-verhuur (short-stay) te beperken tot maximaal 30 nachten en de mogelijkheden voor locatie- en doelgroepgebonden huurcontracten te verruimen.",
-   "cats": [
-    "Wonen",
-    "huurwoningen",
-    "studenten",
-    "studentenhuisvesting"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "FNV zet in op hogere lonen en meer vaste banen bij gemeenten",
-   "link": "https://www.gemeente.nu/loopbaan/cao/fnv-zet-in-op-hogere-lonen-en-meer-vaste-banen-bij-gemeenten/",
-   "date": "2026-12-10T16:19:16.000Z",
-   "desc": "De FNV wil in de nieuwe cao Gemeenten en Samenwerkende Gemeentelijke Organisaties (SGO) afspraken maken over hogere lonen, meer vaste banen en een betere werk-privébalans. Volgens de vakbond is het verbeteren van de arbeidsvoorwaarden noodzakelijk om gemeentelijke medewerkers te behouden en nieuwe medewerkers aan te trekken.",
-   "cats": [
-    "Cao",
-    "cao",
-    "FNV"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "VNG: praktijk Wkb knelt aan alle kanten",
-   "link": "https://www.gemeente.nu/ruimte-milieu/wonen/vng-praktijk-wkb-knelt-aan-alle-kanten/",
-   "date": "2026-12-10T06:30:48.000Z",
-   "desc": "Gemeenten ervaren nog altijd volop knelpunten met de Wkb, de twee jaar terug ingevoerde wet op het bouwtoezicht. Ook het weinig gebruiksvriendelijke DSO draagt hieraan bij. Voor de VNG reden om een ‘tegencampagne’ te starten.",
-   "cats": [
-    "Wonen",
-    "bouwtoezicht",
-    "dso",
-    "Wkb"
+    "Overheid",
+    "Cloud & Infrastructure",
+    "Financiële dienstverlening",
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "Security & Risk",
+    "Aanbesteding",
+    "Cloud",
+    "Cyberaanval",
+    "Datalek",
+    "Fintech",
+    "Investering",
+    "Overname"
    ]
   },
   {
@@ -2097,40 +2271,14 @@
    ]
   },
   {
-   "source": "Computable",
-   "title": "Nederlands ai-veiligheidsinstituut broodnodig",
-   "link": "https://www.computable.nl/2026/12/16/nederlands-ai-veiligheidsinstituut-broodnodig/",
-   "date": "2026-12-16T07:00:00.000Z",
-   "desc": "Nederland moet een eigen 'AI Impact Safety Institute' (NL-Aisi) oprichten om beter voorbereid te zijn op de kansen en risico's van kunstmatige intelligentie. Het beste is om klein te beginnen met een wendbaar onderzoekslab dat zich richt op de impact van ai op nationale veiligheid en maatschappij.",
+   "source": "AG Connect",
+   "title": "BelastingTelefoon naar Amerikaanse cloud",
+   "link": "https://www.agconnect.nl/maatschappij/overheid/belastingtelefoon-naar-amerikaanse-cloud",
+   "date": "2026-12-17T10:25:40.000Z",
+   "desc": "Staatssecretaris Eerenberg zet de huidige aanbesteding voor een nieuw klantcontactcentrum voort.",
    "cats": [
-    "Overheid",
-    "Data & AI",
-    "Data & AI Governance",
-    "IT Industry news",
-    "IT Strategy",
-    "IT Strategy & Governance",
-    "IT Strategy & Transformation",
-    "Leadership & organisation",
-    "Security & Risk",
-    "AI",
-    "weerbaarheid"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "8Vance sleept UWV voor de rechter",
-   "link": "https://www.computable.nl/2026/12/15/8vance-sleept-uwv-voor-de-rechter/",
-   "date": "2026-12-15T11:59:31.000Z",
-   "desc": "8Vance heeft een kort geding aangespannen tegen het UWV (Uitvoeringsinstituut Werknemersverzekeringen). De rechtszaak staat voor morgenmiddag op de rol. In deze procedure heeft het matchingsoftwarebedrijf onder andere gevorderd dat de uitvoeringsorganisatie het besluit om te stoppen met de Bemiddeli",
-   "cats": [
-    "IT Strategy & Governance",
-    "IT Governance & Control",
-    "IT Industry news",
-    "Outsourcing",
-    "Overheid",
-    "Sourcing & Vendor Management",
-    "Vendor Management",
-    "Rechtszaak"
+    "Maatschappij",
+    "Overheid"
    ]
   },
   {
@@ -2271,17 +2419,6 @@
    "link": "https://www.agconnect.nl/maatschappij/overheid/we-draaien-de-wereld-om-onze-inwoners-bepalen-de-focus",
    "date": "2026-11-05T08:37:00.000Z",
    "desc": "Gemeente Assen bouwt een nieuw zaaksysteem met Common Ground.",
-   "cats": [
-    "Maatschappij",
-    "Overheid"
-   ]
-  },
-  {
-   "source": "AG Connect",
-   "title": "Rijk blijft op Facebook, ondanks privacy-bezwaren",
-   "link": "https://www.agconnect.nl/maatschappij/overheid/rijk-blijft-op-facebook-ondanks-privacy-bezwaren",
-   "date": "2026-11-02T14:25:20.000Z",
-   "desc": "The Firewall roept op: stop alsjeblieft met Facebook. ‘Al jaren is duidelijk dat het (...) ernstige privacyrisico’s met zich brengt.’",
    "cats": [
     "Maatschappij",
     "Overheid"
