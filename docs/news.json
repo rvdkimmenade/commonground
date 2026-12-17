@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:30:20.606Z",
+ "updated": "2026-12-17T18:52:49.609Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,28 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Datacenters zoeken stroom, Den Haag zoekt regie",
+   "link": "https://ibestuur.nl/markt-en-overheid/digitale-infrastructuur/datacenters-zoeken-stroom-den-haag-zoekt-regie",
+   "date": "2026-12-17T15:53:50.000Z",
+   "desc": "In januari komt staatssecretaris Aerdts met een nationaal datacenterplan. Hoe ver gaat straks de nationale regie over de keuze van locaties?",
+   "cats": [
+    "Markt en Overheid",
+    "Digitale infrastructuur"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Beperk de risico’s van buitenlandse AI-modellen tijdelijk met een publiek ‘harnas’",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/beperk-risicos-van-buitenlandse-ai-modellen-met-harnas",
+   "date": "2026-12-17T14:28:31.000Z",
+   "desc": "Adviesraad voor wetenschap, technologie en innovatie (AWTI) adviseert het kabinet drie sporen tegelijk te volgen.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Kamer mist regie bij AI-dreiging, kabinet wil geen regeringscommissaris",
@@ -1639,177 +1661,6 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "AP kan overheden harder aanpakken als privacywaarschuwingen zijn genegeerd",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/ap-kan-overheden-harder-aanpakken-bij-negeren-waarschuwingen",
-   "date": "2026-11-03T09:01:41.000Z",
-   "desc": "De AP beschrijft dat onder bepaalde omstandigheden ook een feitelijk leidinggevende persoonlijk kan worden beboet.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Ministers van Financiën praten 9 november verder over de digitale euro",
-   "link": "https://ibestuur.nl/digitale-toekomst-eu/europese-politiek-en-beleid/ministers-van-financien-praten-9-november-over-digitale-euro",
-   "date": "2026-11-02T15:09:19.000Z",
-   "desc": "Om invoering in 2029 technisch mogelijk te maken is voor het eind van het jaar overeenstemming nodig over wettelijke kader.",
-   "cats": [
-    "Digitale Toekomst EU",
-    "Europese politiek en beleid"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Hoe verder na 5 jaar programma Open Overheid?",
-   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-verder-na-5-jaar-programma-open-overheid/",
-   "date": "2026-12-16T10:17:46.000Z",
-   "desc": "Na 5 jaar stopt het programma Open Overheid. Overheidsorganisaties bouwen verder aan een betere informatiehuishouding en openbaarmaking van overheidsinformatie.",
-   "cats": [
-    "Nieuws",
-    "Actieve openbaarmaking",
-    "Archiefwet",
-    "archiefwet 2026",
-    "Digitale informatievoorziening",
-    "informatiehuishouding",
-    "open overheid",
-    "Programma Open Overheid",
-    "RDDI",
-    "wet open overheid"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Van tijdbesparende technologie naar concrete tijdwinst",
-   "link": "https://www.digitaleoverheid.nl/cio-rijk/van-tijdbesparende-technologie-naar-concrete-tijdwinst/",
-   "date": "2026-12-16T08:51:55.000Z",
-   "desc": "Hoe kan de overheid met technologie concrete tijdwinst boeken? Tijdens het CIO-café stonden procesvereenvoudiging, automatisering en de rol van CIO-offices centraal.",
-   "cats": [
-    "CIO Rijk",
-    "CIO-café",
-    "CIO-stelsel",
-    "Digicampus",
-    "digitalisering",
-    "Innovatie",
-    "Procesautomatisering",
-    "RPA",
-    "SSC-ICT",
-    "Uitvoering van Beleid",
-    "uitvoeringsorganisaties"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Gevoelige gesprekken omzetten naar tekst, zonder big tech",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/gevoelige-gesprekken-omzetten-naar-tekst-zonder-big-tech/",
-   "date": "2026-12-15T09:46:30.000Z",
-   "desc": "TINA helpt overheidsorganisaties die gesprekken veilig willen omzetten van spraak naar een verslag zonder afhankelijkheid van big tech.",
-   "cats": [
-    "Achtergrond"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "NL Wallet: van ontwikkeling naar praktijk",
-   "link": "https://www.digitaleoverheid.nl/nieuws/nl-wallet-van-ontwikkeling-naar-praktijk/",
-   "date": "2026-12-14T08:36:47.000Z",
-   "desc": "Hoe kunnen professionals de NL Wallet gebruiken in hun dagelijkse werk? Een praktijktest in de zorg richt zich op digitaal identificeren, inloggen en ondertekenen.",
-   "cats": [
-    "Nieuws",
-    "Dezi",
-    "eIDAS",
-    "NL Wallet",
-    "praktijk"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "De PQC-transitie: “We hebben nog maar een paar jaar”",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/de-pqc-transitie-we-hebben-nog-maar-een-paar-jaar/",
-   "date": "2026-12-11T09:52:45.000Z",
-   "desc": "De overstap naar quantumveilige cryptografie is urgent. Tijdens een bijeenkomst in Den Haag deelden experts ontwikkelingen én tips rondom Post-Quantum Cryptografie.",
-   "cats": [
-    "Achtergrond",
-    "PQC",
-    "PQC-transitie",
-    "quantumcomputer",
-    "Quantumveilige cryptografie",
-    "weerbaarheid"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Digitalisering in 2026: dit waren onze hoogtepunten",
-   "link": "https://www.digitaleoverheid.nl/nieuws/digitalisering-in-2026-dit-waren-onze-hoogtepunten/",
-   "date": "2026-12-10T17:10:04.000Z",
-   "desc": "Van cyberveiligheid tot de opmars van AI, en meer aandacht voor digitale autonomie. In 2026 gebeurde er genoeg op het gebied van digitalisering bij de overheid.",
-   "cats": [
-    "Nieuws",
-    "2026",
-    "digitalisering",
-    "ontwikkelingen"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Nieuwe app helpt bij vergroten digitale autonomie",
-   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-bij-vergroten-digitale-autonomie/",
-   "date": "2026-12-07T13:39:08.000Z",
-   "desc": "Plannen om nieuwe IT-producten in te kopen? De gratis Soeverein-app helpt overheidsorganisaties om bewuste keuzes te maken op het gebied van digitale autonomie.",
-   "cats": [
-    "Nieuws",
-    "app",
-    "digitale autonomie",
-    "digitale soevereiniteit",
-    "nieuwsbrief-21-2026"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "AI en publieke dienstverlening: 3 inzichten",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/ai-en-publieke-dienstverlening-3-inzichten/",
-   "date": "2026-12-07T07:42:59.000Z",
-   "desc": "Steeds meer burgers en ondernemers gebruiken AI in hun contact met de overheid. Nieuw onderzoek brengt de kansen en aandachtspunten voor dienstverleners in beeld.",
-   "cats": [
-    "Achtergrond",
-    "achtergrond",
-    "AI (Artificial Intelligence)",
-    "Dienstverlening",
-    "nieuwsbrief-21-2026"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "“Elke partij had een taak en toch ging het niet goed”",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/elke-partij-had-een-taak-en-toch-ging-het-niet-goed/",
-   "date": "2026-12-03T07:23:08.000Z",
-   "desc": "Aldus Aart Los, opgavemanager Digitale Dienstverlening bij de VNG. Hij vertelt meer over verantwoordelijkheden verdelen en hoe je dat op een goede manier kunt doen.",
-   "cats": [
-    "Achtergrond",
-    "1 overheid",
-    "Dienstverlening",
-    "Digitale Dienstverlening",
-    "nieuwsbrief-21-2026",
-    "overheidsbrede dienstverlening",
-    "VNG"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Impact van digitale innovatie in beeld",
-   "link": "https://www.digitaleoverheid.nl/nieuws/impact-van-digitale-innovatie-in-beeld/",
-   "date": "2026-12-01T08:13:34.000Z",
-   "desc": "Verschillende innovaties konden in 2025 een vliegende start maken met hulp van het Innovatiebudget. Benieuwd naar de resultaten? Lees dan de nieuwe publicatie.",
-   "cats": [
-    "Nieuws",
-    "AI",
-    "Innovatie",
-    "innovatiebudget",
-    "nieuwsbrief-21-2026"
-   ]
-  },
-  {
    "source": "Binnenlands Bestuur",
    "title": "Amsterdam verwacht hogere Microsoftrekening, ondanks streven naar onafhankelijkheid",
    "link": "https://www.binnenlandsbestuur.nl/digitaal/amsterdam-verwacht-hogere-microsoftrekening",
@@ -2096,14 +1947,15 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Rijk krijgt zware onvoldoende van Rekenkamer voor informatiebeveiliging",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/rijk-zware-onvoldoende-rekenkamer-informatiebeveiliging",
-   "date": "2026-12-02T12:52:57.000Z",
-   "desc": "De registers waarop de overheid haar dienstverlening aan burgers en bedrijven bouwt, zijn onvoldoende beschermd tegen hackers, storingen en uitval. Dat concludeert de Algemene Rekenkamer in het rapport 'Een schat aan gegevens'. De weerbaarheid van de 23 onderzochte registers is over de hele linie niet op orde. ‘We vermoeden dat het nog steeds onvoldoende wordt besproken aan de bestuurstafel’, zegt",
+   "source": "Gemeente.nu",
+   "title": "Handelingskader moet bewoners van recreatiewoningen beschermen",
+   "link": "https://www.gemeente.nu/bestuur/handelingskader-moet-bewoners-van-recreatiewoningen-beschermen/",
+   "date": "2026-12-17T12:58:26.000Z",
+   "desc": "Het kabinet wil voorkomen dat mensen die permanent in een recreatiewoning wonen in een schrijnende situatie terechtkomen of dakloos worden. Een nieuw landelijk handelingskader geeft gemeenten en andere betrokken partijen richtlijnen voor een zorgvuldige aanpak. Maatwerk staat centraal: de omstandigheden van bewoners en de belangen van het vakantiepark moeten per situatie worden afgewogen.",
    "cats": [
-    "digitaal",
-    "cyberveiligheid"
+    "Bestuur",
+    "permanent bewonen recreatiewoning",
+    "woningnood"
    ]
   },
   {
@@ -2223,16 +2075,39 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Belang van het kind moet centraler staan bij scheidingen",
-   "link": "https://www.gemeente.nu/sociaal/belang-van-het-kind-moet-centraler-staan-bij-scheidingen/",
-   "date": "2026-12-14T06:30:00.000Z",
-   "desc": "Het kabinet wil de positie van kinderen bij scheidingsprocedures versterken en de samenwerking tussen de rechtspraak, hulpverlening en het veiligheidsdomein verbeteren. Daarbij moet eerder zicht ontstaan op complexe gezinsproblematiek, huiselijk geweld en kindermishandeling. Scheiden zonder tussenkomst van de rechter wordt vooralsnog niet mogelijk gemaakt.",
+   "source": "Computable",
+   "title": "8Vance vordert 29 miljoen van UWV",
+   "link": "https://www.computable.nl/2026/12/17/8vance-vordert-29-miljoen-van-uwv/",
+   "date": "2026-12-17T16:04:51.000Z",
+   "desc": "Softwarebedrijf 8Vance verlangt een afkoopsom van 29 miljoen euro van UWV, dat in oktober besloot de ontwikkeling van de Bemiddelingsservice (BMS) stop te zetten. Tijdens een kort geding in Amsterdam probeerde het bedrijf de rechter ervan te overtuigen dat UWV zijn besluit moet heroverwegen.",
    "cats": [
-    "Sociaal",
-    "echtscheiding",
-    "gezin",
-    "sociaal domein"
+    "Overheid",
+    "IT Industry news",
+    "IT Leadership",
+    "IT Strategy & Governance",
+    "Leadership & organisation",
+    "Rechtszaak",
+    "Schadeclaim"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Douane onderzoekt alternatief voor Microsoft-cloud",
+   "link": "https://www.computable.nl/2026/12/17/douane-onderzoekt-alternatief-voor-microsoft-cloud/",
+   "date": "2026-12-17T14:26:00.000Z",
+   "desc": "De Douane gaat versneld onderzoeken hoe zij de afhankelijkheid van Microsoft Azure kan beperken. Ook een terugkeer naar eigen datacenters behoort tot de mogelijkheden. De overheidsdienst erkent dat digitale autonomie bij de keuze voor de Amerikaanse clouddienst in 2022 een minder grote rol speelde.",
+   "cats": [
+    "Data & AI",
+    "Cloud & Infrastructure",
+    "Data & AI Governance",
+    "Data Governance",
+    "Datacenter & Infrastructure",
+    "Overheid",
+    "Storage",
+    "autonomie",
+    "Azure",
+    "Cloud",
+    "soevereiniteit"
    ]
   },
   {
@@ -2255,19 +2130,6 @@
     "Fintech",
     "Investering",
     "Overname"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Nederlandse cyberoperaties tegen Rusland kwetsbaar door lek",
-   "link": "https://www.computable.nl/2026/12/16/nederlandse-cyberoperaties-tegen-rusland-kwetsbaar-door-lek/",
-   "date": "2026-12-16T10:24:20.000Z",
-   "desc": "Toekomstige offensieve cyberoperaties die Nederland uitvoert tegen Rusland, worden mogelijk minder effectief. Nu veel concrete details via de Volkskrant zijn uitgelekt, kan Rusland beter vaststellen hoe deze operaties worden uitgevoerd, onder welk mandaat en in welk samenwerkingsverband.",
-   "cats": [
-    "Security & Risk",
-    "Overheid",
-    "Security Operations",
-    "Cyberaanval"
    ]
   },
   {
@@ -2426,6 +2288,54 @@
   },
   {
    "source": "NCSC",
+   "title": "Meerdere kwetsbaarheden in PHP 8.2 t/m 8.6 met risico op misbruik",
+   "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-php-82-tm-86-met-risico-op-misbruik",
+   "date": "2026-12-17T15:30:54.000Z",
+   "desc": "Er zijn 15 kwetsbaarheden gevonden in PHP, een veelgebruikte programmeertaal voor websites. Deze kwetsbaarheden treffen de versies 8.2 tot en met 8.6 en hebben CVSS-scores tot 9,3, wat wijst op een hoog risico. De kans op misbruik wordt als middelmatig beoordeeld, maar de mogelijke schade is groot. Het NCSC adviseert om de beschikbare updates zo snel mogelijk te installeren om risicos te beperken.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Casus: Microsoft .NET Framework (NemesIIS)",
+   "link": "https://www.ncsc.nl/alerts/casus-microsoft-net-framework-nemesiis",
+   "date": "2026-12-17T15:00:00.000Z",
+   "desc": "Er is grootschalig misbruik van de kwetsbaarheid CVE-2026-142748. Ook is er een NemesIIS-worm waargenomen waardoor aanvallen ook vanuit gecompromitteerde systemen plaatsvinden. Om het risico te beperken moeten beide patches worden geïnstalleerd en servers worden herstart. Systemen die niet zijn geüpdatet moeten behandeld worden als gecompromitteerd en moeten worden onderzocht op misbruik. Het NCSC",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheid in Barracuda Email Security Gateway met actief misbruik",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-barracuda-email-security-gateway-met-actief-misbruik",
+   "date": "2026-12-17T13:39:02.000Z",
+   "desc": "Er is een ernstige kwetsbaarheid gevonden in Barracuda Email Security Gateway met het kenmerk CVE-2026-151754. Deze kwetsbaarheid heeft een hoge risicoscore van 9,2 en wordt actief misbruikt. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als groot. Het advies is om de beveiligingsupdates zo snel mogelijk te installeren en de toegang tot de webint",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in Cisco Secure Firewall ASA en FTD VPN-webservers",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-cisco-secure-firewall-asa-en-ftd-vpn-webservers",
+   "date": "2026-12-17T13:26:12.000Z",
+   "desc": "Er zijn vijf kwetsbaarheden gevonden in Cisco Secure Firewall Adaptive Security Appliance (ASA) en Threat Defense (FTD). De belangrijkste kwetsbaarheid heeft het nummer CVE-2026-131524 en een maximale CVSS-score van 10.0. Deze kwetsbaarheden kunnen zonder wachtwoord op afstand worden misbruikt en vormen een hoog risico voor organisaties.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Hoge druk op incidentresponscapaciteit door AI",
+   "link": "https://www.ncsc.nl/nieuws/hoge-druk-op-incidentresponscapaciteit-door-ai",
+   "date": "2026-12-17T13:01:53.000Z",
+   "desc": "Door de opkomst van kunstmatige intelligentie (AI) is er een sterke stijging in het aantal datalekken door cyberaanvallen. Mede daardoor hebben incidentresponsbedrijven (bedrijven die organisaties in Nederland helpen om tijdens een cyberincident passend te reageren) het zeer druk.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "NCSC Flash-reports: cyberinformatie nu breed beschikbaar",
+   "link": "https://www.ncsc.nl/nieuws/ncsc-flash-reports-cyberinformatie-nu-breed-beschikbaar",
+   "date": "2026-12-17T11:57:40.000Z",
+   "desc": "In onze Flash-reports lees je actuele en toegankelijke dreigingsinformatie én welke acties je kunt ondernemen. Tot nu toe was deze informatie niet vrij beschikbaar, maar vanaf vandaag zijn de meeste Flash-reports TLP:CLEAR. Dit betekent dat je ze vrij kunt delen.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
    "title": "Ernstige kwetsbaarheden in Oracle Database Server",
    "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-oracle-database-server",
    "date": "2026-12-16T14:09:49.000Z",
@@ -2438,14 +2348,6 @@
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-macos-producten-en-safari",
    "date": "2026-12-16T13:21:39.000Z",
    "desc": "Apple heeft meerdere kwetsbaarheden verholpen met het uitbrengen van macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het NCSC adviseert om de beschikbare software-updates zo snel mogelijk te installeren om risicos te be",
-   "cats": []
-  },
-  {
-   "source": "NCSC",
-   "title": "Update: actief misbruik van kwetsbaarheid in Microsoft .NET Framework (NemesIIS)",
-   "link": "https://www.ncsc.nl/alerts/update-actief-misbruik-van-kwetsbaarheid-in-microsoft-net-framework-nemesiis",
-   "date": "2026-12-15T16:30:00.000Z",
-   "desc": "Dit is de tweede update op dit bericht, omdat sinds 15 december nieuwe ontwikkelingen zijn bevestigd. Zo is er grootschalig misbruik van de kwetsbaarheid CVE-2026-142748. Ook is er een NemesIIS-worm waargenomen waardoor aanvallen ook vanuit gecompromitteerde systemen plaatsvinden. Om het risico te beperken moeten beide patches worden geïnstalleerd en servers worden herstart. Systemen die niet zijn",
    "cats": []
   },
   {
