@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:52:49.609Z",
+ "updated": "2026-12-18T11:00:04.600Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -1661,6 +1661,155 @@
    ]
   },
   {
+   "source": "Digitale Overheid",
+   "title": "Hoe verder na 5 jaar programma Open Overheid?",
+   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-verder-na-5-jaar-programma-open-overheid/",
+   "date": "2026-12-16T10:17:46.000Z",
+   "desc": "Na 5 jaar stopt het programma Open Overheid. Overheidsorganisaties bouwen verder aan een betere informatiehuishouding en openbaarmaking van overheidsinformatie.",
+   "cats": [
+    "Nieuws",
+    "Actieve openbaarmaking",
+    "Archiefwet",
+    "archiefwet 2026",
+    "Digitale informatievoorziening",
+    "informatiehuishouding",
+    "open overheid",
+    "Programma Open Overheid",
+    "RDDI",
+    "wet open overheid"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Van tijdbesparende technologie naar concrete tijdwinst",
+   "link": "https://www.digitaleoverheid.nl/cio-rijk/van-tijdbesparende-technologie-naar-concrete-tijdwinst/",
+   "date": "2026-12-16T08:51:55.000Z",
+   "desc": "Hoe kan de overheid met technologie concrete tijdwinst boeken? Tijdens het CIO-café stonden procesvereenvoudiging, automatisering en de rol van CIO-offices centraal.",
+   "cats": [
+    "CIO Rijk",
+    "CIO-café",
+    "CIO-stelsel",
+    "Digicampus",
+    "digitalisering",
+    "Innovatie",
+    "Procesautomatisering",
+    "RPA",
+    "SSC-ICT",
+    "Uitvoering van Beleid",
+    "uitvoeringsorganisaties"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Gevoelige gesprekken omzetten naar tekst, zonder big tech",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/gevoelige-gesprekken-omzetten-naar-tekst-zonder-big-tech/",
+   "date": "2026-12-15T09:46:30.000Z",
+   "desc": "TINA helpt overheidsorganisaties die gesprekken veilig willen omzetten van spraak naar een verslag zonder afhankelijkheid van big tech.",
+   "cats": [
+    "Achtergrond"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "NL Wallet: van ontwikkeling naar praktijk",
+   "link": "https://www.digitaleoverheid.nl/nieuws/nl-wallet-van-ontwikkeling-naar-praktijk/",
+   "date": "2026-12-14T08:36:47.000Z",
+   "desc": "Hoe kunnen professionals de NL Wallet gebruiken in hun dagelijkse werk? Een praktijktest in de zorg richt zich op digitaal identificeren, inloggen en ondertekenen.",
+   "cats": [
+    "Nieuws",
+    "Dezi",
+    "eIDAS",
+    "NL Wallet",
+    "praktijk"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "De PQC-transitie: “We hebben nog maar een paar jaar”",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/de-pqc-transitie-we-hebben-nog-maar-een-paar-jaar/",
+   "date": "2026-12-11T09:52:45.000Z",
+   "desc": "De overstap naar quantumveilige cryptografie is urgent. Tijdens een bijeenkomst in Den Haag deelden experts ontwikkelingen én tips rondom Post-Quantum Cryptografie.",
+   "cats": [
+    "Achtergrond",
+    "PQC",
+    "PQC-transitie",
+    "quantumcomputer",
+    "Quantumveilige cryptografie",
+    "weerbaarheid"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Digitalisering in 2026: dit waren onze hoogtepunten",
+   "link": "https://www.digitaleoverheid.nl/nieuws/digitalisering-in-2026-dit-waren-onze-hoogtepunten/",
+   "date": "2026-12-10T17:10:04.000Z",
+   "desc": "Van cyberveiligheid tot de opmars van AI, en meer aandacht voor digitale autonomie. In 2026 gebeurde er genoeg op het gebied van digitalisering bij de overheid.",
+   "cats": [
+    "Nieuws",
+    "2026",
+    "digitalisering",
+    "ontwikkelingen"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Nieuwe app helpt bij vergroten digitale autonomie",
+   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-bij-vergroten-digitale-autonomie/",
+   "date": "2026-12-07T13:39:08.000Z",
+   "desc": "Plannen om nieuwe IT-producten in te kopen? De gratis Soeverein-app helpt overheidsorganisaties om bewuste keuzes te maken op het gebied van digitale autonomie.",
+   "cats": [
+    "Nieuws",
+    "app",
+    "digitale autonomie",
+    "digitale soevereiniteit",
+    "nieuwsbrief-21-2026"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "AI en publieke dienstverlening: 3 inzichten",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/ai-en-publieke-dienstverlening-3-inzichten/",
+   "date": "2026-12-07T07:42:59.000Z",
+   "desc": "Steeds meer burgers en ondernemers gebruiken AI in hun contact met de overheid. Nieuw onderzoek brengt de kansen en aandachtspunten voor dienstverleners in beeld.",
+   "cats": [
+    "Achtergrond",
+    "achtergrond",
+    "AI (Artificial Intelligence)",
+    "Dienstverlening",
+    "nieuwsbrief-21-2026"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "“Elke partij had een taak en toch ging het niet goed”",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/elke-partij-had-een-taak-en-toch-ging-het-niet-goed/",
+   "date": "2026-12-03T07:23:08.000Z",
+   "desc": "Aldus Aart Los, opgavemanager Digitale Dienstverlening bij de VNG. Hij vertelt meer over verantwoordelijkheden verdelen en hoe je dat op een goede manier kunt doen.",
+   "cats": [
+    "Achtergrond",
+    "1 overheid",
+    "Dienstverlening",
+    "Digitale Dienstverlening",
+    "nieuwsbrief-21-2026",
+    "overheidsbrede dienstverlening",
+    "VNG"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Impact van digitale innovatie in beeld",
+   "link": "https://www.digitaleoverheid.nl/nieuws/impact-van-digitale-innovatie-in-beeld/",
+   "date": "2026-12-01T08:13:34.000Z",
+   "desc": "Verschillende innovaties konden in 2025 een vliegende start maken met hulp van het Innovatiebudget. Benieuwd naar de resultaten? Lees dan de nieuwe publicatie.",
+   "cats": [
+    "Nieuws",
+    "AI",
+    "Innovatie",
+    "innovatiebudget",
+    "nieuwsbrief-21-2026"
+   ]
+  },
+  {
    "source": "Binnenlands Bestuur",
    "title": "Amsterdam verwacht hogere Microsoftrekening, ondanks streven naar onafhankelijkheid",
    "link": "https://www.binnenlandsbestuur.nl/digitaal/amsterdam-verwacht-hogere-microsoftrekening",
@@ -1936,14 +2085,25 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Overheid schendt internationaal verdrag door milieu-informatie te laat te verstrekken",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/overheid-schendt-internationaal-verdrag-met-woo-termijnen",
-   "date": "2026-12-03T05:00:00.000Z",
-   "desc": "Dat overheidsorganisaties zich structureel niet aan de wettelijke termijnen voor de afhandeling van Woo-verzoeken houden, is al langer bekend. Volgens Expertisecentrum voor Woo-verzoekers SPOON handelt Nederland daarmee ook op grote schaal in strijd met het internationaal recht. Voor de openbaarmaking van milieu-informatie gelden namelijk aanvullende verplichtingen, die zijn vastgelegd in het Verd",
+   "source": "Gemeente.nu",
+   "title": "Kamer stemt voor inkomensafhankelijke eigen bijdrage Wmo",
+   "link": "https://www.gemeente.nu/sociaal/wmo/kamer-stemt-voor-inkomensafhankelijke-eigen-bijdrage-wmo/",
+   "date": "2026-12-18T08:05:47.000Z",
+   "desc": "De eigen bijdrage om maatschappelijke ondersteuning te krijgen, wordt inkomens- en vermogensafhankelijk als het aan de Tweede Kamer ligt. D66, Volt, CDA, VVD, SGP, CU en JA21 stemden voor het wetsvoorstel waar veel kritiek op is geweest van experts en Kamerleden.",
    "cats": [
-    "digitaal",
-    "informatiehuishouding"
+    "Wmo",
+    "eigen bijdrage"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Bijna 1,3 miljoen mensen melden huiselijk geweld; hulpverlening staat onder druk",
+   "link": "https://www.gemeente.nu/veiligheid/bijna-13-miljoen-mensen-melden-huiselijk-geweld-hulpverlening-staat-onder-druk/",
+   "date": "2026-12-18T07:41:00.000Z",
+   "desc": "Bijna 1,3 miljoen mensen van 16 jaar en ouder zeggen in 2026 slachtoffer te zijn geweest van huiselijk geweld. Dat aantal is niet gedaald ten opzichte van eerdere jaren, blijkt uit de Prevalentiemonitor van WODC en CBS. Het kabinet noemt de aanpak van geweld tegen vrouwen, huiselijk geweld en kindermishandeling daarom een prioriteit.",
+   "cats": [
+    "Veiligheid",
+    "huiselijk geweld"
    ]
   },
   {
@@ -2048,30 +2208,6 @@
     "kinderopvang",
     "onderwijs",
     "school"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Wet goed verhuurderschap werkt, maar hardnekkige misstanden blijven bestaan",
-   "link": "https://www.gemeente.nu/ruimte-milieu/wonen/wet-goed-verhuurderschap-werkt-maar-hardnekkige-misstanden-blijven-bestaan/",
-   "date": "2026-12-14T09:03:04.000Z",
-   "desc": "De Wet goed verhuurderschap heeft de rechtspositie van huurders en woningzoekenden versterkt, maar is vooralsnog slechts gedeeltelijk effectief in het terugdringen van misstanden op de huurmarkt. Minister Boekholt-O’Sullivan ziet geen aanleiding om de wet ingrijpend te wijzigen. Wel wil zij de uitvoering en handhaving verbeteren.",
-   "cats": [
-    "Wonen",
-    "huurwoningen",
-    "Wet goed verhuurderschap"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Onderzoek aanscherping volmachtstelsel",
-   "link": "https://www.gemeente.nu/bedrijfsvoering/onderzoek-aanscherping-volmachtstelsel/",
-   "date": "2026-12-14T07:13:59.000Z",
-   "desc": "Minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties laat onderzoeken of het Nederlandse volmachtstelsel moet worden aangepast om de integriteit van verkiezingen beter te waarborgen. Daarbij wordt onder meer gekeken naar het beperken of afschaffen van onderhandse volmachten en de inzet van alternatieve stemmethoden. Een proef met digitaal stemmen voor Nederlanders in het buitenland komt e",
-   "cats": [
-    "Bedrijfsvoering",
-    "stembiljet",
-    "verkiezingen"
    ]
   },
   {
@@ -2285,6 +2421,22 @@
     "Maatschappij",
     "Overheid"
    ]
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in VMware Workstation, Fusion en vCenter",
+   "link": "https://www.ncsc.nl/nieuws/kwetsbaarheden-in-vmware-workstation-fusion-en-vcenter",
+   "date": "2026-12-18T10:34:34.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in VMware Workstation, Fusion en vCenter met CVE-nummers van CVE-2026-149556 tot en met CVE-2026-149567. Sommige kwetsbaarheden hebben een hoge ernst met een CVSS-score van 9,3. De kans op misbruik wordt als middelmatig beoordeeld, maar de mogelijke schade is groot. Het advies is om de beschikbare updates zo snel mogelijk te installeren om risicos te beperk",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Waarschuwing: Oplichters gebruiken nagemaakte NCSC-website",
+   "link": "https://www.ncsc.nl/nieuws/waarschuwing-oplichters-gebruiken-nagemaakte-ncsc-website",
+   "date": "2026-12-18T09:00:00.000Z",
+   "desc": "Momenteel zijn er oplichters actief die zich telefonisch voordoen als bankmedewerker en doorverwijzen naar een nagemaakte website van het Nationaal Cyber Security Centrum (NCSC). Het NCSC heeft hier aangifte van gedaan.",
+   "cats": []
   },
   {
    "source": "NCSC",
