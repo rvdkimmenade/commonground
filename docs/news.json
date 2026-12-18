@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:00:04.600Z",
+ "updated": "2026-12-18T16:43:21.355Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,28 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Overheden in 2027 aan de slag met digitale deals, overheidscloud krijgt voorrang",
+   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/overheden-in-2027-aan-de-slag-met-digitale-deals",
+   "date": "2026-12-18T13:40:15.000Z",
+   "desc": "De digitale deals vloeien voort uit de Nederlandse Digitaliseringsstrategie (NDS) waarmee overheden sinds 2025 werken aan digitalisering.",
+   "cats": [
+    "Overheid in Transitie",
+    "Politiek en beleid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "AP slaat alarm over explosieve toename datalekken door cyberaanvallen",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/ap-slaat-alarm-over-explosieve-toename-datalekken",
+   "date": "2026-12-18T11:11:13.000Z",
+   "desc": "De Autoriteit Persoonsgegevens ziet aanwijzingen dat cybercriminelen met behulp van AI steeds sneller en op grotere schaal toeslaan.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Datacenters zoeken stroom, Den Haag zoekt regie",
@@ -1639,25 +1661,19 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "AIVD: organisaties zien dreiging van binnenuit over het hoofd",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/organisaties-zien-dreiging-van-binnenuit-over-het-hoofd",
-   "date": "2026-11-03T12:43:00.000Z",
-   "desc": "De AIVD geeft advies om insider risico's te herkennen en maatregelen te nemen.",
+   "source": "Digitale Overheid",
+   "title": "Overheden sluiten deals onder NDS-vlag",
+   "link": "https://www.digitaleoverheid.nl/nieuws/overheden-sluiten-deals-onder-nds-vlag/",
+   "date": "2026-12-18T14:29:41.000Z",
+   "desc": "De Rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners willen samen deals sluiten om digitalisering binnen de overheid te versnellen.",
    "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Kabinet stemt in met Europees compromis over Digitale Omnibus",
-   "link": "https://ibestuur.nl/digitale-toekomst-eu/eu-wetgeving/kabinet-stemt-in-met-europees-compromis-digitale-omnibus",
-   "date": "2026-11-03T10:50:22.000Z",
-   "desc": "Eenvoudigere regels zonder minder privacy? Wat haalde het kabinet tijdens de onderhandelingen binnen, en waar moest het toegeven?",
-   "cats": [
-    "Digitale Toekomst EU",
-    "EU-wetgeving"
+    "NDS nieuws",
+    "Nieuws",
+    "1 overheid",
+    "Nathan Ducastel",
+    "NDS",
+    "Nederlandse Digitaliseringsstrategie",
+    "Willemijn Aerdts"
    ]
   },
   {
@@ -1796,17 +1812,25 @@
    ]
   },
   {
-   "source": "Digitale Overheid",
-   "title": "Impact van digitale innovatie in beeld",
-   "link": "https://www.digitaleoverheid.nl/nieuws/impact-van-digitale-innovatie-in-beeld/",
-   "date": "2026-12-01T08:13:34.000Z",
-   "desc": "Verschillende innovaties konden in 2025 een vliegende start maken met hulp van het Innovatiebudget. Benieuwd naar de resultaten? Lees dan de nieuwe publicatie.",
+   "source": "Binnenlands Bestuur",
+   "title": "Overheden in 2027 aan de slag met digitale deals, overheidscloud krijgt voorrang",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/overheden-in-2027-aan-de-slag-met-digitale-deals",
+   "date": "2026-12-18T13:35:00.000Z",
+   "desc": "Het Rijk, gemeenten, provincies, waterschappen en publieke dienstverleners gaan zogeheten digitale deals maken om de digitalisering van de overheid te versnellen. De ontwikkeling van een soevereine overheidscloud krijgt daarbij voorrang. In het tweede kwartaal van 2027 moet er een eerste digitale deal liggen. Ook over de inzet van kunstmatige intelligentie (AI) en het gezamenlijk versterken van de",
    "cats": [
-    "Nieuws",
-    "AI",
-    "Innovatie",
-    "innovatiebudget",
-    "nieuwsbrief-21-2026"
+    "digitaal",
+    "autonomie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "AP slaat alarm over explosieve toename datalekken door cyberaanvallen",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/ap-slaat-alarm-over-explosieve-toename-datalekken",
+   "date": "2026-12-18T11:00:00.000Z",
+   "desc": "De Autoriteit Persoonsgegevens (AP) heeft in één week tijd meer dan vijfhonderd datalekken als gevolg van cyberaanvallen geregistreerd. Ter vergelijking: in heel 2025 registreerde de privacytoezichthouder bijna 2.500 van dergelijke datalekken. De AP ziet in de meldingen aanwijzingen dat cybercriminelen steeds vaker gebruikmaken van artificiële intelligentie (AI).",
+   "cats": [
+    "digitaal",
+    "cyberveiligheid"
    ]
   },
   {
@@ -2074,14 +2098,16 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Politiek Zuid-Holland: crisisaanpak nodig voor digitale autonomie",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/zuid-holland-crisisaanpak-nodig-voor-digitale-autonomie",
-   "date": "2026-12-03T09:14:01.000Z",
-   "desc": "De provincie Zuid-Holland moet veel meer doen om op digitaal vlak onafhankelijker te worden. Daarvoor pleit een groot deel van Provinciale Staten. Het dagelijks provinciebestuur heeft een stappenplan gemaakt om de digitale autonomie te vergroten, maar het gaat heel wat partijen niet snel genoeg.",
+   "source": "Gemeente.nu",
+   "title": "Groen op dak en gevel: welkome aanvulling, maar geen vervanging",
+   "link": "https://www.gemeente.nu/ruimte-milieu/groen-op-dak-en-gevel-welkome-aanvulling-maar-geen-vervanging/",
+   "date": "2026-12-18T11:53:58.000Z",
+   "desc": "Steden moeten groener worden, maar op straat is weinig ruimte. Het Planbureau voor de Leefomgeving (PBL) onderzocht wat groene daken, gevels en infrastructuur kunnen bijdragen. De conclusie: het kan helpen, zolang ze het groen in de volle grond niet verdringen.",
    "cats": [
-    "digitaal",
-    "autonomie"
+    "Ruimte & Milieu",
+    "groene gemeenten",
+    "natuurherstel",
+    "Vergroenen"
    ]
   },
   {
@@ -2195,19 +2221,6 @@
     "Energie",
     "energiearmoede",
     "energierekening"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Onderwijsongelijkheid reikt verder dan het ouderlijk gezin",
-   "link": "https://www.gemeente.nu/sociaal/onderwijs/onderwijsongelijkheid-reikt-verder-dan-het-ouderlijk-gezin/",
-   "date": "2026-12-15T07:22:09.000Z",
-   "desc": "Kinderen van hoogopgeleide ouders presteren gemiddeld beter op school. Uit nieuw onderzoek onder leiding van de Vrije Universiteit Amsterdam (VU) blijkt dat niet alleen erfelijkheid en opvoeding, maar ook de bredere familieomgeving hierbij een belangrijke rol spelen. Onderzoekers onder leiding van VU-biologisch psycholoog Elsje van Bergen analyseerden gegevens van ruim een half miljoen Noorse kind",
-   "cats": [
-    "Onderwijs",
-    "kinderopvang",
-    "onderwijs",
-    "school"
    ]
   },
   {
@@ -2424,8 +2437,32 @@
   },
   {
    "source": "NCSC",
+   "title": "Cybercriminelen werken door tijdens de feestdagen: zo sluit je het jaar digitaal veilig af",
+   "link": "https://www.ncsc.nl/nieuws/cybercriminelen-werken-door-tijdens-de-feestdagen-zo-sluit-je-het-jaar-digitaal-veilig-af",
+   "date": "2026-12-18T14:23:30.000Z",
+   "desc": "Feestdagen zijn voor cybercriminelen altijd een extra geliefd moment om toe te slaan. Bij SOCs en IT-afdelingen zijn deze dagen vaak minder mensen aan het werk, hierdoor worden verdachte activiteiten mogelijk minder snel opgemerkt. In dit bericht adviseren we over hoe jij cybercriminelen zo goed mogelijk buiten de deur uit houdt.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheid in Node.js JSON-parser met risico op misbruik",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-nodejs-json-parser-met-risico-op-misbruik",
+   "date": "2026-12-18T10:53:14.000Z",
+   "desc": "Er is een kwetsbaarheid gevonden in Node.js, specifiek in de JSON-parser van de V8 JavaScript-engine. Deze kwetsbaarheid heeft het nummer CVE-2026-143945 en wordt beoordeeld met een middelmatige kans op misbruik en een hoge mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt dit als een ernstige kwetsbaarheid waarbij een aanvaller het systeem kan laten crashen of in sommige ge",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheid in SonicWall SMA 1000 Series met risico op misbruik",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-sonicwall-sma-1000-series-met-risico-op-misbruik",
+   "date": "2026-12-18T10:51:58.000Z",
+   "desc": "Er is een ernstige kwetsbaarheid gevonden in SonicWall Secure Mobile Access (SMA) 1000 Series, met het kenmerk CVE-2026-152654 en een hoge CVSS-score van 9.8. Deze kwetsbaarheid kan worden misbruikt door kwaadwillenden die toegang hebben tot de beheerinterface van het apparaat. De kans op misbruik en de mogelijke schade worden beide als hoog beoordeeld.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
    "title": "Kwetsbaarheden in VMware Workstation, Fusion en vCenter",
-   "link": "https://www.ncsc.nl/nieuws/kwetsbaarheden-in-vmware-workstation-fusion-en-vcenter",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-vmware-workstation-fusion-en-vcenter",
    "date": "2026-12-18T10:34:34.000Z",
    "desc": "Er zijn meerdere kwetsbaarheden gevonden in VMware Workstation, Fusion en vCenter met CVE-nummers van CVE-2026-149556 tot en met CVE-2026-149567. Sommige kwetsbaarheden hebben een hoge ernst met een CVSS-score van 9,3. De kans op misbruik wordt als middelmatig beoordeeld, maar de mogelijke schade is groot. Het advies is om de beschikbare updates zo snel mogelijk te installeren om risicos te beperk",
    "cats": []
@@ -5739,14 +5776,6 @@
    "title": "Cyberweerbaarheid subsidieontvangers 2020 bekend",
    "link": "https://www.ncsc.nl/nieuws/cyberweerbaarheid-subsidieontvangers-2020-bekend",
    "date": "2020-08-26T14:28:59.000Z",
-   "desc": "",
-   "cats": []
-  },
-  {
-   "source": "NCSC",
-   "title": "Veilig werken in cloud werkomgevingen",
-   "link": "https://www.ncsc.nl/nieuws/veilig-werken-in-cloud-werkomgevingen",
-   "date": "2020-08-04T10:22:20.000Z",
    "desc": "",
    "cats": []
   },
