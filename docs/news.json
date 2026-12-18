@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:43:21.355Z",
+ "updated": "2026-12-18T20:59:14.823Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -2221,6 +2221,26 @@
     "Energie",
     "energiearmoede",
     "energierekening"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Overheden gaan deals sluiten om digitalisering te versnellen",
+   "link": "https://www.computable.nl/2026/12/18/overheden-gaan-deals-sluiten-om-digitalisering-te-versnellen/",
+   "date": "2026-12-18T17:17:03.000Z",
+   "desc": "Verschillende overheidsorganisaties gaan meer samenwerken bij de digitalisering. Rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners moeten anders opereren. Ze dienen onderling harde samenwerkingsafspraken te maken. Zo blijkt uit een besluit van de ministerraad.",
+   "cats": [
+    "Cloud & Infrastructure",
+    "IT Governance & Control",
+    "IT Strategy & Governance",
+    "Overheid",
+    "Security & Risk",
+    "cybersecurity",
+    "Digitaliseringsstrategie",
+    "NDS",
+    "soc",
+    "soevereiniteit",
+    "Sovereign cloud"
    ]
   },
   {
