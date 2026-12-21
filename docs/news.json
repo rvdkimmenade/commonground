@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:45:24.384Z",
+ "updated": "2026-12-21T21:58:27.096Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,39 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Bijna helft externe inhuur Rijk gaat naar ICT",
+   "link": "https://ibestuur.nl/markt-en-overheid/inkoop-en-aanbesteding/bijna-helft-externe-inhuur-rijk-gaat-naar-ict",
+   "date": "2026-12-21T15:00:00.000Z",
+   "desc": "Het kabinet wil de afhankelijkheid van externe ICT’ers terugdringen, maar houdt rekening met uitgaven om eigen digitale kennis op te bouwen.",
+   "cats": [
+    "Markt en Overheid",
+    "Inkoop en aanbesteding"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Over transparantie en openheid",
+   "link": "https://ibestuur.nl/overheid-in-transitie/informatiehuishouding/over-transparantie-en-openheid",
+   "date": "2026-12-21T13:44:54.000Z",
+   "desc": "Openheid is een groot goed, maar het uitsluiten van herkenbaarheid is zeer tijdrovend - en dan is herleidbaarheid nog niet uit te sluiten.",
+   "cats": [
+    "Overheid in Transitie",
+    "Informatiehuishouding"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Volgend jaar is DigiD er ook in het Fries",
+   "link": "https://ibestuur.nl/overheid-in-transitie/dienstverlening/volgend-jaar-is-digid-er-ook-in-het-fries",
+   "date": "2026-12-21T13:24:12.000Z",
+   "desc": "Maar de vertaling is alleen beschikbaar in communicatie met bestuursorganen gevestigd in de provincie Friesland.",
+   "cats": [
+    "Overheid in Transitie",
+    "Dienstverlening"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Nederland wil zorgplicht voor hostingbedrijven en steviger toezicht op techreuzen",
@@ -1628,184 +1661,14 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "De samenleving is de sterkste verdediging tegen online onrust",
-   "link": "https://ibestuur.nl/digitalisering-en-democratie/burgerparticipatie/de-samenleving-is-sterkste-verdediging-tegen-online-onrust",
-   "date": "2026-11-05T10:21:42.000Z",
-   "desc": "Online onrust vraagt om meer dan online monitoring. Wie escalatie wil voorkomen, moet begrijpen waarom oproepen aanslaan.",
+   "source": "Binnenlands Bestuur",
+   "title": "Volgend jaar is DigiD er ook in het Fries",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/volgend-jaar-is-digid-er-ook-in-het-fries",
+   "date": "2026-12-21T13:20:34.000Z",
+   "desc": "Vanaf volgend jaar zomer is DigiD ook beschikbaar in het Fries. Wie voortaan graag de Friese taal gebruikt in het verkeer met de rijksoverheid, komt echter bedrogen uit: de vertaling is alleen beschikbaar in communicatie met bestuursorganen gevestigd in de provincie Friesland.",
    "cats": [
-    "Digitalisering en Democratie",
-    "Burgerparticipatie"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Stammenstrijd tussen gemeenten bedreigt digitale onafhankelijkheid",
-   "link": "https://ibestuur.nl/overheid-in-transitie/dienstverlening/stammenstrijd-bedreigt-digitale-onafhankelijkheid",
-   "date": "2026-11-05T08:29:07.000Z",
-   "desc": "De plannen voor digitale autonomie leiden tot een fundamentele discussie tussen gemeenten over geld en zeggenschap.",
-   "cats": [
-    "Overheid in Transitie",
-    "Dienstverlening"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "European.Social richt vereniging op om open sociale media in Europa te versterken",
-   "link": "https://ibestuur.nl/digitale-toekomst-eu/europese-politiek-en-beleid/europeansocial-wil-open-sociale-media-in-europa-versterken",
-   "date": "2026-11-04T15:15:46.000Z",
-   "desc": "Wil de overheid alleen gebruiker zijn van sociale media, of ook bijdragen aan open publieke alternatieven?",
-   "cats": [
-    "Digitale Toekomst EU",
-    "Europese politiek en beleid"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Hoe krijg je digitale ethiek van beleid naar de werkvloer?",
-   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-krijg-je-digitale-ethiek-van-beleid-naar-de-werkvloer/",
-   "date": "2026-12-21T08:07:11.000Z",
-   "desc": "De gemeente Utrecht, de Nationale Politie en Provincie Zuid-Holland delen hun ervaringen met digitale ethiek. Welke lessen kunnen andere overheden hieruit trekken?",
-   "cats": [
-    "Nieuws",
-    "digitaal vakmanschap",
-    "Digitale Ethiek",
-    "publieke waarden"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Overheden sluiten deals onder NDS-vlag",
-   "link": "https://www.digitaleoverheid.nl/nieuws/overheden-sluiten-deals-onder-nds-vlag/",
-   "date": "2026-12-18T14:29:41.000Z",
-   "desc": "De Rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners willen samen deals sluiten om digitalisering binnen de overheid te versnellen.",
-   "cats": [
-    "NDS nieuws",
-    "Nieuws",
-    "1 overheid",
-    "Nathan Ducastel",
-    "NDS",
-    "Nederlandse Digitaliseringsstrategie",
-    "Willemijn Aerdts"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Hoe verder na 5 jaar programma Open Overheid?",
-   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-verder-na-5-jaar-programma-open-overheid/",
-   "date": "2026-12-16T10:17:46.000Z",
-   "desc": "Na 5 jaar stopt het programma Open Overheid. Overheidsorganisaties bouwen verder aan een betere informatiehuishouding en openbaarmaking van overheidsinformatie.",
-   "cats": [
-    "Nieuws",
-    "Actieve openbaarmaking",
-    "Archiefwet",
-    "archiefwet 2026",
-    "Digitale informatievoorziening",
-    "informatiehuishouding",
-    "open overheid",
-    "Programma Open Overheid",
-    "RDDI",
-    "wet open overheid"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Van tijdbesparende technologie naar concrete tijdwinst",
-   "link": "https://www.digitaleoverheid.nl/cio-rijk/van-tijdbesparende-technologie-naar-concrete-tijdwinst/",
-   "date": "2026-12-16T08:51:55.000Z",
-   "desc": "Hoe kan de overheid met technologie concrete tijdwinst boeken? Tijdens het CIO-café stonden procesvereenvoudiging, automatisering en de rol van CIO-offices centraal.",
-   "cats": [
-    "CIO Rijk",
-    "CIO-café",
-    "CIO-stelsel",
-    "Digicampus",
-    "digitalisering",
-    "Innovatie",
-    "Procesautomatisering",
-    "RPA",
-    "SSC-ICT",
-    "Uitvoering van Beleid",
-    "uitvoeringsorganisaties"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Gevoelige gesprekken omzetten naar tekst, zonder big tech",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/gevoelige-gesprekken-omzetten-naar-tekst-zonder-big-tech/",
-   "date": "2026-12-15T09:46:30.000Z",
-   "desc": "TINA helpt overheidsorganisaties die gesprekken veilig willen omzetten van spraak naar een verslag zonder afhankelijkheid van big tech.",
-   "cats": [
-    "Achtergrond"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "NL Wallet: van ontwikkeling naar praktijk",
-   "link": "https://www.digitaleoverheid.nl/nieuws/nl-wallet-van-ontwikkeling-naar-praktijk/",
-   "date": "2026-12-14T08:36:47.000Z",
-   "desc": "Hoe kunnen professionals de NL Wallet gebruiken in hun dagelijkse werk? Een praktijktest in de zorg richt zich op digitaal identificeren, inloggen en ondertekenen.",
-   "cats": [
-    "Nieuws",
-    "Dezi",
-    "eIDAS",
-    "NL Wallet",
-    "praktijk"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "De PQC-transitie: “We hebben nog maar een paar jaar”",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/de-pqc-transitie-we-hebben-nog-maar-een-paar-jaar/",
-   "date": "2026-12-11T09:52:45.000Z",
-   "desc": "De overstap naar quantumveilige cryptografie is urgent. Tijdens een bijeenkomst in Den Haag deelden experts ontwikkelingen én tips rondom Post-Quantum Cryptografie.",
-   "cats": [
-    "Achtergrond",
-    "PQC",
-    "PQC-transitie",
-    "quantumcomputer",
-    "Quantumveilige cryptografie",
-    "weerbaarheid"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Digitalisering in 2026: dit waren onze hoogtepunten",
-   "link": "https://www.digitaleoverheid.nl/nieuws/digitalisering-in-2026-dit-waren-onze-hoogtepunten/",
-   "date": "2026-12-10T17:10:04.000Z",
-   "desc": "Van cyberveiligheid tot de opmars van AI, en meer aandacht voor digitale autonomie. In 2026 gebeurde er genoeg op het gebied van digitalisering bij de overheid.",
-   "cats": [
-    "Nieuws",
-    "2026",
-    "digitalisering",
-    "ontwikkelingen"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Nieuwe app helpt bij vergroten digitale autonomie",
-   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-bij-vergroten-digitale-autonomie/",
-   "date": "2026-12-07T13:39:08.000Z",
-   "desc": "Plannen om nieuwe IT-producten in te kopen? De gratis Soeverein-app helpt overheidsorganisaties om bewuste keuzes te maken op het gebied van digitale autonomie.",
-   "cats": [
-    "Nieuws",
-    "app",
-    "digitale autonomie",
-    "digitale soevereiniteit",
-    "nieuwsbrief-21-2026"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "AI en publieke dienstverlening: 3 inzichten",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/ai-en-publieke-dienstverlening-3-inzichten/",
-   "date": "2026-12-07T07:42:59.000Z",
-   "desc": "Steeds meer burgers en ondernemers gebruiken AI in hun contact met de overheid. Nieuw onderzoek brengt de kansen en aandachtspunten voor dienstverleners in beeld.",
-   "cats": [
-    "Achtergrond",
-    "achtergrond",
-    "AI (Artificial Intelligence)",
-    "Dienstverlening",
-    "nieuwsbrief-21-2026"
+    "digitaal",
+    "privacy"
    ]
   },
   {
@@ -2063,6 +1926,18 @@
   },
   {
    "source": "Gemeente.nu",
+   "title": "Visie op de regio en regionale samenwerking",
+   "link": "https://www.gemeente.nu/bestuur/visie-op-de-regio-en-regionale-samenwerking/",
+   "date": "2026-12-21T14:16:18.000Z",
+   "desc": "Regio’s spelen een steeds grotere rol bij maatschappelijke opgaven die de grenzen van gemeenten, provincies en het Rijk overstijgen. Toch heeft de regio geen formele plek in het Nederlandse bestuurlijke stelsel. Minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties presenteert daarom een visie die regionale samenwerking moet versterken én een fundamenteel gesprek over de inrichting van ...",
+   "cats": [
+    "Bestuur",
+    "regio",
+    "regionale samenwerking"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
    "title": "Kabinet wijst taal- en werkeisen voor sociale huur af",
    "link": "https://www.gemeente.nu/sociaal/kabinet-wijst-taal-en-werkeisen-voor-sociale-huur-af/",
    "date": "2026-12-21T09:07:49.000Z",
@@ -2176,16 +2051,23 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Financiële reserves van gemeenten namen verder toe in 2025",
-   "link": "https://www.gemeente.nu/bedrijfsvoering/financien/financiele-reserves-van-gemeenten-namen-verder-toe-in-2025/",
-   "date": "2026-12-16T07:51:38.000Z",
-   "desc": "Gemeenten hebben in 2025 gezamenlijk een financieel overschot van € 2,78 miljard gerealiseerd, terwijl zij vooraf rekening hielden met een tekort van € 700 miljoen. De gemeentelijke reserves zijn inmiddels opgelopen tot € 46 miljard.",
+   "source": "Computable",
+   "title": "Toch geen Oracle en SAP bij aanbesteding WUR",
+   "link": "https://www.computable.nl/2026/12/21/toch-geen-oracle-en-sap-bij-aanbesteding-wur/",
+   "date": "2026-12-21T16:19:44.000Z",
+   "desc": "Wageningen University Research (WUR) zet de aanbestedingsprocedure voor nieuwe hr-, inkoop- en financiële software alleen voort met Afas. De andere partijen, Oracle en SAP, zijn afgevallen in het selectieproces.",
    "cats": [
-    "Financiën",
-    "begroting",
-    "financien",
-    "reserves"
+    "Software & Development",
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "Onderwijs",
+    "Overheid",
+    "Aanbesteding",
+    "ERP",
+    "ethiek",
+    "geopolitiek",
+    "HR-software",
+    "universiteit"
    ]
   },
   {
@@ -2239,26 +2121,6 @@
     "Leadership & organisation",
     "Rechtszaak",
     "Schadeclaim"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Douane onderzoekt alternatief voor Microsoft-cloud",
-   "link": "https://www.computable.nl/2026/12/17/douane-onderzoekt-alternatief-voor-microsoft-cloud/",
-   "date": "2026-12-17T14:26:00.000Z",
-   "desc": "De Douane gaat versneld onderzoeken hoe zij de afhankelijkheid van Microsoft Azure kan beperken. Ook een terugkeer naar eigen datacenters behoort tot de mogelijkheden. De overheidsdienst erkent dat digitale autonomie bij de keuze voor de Amerikaanse clouddienst in 2022 een minder grote rol speelde.",
-   "cats": [
-    "Data & AI",
-    "Cloud & Infrastructure",
-    "Data & AI Governance",
-    "Data Governance",
-    "Datacenter & Infrastructure",
-    "Overheid",
-    "Storage",
-    "autonomie",
-    "Azure",
-    "Cloud",
-    "soevereiniteit"
    ]
   },
   {
@@ -2394,15 +2256,12 @@
    ]
   },
   {
-   "source": "AG Connect",
-   "title": "Stammenstrijd tussen gemeenten bedreigt digitale onafhankelijkheid",
-   "link": "https://www.agconnect.nl/maatschappij/overheid/stammenstrijd-bedreigt-digitale-onafhankelijkheid",
-   "date": "2026-11-05T14:08:21.000Z",
-   "desc": "De plannen voor digitale autonomie leiden tot een fundamentele discussie tussen gemeenten over geld en zeggenschap.",
-   "cats": [
-    "Maatschappij",
-    "Overheid"
-   ]
+   "source": "NCSC",
+   "title": "Cybercriminelen werken door tijdens de feestdagen: zo sluit je het jaar digitaal veilig af",
+   "link": "https://www.ncsc.nl/nieuws/cybercriminelen-werken-door-tijdens-de-feestdagen-zo-sluit-je-het-jaar-digitaal-veilig-af",
+   "date": "2026-12-21T14:28:51.000Z",
+   "desc": "Feestdagen zijn voor cybercriminelen altijd een extra geliefd moment om toe te slaan. Bij SOC's en IT-afdelingen zijn deze dagen vaak minder mensen aan het werk, hierdoor worden verdachte activiteiten mogelijk minder snel opgemerkt. In dit bericht adviseren we over hoe jij cybercriminelen zo goed mogelijk buiten de deur uit houdt.",
+   "cats": []
   },
   {
    "source": "NCSC",
@@ -2410,14 +2269,6 @@
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-mitel-micollab-met-actief-misbruik",
    "date": "2026-12-19T15:33:26.000Z",
    "desc": "Er zijn meerdere kwetsbaarheden gevonden in Mitel MiCollab.De belangrijkste kwetsbaarheden zijn CVE-2026-155120 en CVE-2026-155121 met een maximale risicoscore van 10.0. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als hoog. Er is ook actief misbruik van enkele kwetsbaarheden vastgesteld. Installeer de updates daarom zo snel mogelijk.",
-   "cats": []
-  },
-  {
-   "source": "NCSC",
-   "title": "Cybercriminelen werken door tijdens de feestdagen: zo sluit je het jaar digitaal veilig af",
-   "link": "https://www.ncsc.nl/nieuws/cybercriminelen-werken-door-tijdens-de-feestdagen-zo-sluit-je-het-jaar-digitaal-veilig-af",
-   "date": "2026-12-18T14:23:30.000Z",
-   "desc": "Feestdagen zijn voor cybercriminelen altijd een extra geliefd moment om toe te slaan. Bij SOC's en IT-afdelingen zijn deze dagen vaak minder mensen aan het werk, hierdoor worden verdachte activiteiten mogelijk minder snel opgemerkt. In dit bericht adviseren we over hoe jij cybercriminelen zo goed mogelijk buiten de deur uit houdt.",
    "cats": []
   },
   {
