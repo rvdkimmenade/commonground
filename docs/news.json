@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:59:14.823Z",
+ "updated": "2026-12-21T12:45:24.384Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,39 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Nederland wil zorgplicht voor hostingbedrijven en steviger toezicht op techreuzen",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/nederland-wil-zorgplicht-voor-hostingbedrijven",
+   "date": "2026-12-21T11:00:00.000Z",
+   "desc": "Het kabinet wil dat hostingbedrijven klanten beter controleren en dat grote internetplatforms eerder ingrijpen bij misbruik van diensten.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Wetenschappers waarschuwen voor Amerikaanse greep op digitale identiteit",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/waarschuwing-voor-amerikaanse-greep-op-digitale-identiteit",
+   "date": "2026-12-21T09:48:16.000Z",
+   "desc": "Voor de langere termijn pleiten wetenschappers voor een onafhankelijk, open smartphoneplatform waarop ook andere essentiële apps werken.",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "‘Voor digitale autonomie zijn gemeenten en regio's hard nodig’",
+   "link": "https://ibestuur.nl/digitale-toekomst-eu/europese-politiek-en-beleid/adviesrapport-cloud-and-ai-development-act",
+   "date": "2026-12-21T08:47:13.000Z",
+   "desc": "René Jansen, wethouder in Dongen, is rapporteur Cloud and AI Development Act voor het Europese Comité van de Regio’s.",
+   "cats": [
+    "Digitale Toekomst EU",
+    "Europese politiek en beleid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Overheden in 2027 aan de slag met digitale deals, overheidscloud krijgt voorrang",
@@ -1628,36 +1661,16 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Rijkswaterstaat draait invoering nieuwe verkeerssoftware tijdelijk terug",
-   "link": "https://ibestuur.nl/markt-en-overheid/ict-projecten/rws-draait-invoering-nieuwe-verkeerssoftware-tijdelijk-terug",
-   "date": "2026-11-04T11:32:00.000Z",
-   "desc": "Verkeersleiders hadden tijdens testweek al gewaarschuwd dat het systeem traag en onwerkbaar was en de hulpverlening kon vertragen.",
+   "source": "Digitale Overheid",
+   "title": "Hoe krijg je digitale ethiek van beleid naar de werkvloer?",
+   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-krijg-je-digitale-ethiek-van-beleid-naar-de-werkvloer/",
+   "date": "2026-12-21T08:07:11.000Z",
+   "desc": "De gemeente Utrecht, de Nationale Politie en Provincie Zuid-Holland delen hun ervaringen met digitale ethiek. Welke lessen kunnen andere overheden hieruit trekken?",
    "cats": [
-    "Markt en Overheid",
-    "ICT-projecten"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Waarschuwing RDI: digitale infrastructuur niet altijd vanzelfsprekend beschikbaar",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/digitale-infrastructuur-niet-vanzelfsprekend-beschikbaar",
-   "date": "2026-11-04T10:17:39.000Z",
-   "desc": "De vanzelfsprekendheid waarmee de samenleving ervan uit gaat dat digitale infrastructuur het doet, staat onder druk.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Effectief toezicht op datalekken staat op het spel",
-   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/effectief-toezicht-op-datalekken-staat-op-het-spel",
-   "date": "2026-11-03T14:00:00.000Z",
-   "desc": "Daarom moet de wetgever met een quick fix komen: de AP moet, net als de ACM, een wettelijk schild tegen Woo-verzoeken krijgen.",
-   "cats": [
-    "Overheid in Transitie",
-    "Politiek en beleid"
+    "Nieuws",
+    "digitaal vakmanschap",
+    "Digitale Ethiek",
+    "publieke waarden"
    ]
   },
   {
@@ -1796,19 +1809,25 @@
    ]
   },
   {
-   "source": "Digitale Overheid",
-   "title": "“Elke partij had een taak en toch ging het niet goed”",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/elke-partij-had-een-taak-en-toch-ging-het-niet-goed/",
-   "date": "2026-12-03T07:23:08.000Z",
-   "desc": "Aldus Aart Los, opgavemanager Digitale Dienstverlening bij de VNG. Hij vertelt meer over verantwoordelijkheden verdelen en hoe je dat op een goede manier kunt doen.",
+   "source": "Binnenlands Bestuur",
+   "title": "‘Voor digitale autonomie zijn gemeenten en regio's hard nodig’",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/adviesrapport-cloud-and-ai-development-act",
+   "date": "2026-12-21T07:30:00.000Z",
+   "desc": "Maandenlang werkte wethouder René Jansen aan een adviesrapport over de Cloud and AI Development Act. Op 3 december presenteerde hij deze aan ‘zijn’ Comité van de Regio’s, waarvoor hij rapporteur is. ‘We moeten voorkomen dat gemeenten en provincies opdraaien voor de kosten van de digitale transformatie.’",
    "cats": [
-    "Achtergrond",
-    "1 overheid",
-    "Dienstverlening",
-    "Digitale Dienstverlening",
-    "nieuwsbrief-21-2026",
-    "overheidsbrede dienstverlening",
-    "VNG"
+    "digitaal",
+    "autonomie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Mag dat eigenlijk? Gemeente moet inwoners laten weten wanneer ze met AI praten",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeente-moet-inwoners-laten-weten-wanneer-ze-met-ai-praten",
+   "date": "2026-12-19T07:15:00.000Z",
+   "desc": "Een kwart tot een derde van de inwoners ziet informatie van een AI-assistent ten onrechte aan voor officiële overheidsinformatie. Dat blijkt uit een experiment van Ipsos I&O, uitgevoerd in opdracht van het ministerie van Binnenlandse Zaken.",
+   "cats": [
+    "digitaal",
+    "kunstmatige intelligentie"
    ]
   },
   {
@@ -2043,58 +2062,16 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Interregionale samenwerking moet Nederland hightech hotspot maken",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/interregionale-samenwerking-maakt-nederland-hightechhotspot",
-   "date": "2026-12-04T14:00:00.000Z",
-   "desc": "Eindhoven en Amsterdam nemen als techregio’s een toppositie in Europa in. Toch is er veel winst te behalen als ze meer zouden samenwerken. De overheid kan veel doen om daarbij te helpen. ‘Nederland is te klein om als regio’s met elkaar te concurreren.’ Daarbij is ook een rol weggelegd voor Almere.",
+   "source": "Gemeente.nu",
+   "title": "Kabinet wijst taal- en werkeisen voor sociale huur af",
+   "link": "https://www.gemeente.nu/sociaal/kabinet-wijst-taal-en-werkeisen-voor-sociale-huur-af/",
+   "date": "2026-12-21T09:07:49.000Z",
+   "desc": "Een sociale huurwoning afhankelijk maken van taalbeheersing of werk past niet bij het Nederlandse woonstelsel. Dat schrijft minister Boekholt-O’Sullivan na een gesprek met de minister van Werk en Participatie. Het kabinet ziet juridische en praktische bezwaren, maar wil in kwetsbare wijken wel extra werk- en taalondersteuning onderzoeken.",
    "cats": [
-    "digitaal",
-    "autonomie"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Gemeenten ontwikkelen AI-tool tegen ingewikkelde overheidstaal",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeenten-ontwikkelen-ai-tool-tegen-overheidstaal",
-   "date": "2026-12-04T12:00:00.000Z",
-   "desc": "Vier gemeenten en twee provincies hebben samen met onderzoekers van drie hogescholen een AI-toepassing ontwikkeld die ambtenaren moet helpen bij het schrijven van begrijpelijke teksten. Opvallend aan de schrijfassistent is dat deze niet alleen suggesties doet voor betere formuleringen, maar ambtenaren ook inzicht geeft in wat hun teksten ingewikkeld maakt.",
-   "cats": [
-    "digitaal",
-    "kunstmatige intelligentie"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "NCSC roept op om te migreren naar post-quantumcryptografie vanwege AI",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/ncsc-roept-op-om-te-migreren-naar-post-quantumcryptografie",
-   "date": "2026-12-04T11:00:00.000Z",
-   "desc": "In navolging van de Amerikaanse inlichtingendienst NSA roept het Nationaal Cyber Security Centrum (NCSC) organisaties op de versleuteling van digitale systemen te verbeteren. Ontwikkelingen op het gebied van AI verkorten volgens het NCSC mogelijk de duur waarmee bestaande beveiligingsmethoden in de toekomst kwetsbaar kunnen worden.",
-   "cats": [
-    "digitaal",
-    "cyberveiligheid"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Gemeentepassen voor minima getroffen door cyberaanval",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeentepassen-voor-minima-getroffen-door-cyberaanval",
-   "date": "2026-12-04T09:59:00.000Z",
-   "desc": "De cyberaanval bij Intersolve, een bedrijf dat systemen bouwt achter cadeaukaarten en loyaliteitsprogramma's, heeft ook een storing veroorzaakt bij tal van gemeentepassen voor minima. Doordat het bedrijf zijn platform preventief buiten werking stelde, werkten de kortings- en gemeentepassen in onder meer Rotterdam, Amsterdam, Utrecht, Leiden en Groningen donderdag niet.",
-   "cats": [
-    "digitaal",
-    "cyberveiligheid"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Gemeenten moeten zichzelf opnieuw uitvinden om digitaal onafhankelijk te worden",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/hoe-gemeenten-hun-digitale-macht-kunnen-terugwinnen",
-   "date": "2026-12-04T09:00:00.000Z",
-   "desc": "Geopolitieke ontwikkelingen hebben digitalisering tot een strategisch vraagstuk voor gemeenten gemaakt. De omslag naar meer digitale autonomie vraagt echter veel meer dan het vervangen van Amerikaanse technologie. Gemeenten moeten anders inkopen, leveranciers hun dienstverlening aanpassen en de overheid leren investeren in alternatieven.",
-   "cats": [
-    "digitaal",
-    "autonomie"
+    "Sociaal",
+    "huurwoning",
+    "sociaal domein",
+    "taaleis"
    ]
   },
   {
@@ -2212,15 +2189,20 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Kabinet trekt extra miljoenen uit voor aanpak energiearmoede",
-   "link": "https://www.gemeente.nu/ruimte-milieu/energie/kabinet-trekt-extra-miljoenen-uit-voor-aanpak-energiearmoede/",
-   "date": "2026-12-15T08:35:39.000Z",
-   "desc": "Het kabinet wil met een meerjarig energiearmoedeoffensief voorkomen dat huishoudens uit angst voor een hoge energierekening in de kou zitten. Naast financiële ondersteuning vanuit het Noodfonds Energie zet het kabinet in op de aanpak van verborgen energiearmoede en de verduurzaming van woningen. Dat schrijft minister Vijlbrief van Sociale Zaken en Werkgelegenheid aan de Tweede Kamer. ... lees verd",
+   "source": "Computable",
+   "title": "Nederland wil misbruik van hostingdiensten harder aanpakken",
+   "link": "https://www.computable.nl/2026/12/21/nederland-wil-misbruik-van-hostingdiensten-harder-aanpakken/",
+   "date": "2026-12-21T06:15:00.000Z",
+   "desc": "Nederland wil strengere regels voor hostingbedrijven en online platforms. Hosting-providers moeten beter controleren wie hun klanten zijn en meer doen om misbruik van hun diensten te voorkomen.",
    "cats": [
-    "Energie",
-    "energiearmoede",
-    "energierekening"
+    "Cloud & Infrastructure",
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "Overheid",
+    "Datacenter",
+    "DSA",
+    "ethiek",
+    "Hosting"
    ]
   },
   {
@@ -2235,10 +2217,10 @@
     "IT Strategy & Governance",
     "Overheid",
     "Security & Risk",
-    "cybersecurity",
+    "Cybersecurity",
     "Digitaliseringsstrategie",
     "NDS",
-    "soc",
+    "Soc",
     "soevereiniteit",
     "Sovereign cloud"
    ]
@@ -2277,28 +2259,6 @@
     "Azure",
     "Cloud",
     "soevereiniteit"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Kort: Fiscus blijft maar kiezen voor Amerikaanse cloud en AP ziet forse groei datalekken",
-   "link": "https://www.computable.nl/2026/12/17/kort-fiscus-blijft-maar-kiezen-voor-amerikaanse-cloud-en-ap-ziet-forse-groei-datalekken/",
-   "date": "2026-12-17T11:00:00.000Z",
-   "desc": "In dit nieuwsoverzicht: Belastingdienst zet omstreden cloudaanbesteding door, GoDutch haalt twaalf miljoen euro groeigeld op, MGF stapt in Innvolve, CGI biedt 1,1 miljard euro op Aubay en AP waarschuwt voor explosieve groei datalekken.",
-   "cats": [
-    "Overheid",
-    "Cloud & Infrastructure",
-    "Financiële dienstverlening",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Security & Risk",
-    "Aanbesteding",
-    "Cloud",
-    "Cyberaanval",
-    "Datalek",
-    "Fintech",
-    "Investering",
-    "Overname"
    ]
   },
   {
@@ -2445,22 +2405,19 @@
    ]
   },
   {
-   "source": "AG Connect",
-   "title": "‘We draaien de wereld om: onze inwoners bepalen de focus’",
-   "link": "https://www.agconnect.nl/maatschappij/overheid/we-draaien-de-wereld-om-onze-inwoners-bepalen-de-focus",
-   "date": "2026-11-05T08:37:00.000Z",
-   "desc": "Gemeente Assen bouwt een nieuw zaaksysteem met Common Ground.",
-   "cats": [
-    "Maatschappij",
-    "Overheid"
-   ]
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in Mitel MiCollab met actief misbruik",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-mitel-micollab-met-actief-misbruik",
+   "date": "2026-12-19T15:33:26.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Mitel MiCollab.De belangrijkste kwetsbaarheden zijn CVE-2026-155120 en CVE-2026-155121 met een maximale risicoscore van 10.0. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als hoog. Er is ook actief misbruik van enkele kwetsbaarheden vastgesteld. Installeer de updates daarom zo snel mogelijk.",
+   "cats": []
   },
   {
    "source": "NCSC",
    "title": "Cybercriminelen werken door tijdens de feestdagen: zo sluit je het jaar digitaal veilig af",
    "link": "https://www.ncsc.nl/nieuws/cybercriminelen-werken-door-tijdens-de-feestdagen-zo-sluit-je-het-jaar-digitaal-veilig-af",
    "date": "2026-12-18T14:23:30.000Z",
-   "desc": "Feestdagen zijn voor cybercriminelen altijd een extra geliefd moment om toe te slaan. Bij SOCs en IT-afdelingen zijn deze dagen vaak minder mensen aan het werk, hierdoor worden verdachte activiteiten mogelijk minder snel opgemerkt. In dit bericht adviseren we over hoe jij cybercriminelen zo goed mogelijk buiten de deur uit houdt.",
+   "desc": "Feestdagen zijn voor cybercriminelen altijd een extra geliefd moment om toe te slaan. Bij SOC's en IT-afdelingen zijn deze dagen vaak minder mensen aan het werk, hierdoor worden verdachte activiteiten mogelijk minder snel opgemerkt. In dit bericht adviseren we over hoe jij cybercriminelen zo goed mogelijk buiten de deur uit houdt.",
    "cats": []
   },
   {
@@ -2468,7 +2425,7 @@
    "title": "Kwetsbaarheid in Node.js JSON-parser met risico op misbruik",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-nodejs-json-parser-met-risico-op-misbruik",
    "date": "2026-12-18T10:53:14.000Z",
-   "desc": "Er is een kwetsbaarheid gevonden in Node.js, specifiek in de JSON-parser van de V8 JavaScript-engine. Deze kwetsbaarheid heeft het nummer CVE-2026-143945 en wordt beoordeeld met een middelmatige kans op misbruik en een hoge mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt dit als een ernstige kwetsbaarheid waarbij een aanvaller het systeem kan laten crashen of in sommige ge",
+   "desc": "Er is een kwetsbaarheid gevonden in Node.js, specifiek in de JSON-parser van de V8 JavaScript-engine. Deze kwetsbaarheid heeft het nummer CVE-2026-143945 en wordt beoordeeld met een 'middelmatige' kans op misbruik en een 'hoge' mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt dit als een ernstige kwetsbaarheid waarbij een aanvaller het systeem kan laten crashen of in sommig",
    "cats": []
   },
   {
@@ -2476,7 +2433,7 @@
    "title": "Kwetsbaarheid in SonicWall SMA 1000 Series met risico op misbruik",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-sonicwall-sma-1000-series-met-risico-op-misbruik",
    "date": "2026-12-18T10:51:58.000Z",
-   "desc": "Er is een ernstige kwetsbaarheid gevonden in SonicWall Secure Mobile Access (SMA) 1000 Series, met het kenmerk CVE-2026-152654 en een hoge CVSS-score van 9.8. Deze kwetsbaarheid kan worden misbruikt door kwaadwillenden die toegang hebben tot de beheerinterface van het apparaat. De kans op misbruik en de mogelijke schade worden beide als hoog beoordeeld.",
+   "desc": "Er is een ernstige kwetsbaarheid gevonden in SonicWall Secure Mobile Access (SMA) 1000 Series, met het kenmerk CVE-2026-152654 en een hoge CVSS-score van 9.8. Deze kwetsbaarheid kan worden misbruikt door kwaadwillenden die toegang hebben tot de beheerinterface van het apparaat. De kans op misbruik en de mogelijke schade worden beide als 'hoog' beoordeeld.",
    "cats": []
   },
   {
@@ -2484,7 +2441,7 @@
    "title": "Kwetsbaarheden in VMware Workstation, Fusion en vCenter",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-vmware-workstation-fusion-en-vcenter",
    "date": "2026-12-18T10:34:34.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in VMware Workstation, Fusion en vCenter met CVE-nummers van CVE-2026-149556 tot en met CVE-2026-149567. Sommige kwetsbaarheden hebben een hoge ernst met een CVSS-score van 9,3. De kans op misbruik wordt als middelmatig beoordeeld, maar de mogelijke schade is groot. Het advies is om de beschikbare updates zo snel mogelijk te installeren om risicos te beperk",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in VMware Workstation, Fusion en vCenter met CVE-nummers van CVE-2026-149556 tot en met CVE-2026-149567. Sommige kwetsbaarheden hebben een hoge ernst met een CVSS-score van 9,3. De kans op misbruik wordt als 'middelmatig' beoordeeld, maar de mogelijke schade is 'groot'. Het advies is om de beschikbare updates zo snel mogelijk te installeren om risico's te b",
    "cats": []
   },
   {
@@ -2500,7 +2457,7 @@
    "title": "Meerdere kwetsbaarheden in PHP 8.2 t/m 8.6 met risico op misbruik",
    "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-php-82-tm-86-met-risico-op-misbruik",
    "date": "2026-12-17T15:30:54.000Z",
-   "desc": "Er zijn 15 kwetsbaarheden gevonden in PHP, een veelgebruikte programmeertaal voor websites. Deze kwetsbaarheden treffen de versies 8.2 tot en met 8.6 en hebben CVSS-scores tot 9,3, wat wijst op een hoog risico. De kans op misbruik wordt als middelmatig beoordeeld, maar de mogelijke schade is groot. Het NCSC adviseert om de beschikbare updates zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er zijn 15 kwetsbaarheden gevonden in PHP, een veelgebruikte programmeertaal voor websites. Deze kwetsbaarheden treffen de versies 8.2 tot en met 8.6 en hebben CVSS-scores tot 9,3, wat wijst op een hoog risico. De kans op misbruik wordt als middelmatig beoordeeld, maar de mogelijke schade is groot. Het NCSC adviseert om de beschikbare updates zo snel mogelijk te installeren om risico's te beperken",
    "cats": []
   },
   {
@@ -2548,7 +2505,7 @@
    "title": "Ernstige kwetsbaarheden in Oracle Database Server",
    "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-oracle-database-server",
    "date": "2026-12-16T14:09:49.000Z",
-   "desc": "Er zijn drie ernstige kwetsbaarheden gevonden in Oracle Database Server waaronder in de onderdelen Oracle Text en XML Database. Twee van deze kwetsbaarheden hebben een zeer hoge risicoscore van 9,8 en 9,9 op een schaal van 10. De kans op misbruik en de mogelijke schade worden door het NCSC als hoog beoordeeld.",
+   "desc": "Er zijn drie ernstige kwetsbaarheden gevonden in Oracle Database Server waaronder in de onderdelen Oracle Text en XML Database. Twee van deze kwetsbaarheden hebben een zeer hoge risicoscore van 9,8 en 9,9 op een schaal van 10. De kans op misbruik en de mogelijke schade worden door het NCSC als 'hoog' beoordeeld.",
    "cats": []
   },
   {
@@ -2556,7 +2513,7 @@
    "title": "Kwetsbaarheden in Apple macOS-producten en Safari",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-macos-producten-en-safari",
    "date": "2026-12-16T13:21:39.000Z",
-   "desc": "Apple heeft meerdere kwetsbaarheden verholpen met het uitbrengen van macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het NCSC adviseert om de beschikbare software-updates zo snel mogelijk te installeren om risicos te be",
+   "desc": "Apple heeft meerdere kwetsbaarheden verholpen met het uitbrengen van macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het NCSC adviseert om de beschikbare software-updates zo snel mogelijk te installeren om risico's te b",
    "cats": []
   },
   {
@@ -2564,7 +2521,7 @@
    "title": "Kwetsbaarheden in Microsoft Windows Admin Center en DFS: update nu",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-microsoft-windows-admin-center-en-dfs-update-nu",
    "date": "2026-12-11T14:11:13.000Z",
-   "desc": "Er zijn drie kwetsbaarheden gevonden in Microsoft Windows Admin Center, Windows Distributed File System (DFS) en Microsoft AutoUpdate (MAU). Deze kwetsbaarheden hebben een middelgrote kans op misbruik en kunnen leiden tot hoge schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de risicos als middelgroot qua kans en hoog qua mogelijke schade. We adviseren om zo snel mogelijk te updaten.",
+   "desc": "Er zijn drie kwetsbaarheden gevonden in Microsoft Windows Admin Center, Windows Distributed File System (DFS) en Microsoft AutoUpdate (MAU). Deze kwetsbaarheden hebben een middelgrote kans op misbruik en kunnen leiden tot hoge schade. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de risico's als middelgroot qua kans en hoog qua mogelijke schade. We adviseren om zo snel mogelijk te updaten",
    "cats": []
   },
   {
@@ -2572,7 +2529,7 @@
    "title": "Meerdere kwetsbaarheden in GitLab Enterprise Edition",
    "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-gitlab-enterprise-edition",
    "date": "2026-12-11T11:30:54.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in GitLab Enterprise Edition (EE) met verschillende CVE-nummers. Deze kwetsbaarheden hebben een gemiddelde kans op misbruik en kunnen leiden tot ernstige schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in GitLab Enterprise Edition (EE) met verschillende CVE-nummers. Deze kwetsbaarheden hebben een gemiddelde kans op misbruik en kunnen leiden tot ernstige schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -2628,7 +2585,7 @@
    "title": "Kritieke kwetsbaarheden in Adobe Experience Manager",
    "link": "https://www.ncsc.nl/alerts/kritieke-kwetsbaarheden-in-adobe-experience-manager",
    "date": "2026-12-10T12:52:26.000Z",
-   "desc": "Er zijn twee kritieke kwetsbaarheden gevonden in Adobe Experience Manager, met CVE-nummers CVE-2026-141500 en CVE-2026-141501. De kans op misbruik is gemiddeld en de mogelijke schade groot. Adobe heeft updates uitgebracht die de kwetsbaarheden oplossen. Het NCSC adviseert om deze zo snel mogelijk te installeren.",
+   "desc": "Er zijn twee kritieke kwetsbaarheden gevonden in Adobe Experience Manager, met CVE-nummers CVE-2026-141500 en CVE-2026-141501. De kans op misbruik is 'gemiddeld' en de mogelijke schade 'groot'. Adobe heeft updates uitgebracht die de kwetsbaarheden oplossen. Het NCSC adviseert om deze zo snel mogelijk te installeren.",
    "cats": []
   },
   {
@@ -2668,7 +2625,7 @@
    "title": "Meerdere kwetsbaarheden in Adobe ColdFusion: update aanbevolen",
    "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-adobe-coldfusion-update-aanbevolen",
    "date": "2026-12-09T10:31:09.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe ColdFusion, een softwareproduct van Adobe. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik als gemiddeld en de mogelijke schade als hoog. Het advies is om de beschikbare beveiligingsupdates van Adobe zo snel mogelijk te installeren om de risicos te beperken.",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe ColdFusion, een softwareproduct van Adobe. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik als gemiddeld en de mogelijke schade als hoog. Het advies is om de beschikbare beveiligingsupdates van Adobe zo snel mogelijk te installeren om de risico's te beperken.",
    "cats": []
   },
   {
@@ -2684,7 +2641,7 @@
    "title": "Kwetsbaarheid in Microsoft Exchange Server Outlook on the web: voer snel mitigerende maatregelen uit",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-microsoft-exchange-server-outlook-on-the-web-voer-snel-mitigerende",
    "date": "2026-12-08T09:00:28.000Z",
-   "desc": "Er is een kwetsbaarheid gevonden in Microsoft Exchange Server, specifiek in Outlook on the web. Deze kwetsbaarheid staat bekend als CVE-2026-145693 en heeft een middelmatige kans op misbruik met een hoge mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de door Microsoft uitgebrachte mitigerende maatregelen zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er is een kwetsbaarheid gevonden in Microsoft Exchange Server, specifiek in Outlook on the web. Deze kwetsbaarheid staat bekend als CVE-2026-145693 en heeft een middelmatige kans op misbruik met een hoge mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de door Microsoft uitgebrachte mitigerende maatregelen zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -2708,7 +2665,7 @@
    "title": "Kwetsbaarheden in Zimbra Collaboration Suite, update snel",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-zimbra-collaboration-suite-update-snel",
    "date": "2026-12-04T13:46:10.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Zimbra Collaboration Suite, specifiek in versies 10.1.0 tot en met 10.1.21. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om de risicos te beperken.",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Zimbra Collaboration Suite, specifiek in versies 10.1.0 tot en met 10.1.21. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om de risico's te beperken.",
    "cats": []
   },
   {
@@ -2788,7 +2745,7 @@
    "title": "Kwetsbaarheden in Adobe Campaign Classic: update zo snel mogelijk",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-adobe-campaign-classic-update-zo-snel-mogelijk",
    "date": "2026-11-26T12:10:16.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe Campaign Classic, waaronder CVE-2026-123342 en CVE-2026-123721. De kans op misbruik is gemiddeld en de mogelijke schade wordt als hoog beoordeeld. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe Campaign Classic, waaronder CVE-2026-123342 en CVE-2026-123721. De kans op misbruik is gemiddeld en de mogelijke schade wordt als hoog beoordeeld. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -2796,7 +2753,7 @@
    "title": "Meerdere kwetsbaarheden in Joomla! Core en componenten: update zo snel mogelijk",
    "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-joomla-core-en-componenten-update-zo-snel-mogelijk",
    "date": "2026-11-26T12:04:19.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Joomla! Core en diverse onderdelen zoals com_newsfeeds en com_contact. De kans op misbruik is gemiddeld en de mogelijke schade wordt als hoog beoordeeld. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Joomla! Core en diverse onderdelen zoals com_newsfeeds en com_contact. De kans op misbruik is gemiddeld en de mogelijke schade wordt als hoog beoordeeld. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -2809,7 +2766,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Kwetsbaarheden in 2026: meer CVEs, maar wat vertellen de cijfers ons?",
+   "title": "Kwetsbaarheden in 2026: meer CVE's, maar wat vertellen de cijfers ons?",
    "link": "https://www.ncsc.nl/expertblogs/kwetsbaarheden-in-2026-meer-cves-maar-wat-vertellen-de-cijfers-ons",
    "date": "2026-11-20T15:06:04.000Z",
    "desc": "Het aantal geregistreerde kwetsbaarheden blijft toenemen. De CVE-teller is in 2026 inmiddels de grens van 100.000 gepasseerd. Ook heeft het NCSC dit jaar al meer High/High-advisories gepubliceerd dan in heel 2024 en 2025 bij elkaar. Tegelijkertijd lijkt de tijd tussen het beschikbaar komen van een beveiligingsupdate (patch) en het daadwerkelijke misbruik van een kwetsbaarheid steeds kleiner te wor",
@@ -2828,7 +2785,7 @@
    "title": "Kwetsbaarheden in Drupal core: update direct",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-drupal-core-update-direct",
    "date": "2026-11-19T12:57:37.000Z",
-   "desc": "Er zijn twee kwetsbaarheden (CVE-2026-132165 en CVE-2026-132166) gevonden in Drupal core. De kans op misbruik wordt als gemiddeld beoordeeld, maar de mogelijke schade als groot. Het advies is om de beschikbare updates van Drupal zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er zijn twee kwetsbaarheden (CVE-2026-132165 en CVE-2026-132166) gevonden in Drupal core. De kans op misbruik wordt als 'gemiddeld' beoordeeld, maar de mogelijke schade als 'groot'. Het advies is om de beschikbare updates van Drupal zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -2852,7 +2809,7 @@
    "title": "Kwetsbaarheden in Atlassian-producten: installeer de updates",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-atlassian-producten-installeer-de-updates",
    "date": "2026-11-18T14:59:21.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Atlassian-producten zoals Bamboo, Bitbucket, Confluence, Jira, Crowd en Fisheye. De kans op misbruik wordt als gemiddeld beoordeeld, maar de mogelijke schade is groot. Het advies is om de beschikbare updates met voorrang te installeren, vooral op systemen die vanaf het internet bereikbaar zijn.",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Atlassian-producten zoals Bamboo, Bitbucket, Confluence, Jira, Crowd en Fisheye. De kans op misbruik wordt als 'gemiddeld' beoordeeld, maar de mogelijke schade is 'groot'. Het advies is om de beschikbare updates met voorrang te installeren, vooral op systemen die vanaf het internet bereikbaar zijn.",
    "cats": []
   },
   {
@@ -2916,7 +2873,7 @@
    "title": "Kwetsbaarheden in Adobe Photoshop Desktop",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-adobe-photoshop-desktop",
    "date": "2026-11-11T15:05:39.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe Photoshop. Deze kwetsbaarheden zijn beoordeeld met een gemiddelde kans op misbruik en hoge mate van mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare beveiligingsupdates zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe Photoshop. Deze kwetsbaarheden zijn beoordeeld met een gemiddelde kans op misbruik en hoge mate van mogelijke schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare beveiligingsupdates zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -2964,7 +2921,7 @@
    "title": "Kwetsbaarheid in Microsoft Windows Paint met risico op misbruik",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-microsoft-windows-paint-met-risico-op-misbruik",
    "date": "2026-11-06T10:08:33.000Z",
-   "desc": "In Microsoft Windows Paint is een kwetsbaarheid gevonden met een risicoscore van 8.1. Deze kwetsbaarheid (CVE-2026-83844) kan een hoog risico vormen omdat een aanvaller onder bepaalde omstandigheden eigen code kan uitvoeren op het systeem. De kans op misbruik wordt als middelmatig beoordeeld, maar de mogelijke schade is groot. Daarom adviseert het Nationaal Cyber Security Centrum (NCSC) om de besc",
+   "desc": "In Microsoft Windows Paint is een kwetsbaarheid gevonden met een risicoscore van 8.1. Deze kwetsbaarheid (CVE-2026-83844) kan een hoog risico vormen omdat een aanvaller onder bepaalde omstandigheden eigen code kan uitvoeren op het systeem. De kans op misbruik wordt als 'middelmatig' beoordeeld, maar de mogelijke schade is 'groot'. Daarom adviseert het Nationaal Cyber Security Centrum (NCSC) om de ",
    "cats": []
   },
   {
@@ -2972,7 +2929,7 @@
    "title": "Kwetsbaarheden in Google Android en Samsung Mobile",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-google-android-en-samsung-mobile",
    "date": "2026-11-05T14:10:44.000Z",
-   "desc": "Er zijn meerdere ernstige kwetsbaarheden gevonden in Google Android en Samsung Mobile. Deze kwetsbaarheden waaronder CVE-2026-16280 met een hoge score van 9,8, kunnen aanvallers de mogelijkheid geven om op afstand schadelijke code uit te voeren of hogere systeemrechten te verkrijgen. De kans op misbruik wordt als gemiddeld beoordeeld, maar de mogelijke schade is groot. Het advies is om je Android-",
+   "desc": "Er zijn meerdere ernstige kwetsbaarheden gevonden in Google Android en Samsung Mobile. Deze kwetsbaarheden waaronder CVE-2026-16280 met een hoge score van 9,8, kunnen aanvallers de mogelijkheid geven om op afstand schadelijke code uit te voeren of hogere systeemrechten te verkrijgen. De kans op misbruik wordt als 'gemiddeld' beoordeeld, maar de mogelijke schade is 'groot'. Het advies is om je Andr",
    "cats": []
   },
   {
@@ -3084,7 +3041,7 @@
    "title": "Kwetsbaarheden in Drupal Core en modules door Drupal: update nu",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-drupal-core-en-modules-door-drupal-update-nu",
    "date": "2026-10-19T10:24:45.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in verschillende onderdelen van Drupal. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik als normaal en de mogelijke schade als hoog. Het advies is om de beschikbare beveiligingsupdates van Drupal zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in verschillende onderdelen van Drupal. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik als normaal en de mogelijke schade als hoog. Het advies is om de beschikbare beveiligingsupdates van Drupal zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -3092,7 +3049,7 @@
    "title": "Kwetsbaarheden in Adobe ColdFusion: update nu",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-adobe-coldfusion-update-nu",
    "date": "2026-10-16T10:26:16.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden ontdekt in Adobe ColdFusion waaronder CVE-2026-105899 en CVE-2026-106622, met CVSS scores van 10.0. Het NCSC beoordeelt de kans op misbruik als normaal en de mogelijke schade als hoog. Het NCSC adviseert om de beschikbare updates van Adobe zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er zijn meerdere kwetsbaarheden ontdekt in Adobe ColdFusion waaronder CVE-2026-105899 en CVE-2026-106622, met CVSS scores van 10.0. Het NCSC beoordeelt de kans op misbruik als normaal en de mogelijke schade als hoog. Het NCSC adviseert om de beschikbare updates van Adobe zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -3100,7 +3057,7 @@
    "title": "Kwetsbaarheden in Adobe Commerce: update nu",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-adobe-commerce-update-nu",
    "date": "2026-10-16T10:18:46.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe Commerce, waaronder CVE-2026-103849 en CVE-2026-75650, met CVSS-score van 10.0. Het NCSC beoordeelt de kans op misbruik als normaal en de mogelijke schade als hoog. Het NCSC adviseert om de beschikbare updates van Adobe zo snel mogelijk te installeren om risicos te beperken.<br />",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe Commerce, waaronder CVE-2026-103849 en CVE-2026-75650, met CVSS-score van 10.0. Het NCSC beoordeelt de kans op misbruik als normaal en de mogelijke schade als hoog. Het NCSC adviseert om de beschikbare updates van Adobe zo snel mogelijk te installeren om risico's te beperken.<br>",
    "cats": []
   },
   {
@@ -3276,7 +3233,7 @@
    "title": "Kwetsbaarheden in Adobe Photoshop Desktop met risico op misbruik: update direct",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-adobe-photoshop-desktop-met-risico-op-misbruik-update-direct",
    "date": "2026-09-09T14:42:46.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe Photoshop Desktop met een CVSS-score tot 8,6. Deze kwetsbaarheden zijn beoordeeld als van normale urgentie om te handelen. Er zijn geen meldingen van actief misbruik. Het NCSC adviseert alsnog om de beschikbare updates van Adobe zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in Adobe Photoshop Desktop met een CVSS-score tot 8,6. Deze kwetsbaarheden zijn beoordeeld als van normale urgentie om te handelen. Er zijn geen meldingen van actief misbruik. Het NCSC adviseert alsnog om de beschikbare updates van Adobe zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -3324,7 +3281,7 @@
    "title": "Kwetsbaarheid in N-central van N-able: update nu",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-n-central-van-n-able-update-nu",
    "date": "2026-09-07T12:18:51.000Z",
-   "desc": "Er is een ernstige kwetsbaarheid, CVE-2026-86218, gevonden in N-central van N-able met een CVSS-score van 10. Deze kwetsbaarheid maakt het voor onbevoegden mogelijk om op afstand, zonder inloggegevens, schadelijke code uit te voeren. Het is belangrijk om de door N-able uitgebrachte updates zo snel mogelijk te installeren, mede omdat er al pogingen tot misbruik zijn waargenomen.<br />",
+   "desc": "Er is een ernstige kwetsbaarheid, CVE-2026-86218, gevonden in N-central van N-able met een CVSS-score van 10. Deze kwetsbaarheid maakt het voor onbevoegden mogelijk om op afstand, zonder inloggegevens, schadelijke code uit te voeren. Het is belangrijk om de door N-able uitgebrachte updates zo snel mogelijk te installeren, mede omdat er al pogingen tot misbruik zijn waargenomen.<br>",
    "cats": []
   },
   {
@@ -3337,7 +3294,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Subsidie voor cybermaatregelen kwam op het juiste moment",
+   "title": "'Subsidie voor cybermaatregelen kwam op het juiste moment'",
    "link": "https://www.ncsc.nl/interviews/subsidie-voor-cybermaatregelen-kwam-op-het-juiste-moment",
    "date": "2026-09-02T13:45:45.000Z",
    "desc": "Ondernemers kunnen tot en met 30 november 2026 gebruikmaken van de subsidieregeling ‘Mijn Cyberweerbare Zaak’. Hiermee kun je als mkb’er of zzp’er 50% vergoed krijgen voor belangrijke basismaatregelen tegen een cyberincident- of aanval. Denk aan een goede wachtwoordmanager, het maken en testen van back-ups of cyberweerbaarheidstrainingen. Ondernemers Suyi Guo en Jacqueline Rijkers maakten al goed ",
@@ -3364,7 +3321,7 @@
    "title": "Actief misbruikte kwetsbaarheden in SonicWall SMA 1000-apparaten - voer updates uit",
    "link": "https://www.ncsc.nl/alerts/actief-misbruikte-kwetsbaarheden-in-sonicwall-sma-1000-apparaten-voer-updates-uit",
    "date": "2026-09-02T11:20:47.000Z",
-   "desc": "SonicWall heeft twee kwetsbaarheden verholpen in de SMA 1000-serie waarvan actief misbruik werd gemaakt. Via de eerste kwetsbaarheid kan een aanvaller zonder inloggegevens ongeautoriseerde handelingen uitvoeren. De tweede kwetsbaarheid kan door een aanvaller met toegang tot een beheerdersaccount worden gebruikt om opdrachten op het apparaat uit te voeren.<br /> Het NCSC beoordeelt zowel de kans op",
+   "desc": "SonicWall heeft twee kwetsbaarheden verholpen in de SMA 1000-serie waarvan actief misbruik werd gemaakt. Via de eerste kwetsbaarheid kan een aanvaller zonder inloggegevens ongeautoriseerde handelingen uitvoeren. De tweede kwetsbaarheid kan door een aanvaller met toegang tot een beheerdersaccount worden gebruikt om opdrachten op het apparaat uit te voeren.<br> Het NCSC beoordeelt zowel de kans op m",
    "cats": []
   },
   {
@@ -3404,7 +3361,7 @@
    "title": "Ernstige kwetsbaarheden in Ubiquiti UniFi-producten",
    "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-ubiquiti-unifi-producten",
    "date": "2026-08-27T12:15:51.000Z",
-   "desc": "Er zijn meerdere ernstige kwetsbaarheden gevonden in diverse UniFi-producten van Ubiquiti, zoals UniFi Protect, UniFi OS en UniFi Network Application. Deze kwetsbaarheden, waaronder CVE-2026-77533 en CVE-2026-77537, hebben hoge CVSS-scores tot 10.0 en worden door het Nationaal Cybersecurity Centrum (NCSC) beoordeeld als ernstige kwetsbaarheden. De kwetsbaarheden zijn beoordeeld als medium wat betr",
+   "desc": "Er zijn meerdere ernstige kwetsbaarheden gevonden in diverse UniFi-producten van Ubiquiti, zoals UniFi Protect, UniFi OS en UniFi Network Application. Deze kwetsbaarheden, waaronder CVE-2026-77533 en CVE-2026-77537, hebben hoge CVSS-scores tot 10.0 en worden door het Nationaal Cybersecurity Centrum (NCSC) beoordeeld als ernstige kwetsbaarheden. De kwetsbaarheden zijn beoordeeld als 'medium' wat be",
    "cats": []
   },
   {
@@ -3412,7 +3369,7 @@
    "title": "Kritieke kwetsbaarheden in Adobe Campaign Classic met risico op systeemcompromitatie",
    "link": "https://www.ncsc.nl/alerts/kritieke-kwetsbaarheden-in-adobe-campaign-classic-met-risico-op-systeemcompromitatie",
    "date": "2026-08-27T11:56:35.000Z",
-   "desc": "Er zijn 3 ernstige kwetsbaarheden gevonden in Adobe Campaign Classic, elk met een maximale CVSS-score van 10.0. Het gaat om kwetsbaarheden in Server-Side Request Forgery (SSRF) en OS Command Injection die aanvallers in staat stellen om zonder gebruikersinteractie schadelijke acties uit te voeren. De kwetsbaarheden zijn beoordeeld als medium wat betreft de kans op misbruik en als high wat betreft d",
+   "desc": "Er zijn 3 ernstige kwetsbaarheden gevonden in Adobe Campaign Classic, elk met een maximale CVSS-score van 10.0. Het gaat om kwetsbaarheden in Server-Side Request Forgery (SSRF) en OS Command Injection die aanvallers in staat stellen om zonder gebruikersinteractie schadelijke acties uit te voeren. De kwetsbaarheden zijn beoordeeld als 'medium' wat betreft de kans op misbruik en als 'high' wat betre",
    "cats": []
   },
   {
@@ -3420,7 +3377,7 @@
    "title": "Ernstige kwetsbaarheden gevonden in DrayTek VigorAP",
    "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-gevonden-in-draytek-vigorap",
    "date": "2026-08-26T13:43:45.000Z",
-   "desc": "Er zijn meerdere ernstige kwetsbaarheden gevonden in de DrayTek VigorAP-productlijn. De kwetsbaarheden zijn beoordeeld als medium wat betreft de kans op misbruik en als high wat betreft de mogelijke schade door het Nationaal Cybersecurity Centrum (NCSC). De VigorAP apparaten worden gebruikt voor draadloze netwerkverbindingen en bieden toegang tot het internet en bedrijfsnetwerken. Het advies is om",
+   "desc": "Er zijn meerdere ernstige kwetsbaarheden gevonden in de DrayTek VigorAP-productlijn. De kwetsbaarheden zijn beoordeeld als 'medium' wat betreft de kans op misbruik en als 'high' wat betreft de mogelijke schade door het Nationaal Cybersecurity Centrum (NCSC). De VigorAP apparaten worden gebruikt voor draadloze netwerkverbindingen en bieden toegang tot het internet en bedrijfsnetwerken. Het advies i",
    "cats": []
   },
   {
@@ -3428,7 +3385,7 @@
    "title": "Ernstige kwetsbaarheden in productlijn Draytek Vigorswitch: update nu",
    "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-productlijn-draytek-vigorswitch-update-nu",
    "date": "2026-08-26T12:58:29.000Z",
-   "desc": "Er zijn meerdere ernstige kwetsbaarheden gevonden in de DrayTek VigorSwitch productlijn. De kwetsbaarheden zijn beoordeeld als medium kans op misbruik en high mogelijke schade. Het is belangrijk om de door DrayTek uitgebrachte updates zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Er zijn meerdere ernstige kwetsbaarheden gevonden in de DrayTek VigorSwitch productlijn. De kwetsbaarheden zijn beoordeeld als 'medium' kans op misbruik en 'high' mogelijke schade. Het is belangrijk om de door DrayTek uitgebrachte updates zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -3452,7 +3409,7 @@
    "title": "Meerdere kwetsbaarheden in Apple macOS Tahoe",
    "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-apple-macos-tahoe",
    "date": "2026-08-20T09:05:27.000Z",
-   "desc": "Er zijn diverse kwetsbaarheden gevonden in Apple macOS Tahoe, waaronder CVE-2026-65346 met een hoge CVSS-score van 8.8. Deze kwetsbaarheden betreffen geheugenbeheer en verwerking van webcontent wat kan leiden tot systeemcrashes of het lekken van gevoelige informatie. Het NCSC beoordeelt de kans op misbruik als medium en de mogelijke schade als hoog. Installeer de update van Apple om de risicos te ",
+   "desc": "Er zijn diverse kwetsbaarheden gevonden in Apple macOS Tahoe, waaronder CVE-2026-65346 met een hoge CVSS-score van 8.8. Deze kwetsbaarheden betreffen geheugenbeheer en verwerking van webcontent wat kan leiden tot systeemcrashes of het lekken van gevoelige informatie. Het NCSC beoordeelt de kans op misbruik als 'medium' en de mogelijke schade als 'hoog'. Installeer de update van Apple om de risico'",
    "cats": []
   },
   {
@@ -3460,7 +3417,7 @@
    "title": "Ernstige kwetsbaarheden in Apple iOS en iPadOS",
    "link": "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-apple-ios-en-ipados",
    "date": "2026-08-20T08:10:02.000Z",
-   "desc": "Apple heeft diverse kwetsbaarheden opgelost in iOS en iPadOS, waaronder CVE-2026-3783 en CVE-2026-43757 met CVSS-scores tot 9.8. Deze kwetsbaarheden zijn beoordeeld als middelmatig qua kans op misbruik en hoog qua mogelijke schade. Het advies is om de updates van Apple zo snel mogelijk te installeren om risicos te beperken.",
+   "desc": "Apple heeft diverse kwetsbaarheden opgelost in iOS en iPadOS, waaronder CVE-2026-3783 en CVE-2026-43757 met CVSS-scores tot 9.8. Deze kwetsbaarheden zijn beoordeeld als middelmatig qua kans op misbruik en hoog qua mogelijke schade. Het advies is om de updates van Apple zo snel mogelijk te installeren om risico's te beperken.",
    "cats": []
   },
   {
@@ -3492,7 +3449,7 @@
    "title": "Meerdere kwetsbaarheden in GitLab Enterprise en Community Edition",
    "link": "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-gitlab-enterprise-en-community-edition",
    "date": "2026-08-13T17:16:23.000Z",
-   "desc": "Er zijn meerdere kwetsbaarheden gevonden in GitLab Enterprise Edition (EE) en Community Edition (CE). Twee van de bekende kwetsbaarheden, CVE-2026-15216 en CVE-2026-15217, hebben een hoge CVSS-score tot 8.7. Installeer de beschikbare updates om misbruikrisicos te beperken.",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in GitLab Enterprise Edition (EE) en Community Edition (CE). Twee van de bekende kwetsbaarheden, CVE-2026-15216 en CVE-2026-15217, hebben een hoge CVSS-score tot 8.7. Installeer de beschikbare updates om misbruikrisico's te beperken.",
    "cats": []
   },
   {
@@ -3548,7 +3505,7 @@
    "title": "Het nieuwe Trojaanse paard zit in je dependencies",
    "link": "https://www.ncsc.nl/expertblogs/het-nieuwe-trojaanse-paard-zit-in-je-dependencies",
    "date": "2026-07-30T13:31:36.000Z",
-   "desc": "Wanneer je als ontwikkelaar code, configuratie of tooling uit een externe bron haalt, dan vertrouw je die bron. Doe je dat zonder te verifiëren wie erachter zit en wat je binnenhaalt, dan zet je onbedoeld de deur open voor een aanvaller. Aanvallen via pakketregisters als npm en PyPI nemen snel toe en verspreiden zich steeds vaker automatisch. <br />",
+   "desc": "Wanneer je als ontwikkelaar code, configuratie of tooling uit een externe bron haalt, dan vertrouw je die bron. Doe je dat zonder te verifiëren wie erachter zit en wat je binnenhaalt, dan zet je onbedoeld de deur open voor een aanvaller. Aanvallen via pakketregisters als npm en PyPI nemen snel toe en verspreiden zich steeds vaker automatisch. <br>",
    "cats": []
   },
   {
@@ -3644,7 +3601,7 @@
    "title": "Versie 2.1 van STIX en TAXII per 1 juli 2026 verplicht voor de overheid",
    "link": "https://www.ncsc.nl/nieuws/versie-21-van-stix-en-taxii-per-1-juli-2026-verplicht-voor-de-overheid",
    "date": "2026-07-06T14:30:00.000Z",
-   "desc": "Vanaf 1 juli 2026 zijn de standaarden STIX en TAXII versie 2.1 toegevoegd aan de Pas toe of leg uit-lijst. Dit betekent dat Nederlandse gemeenten, provincies, rijk, waterschappen en alle uitvoeringsorganisaties verplicht zijn om deze nieuwe versies toe te passen. Voor alle andere organisaties in de publieke sector geldt een dringend advies om STIX en TAXII versie 2.1 toe te passen. Ook is het func",
+   "desc": "Vanaf 1 juli 2026 zijn de standaarden STIX en TAXII versie 2.1 toegevoegd aan de 'Pas toe of leg uit'-lijst. Dit betekent dat Nederlandse gemeenten, provincies, rijk, waterschappen en alle uitvoeringsorganisaties verplicht zijn om deze nieuwe versies toe te passen. Voor alle andere organisaties in de publieke sector geldt een dringend advies om STIX en TAXII versie 2.1 toe te passen. Ook is het fu",
    "cats": []
   },
   {
@@ -3676,7 +3633,7 @@
    "title": "WordPress-sites doelwit van botnet: bezoekers ook geraakt",
    "link": "https://www.ncsc.nl/alerts/wordpress-sites-doelwit-van-botnet-bezoekers-ook-geraakt",
    "date": "2026-06-18T08:45:39.000Z",
-   "desc": "Cybercriminelen misbruiken WordPress-sites om malware te verspreiden onder bezoekers. Bezoekers krijgen daarbij een nep-update van hun browser of andere software te zien. Wie zon update downloadt en uitvoert, kan ongemerkt malware installeren. Ook kunnen inloggegevens worden gestolen. Daarom roepen we eigenaren van WordPress-sites op om actie te ondernemen en bezoekers om alert te zijn op verdacht",
+   "desc": "Cybercriminelen misbruiken WordPress-sites om malware te verspreiden onder bezoekers. Bezoekers krijgen daarbij een nep-update van hun browser of andere software te zien. Wie zo'n update downloadt en uitvoert, kan ongemerkt malware installeren. Ook kunnen inloggegevens worden gestolen. Daarom roepen we eigenaren van WordPress-sites op om actie te ondernemen en bezoekers om alert te zijn op verdach",
    "cats": []
   },
   {
@@ -3708,7 +3665,7 @@
    "title": "Microsoft verhelpt 6 ernstige kwetsbaarheden in Windows",
    "link": "https://www.ncsc.nl/alerts/microsoft-verhelpt-6-ernstige-kwetsbaarheden-in-windows",
    "date": "2026-06-10T07:41:53.000Z",
-   "desc": "Deze Patch Tuesday heeft Microsoft heeft een groot aantal kwetsbaarheden verholpen in Windows. Zes van deze kwetsbaarheden zijn zeer ernstig en krijgen van Microsoft een CVSS-score van 9 en hoger. Vanwege kans op grootschalig misbruik van deze beveiligingslekken op korte termijn, is het advies om de door Microsoft uitgegeven software-updates zo snel mogelijk te (laten) installeren.",
+   "desc": "Deze 'Patch Tuesday' heeft Microsoft heeft een groot aantal kwetsbaarheden verholpen in Windows. Zes van deze kwetsbaarheden zijn zeer ernstig en krijgen van Microsoft een CVSS-score van 9 en hoger. Vanwege kans op grootschalig misbruik van deze beveiligingslekken op korte termijn, is het advies om de door Microsoft uitgegeven software-updates zo snel mogelijk te (laten) installeren.",
    "cats": []
   },
   {
@@ -3828,7 +3785,7 @@
    "title": "Kwetsbaarheid in FortiClient EMS van Fortinet",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-forticlient-ems-van-fortinet",
    "date": "2026-04-08T07:46:19.000Z",
-   "desc": "Er is een ernstige kwetsbaarheid gevonden in Fortinet FortiClient EMS, aangeduid als CVE-2026-35616 met een CVSS-score van 9.8. Deze kwetsbaarheid wordt beoordeeld als zeer ernstig en bevindt zich in de fase van actief misbruik.",
+   "desc": "Er is een ernstige kwetsbaarheid gevonden in Fortinet FortiClient EMS, aangeduid als CVE-2026-35616 met een CVSS-score van 9.8. Deze kwetsbaarheid wordt beoordeeld als 'zeer ernstig' en bevindt zich in de fase van actief misbruik.",
    "cats": []
   },
   {
@@ -4004,7 +3961,7 @@
    "title": "Kwetsbaarheid Notepad ++",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-notepad",
    "date": "2025-12-12T14:53:57.000Z",
-   "desc": "Er is een kwetsbaarheid in Notepad++ gevonden waarmee het mogelijk is om malafide updates naar gebruikers te pushen. Momenteel zijn voor zover bekend uitsluitend organisaties met belangen in Oost-Azië slachtoffer van gerichte aanvallen. Het NCSC heeft vooralsnog geen aanwijzing dat ook in Nederland actief misbruik heeft plaatsgevonden.<br /> <br />",
+   "desc": "Er is een kwetsbaarheid in Notepad++ gevonden waarmee het mogelijk is om malafide updates naar gebruikers te pushen. Momenteel zijn voor zover bekend uitsluitend organisaties met belangen in Oost-Azië slachtoffer van gerichte aanvallen. Het NCSC heeft vooralsnog geen aanwijzing dat ook in Nederland actief misbruik heeft plaatsgevonden.<br> <br>",
    "cats": []
   },
   {
@@ -4196,7 +4153,7 @@
    "title": "Casus: Citrix kwetsbaarheid",
    "link": "https://www.ncsc.nl/alerts/casus-citrix-kwetsbaarheid",
    "date": "2025-08-13T11:13:57.000Z",
-   "desc": "Via deze pagina biedt het NCSC een update op de eerdere berichtgeving. We bieden hierin de publicatie van twee nieuwe checkscripts die voorzien zijn van nieuwe IoCs, aanvullende context waarbij we belichten dat het hier om een geraffineerde aanval gaat waarbij meerdere Nederlandse organisaties succesvol aangevallen zijn. Daarnaast deelt het NCSC aanvullende adviezen in het licht van deze digitale ",
+   "desc": "Via deze pagina biedt het NCSC een update op de eerdere berichtgeving. We bieden hierin de publicatie van twee nieuwe checkscripts die voorzien zijn van nieuwe IoC's, aanvullende context waarbij we belichten dat het hier om een geraffineerde aanval gaat waarbij meerdere Nederlandse organisaties succesvol aangevallen zijn. Daarnaast deelt het NCSC aanvullende adviezen in het licht van deze digitale",
    "cats": []
   },
   {
@@ -4444,7 +4401,7 @@
    "title": "Praatplaat digitale veiligheid: Samenwerken aan preventie én incidentrespons",
    "link": "https://www.ncsc.nl/nieuws/praatplaat-digitale-veiligheid-samenwerken-aan-preventie-en-incidentrespons",
    "date": "2025-04-23T11:17:16.000Z",
-   "desc": "Hoe zorg je als mkb’er dat je goed bent voorbereid op digitale dreigingen? En wat doe je als er tóch iets misgaat? Om het gesprek hierover tussen bedrijven en hun IT-dienstverlener(s) te faciliteren, is een interactieve praatplaat ontwikkeld door NLdigital, Cyberveilig Nederland, CIO Platform Nederland, VNO-NCW, MKB-Nederland en het Digital Trust Center.",
+   "desc": "Hoe zorg je als mkb’er dat je goed bent voorbereid op digitale dreigingen? En wat doe je als er tóch iets misgaat? Om het gesprek hierover tussen bedrijven en hun IT-dienstverlener(s) te faciliteren, is een interactieve 'praatplaat' ontwikkeld door NLdigital, Cyberveilig Nederland, CIO Platform Nederland, VNO-NCW, MKB-Nederland en het Digital Trust Center.",
    "cats": []
   },
   {
@@ -4452,7 +4409,7 @@
    "title": "Hoe een hack een Brabantse plantenkwekerij bijna stillegde",
    "link": "https://www.ncsc.nl/ondernemersverhalen/hoe-een-hack-een-brabantse-plantenkwekerij-bijna-stillegde",
    "date": "2025-04-14T12:55:18.000Z",
-   "desc": "3,4 hectare, ofwel zon 6 tot 7 voetbalvelden telt de locatie van Kwekerij de Groot in het Noord-Brabantse dorp Prinsenbeek. Hier worden jaarlijks zon drie miljoen potplanten geproduceerd: lepelplanten, goudpalmen en nestvarens. De kwekerij wordt geleid door oprichters Arthur en Corné Houtepen en werkt grotendeels geautomatiseerd. Alles draait op een centraal systeem dat precies bijhoudt wat er wan",
+   "desc": "3,4 hectare, ofwel zo'n 6 tot 7 voetbalvelden telt de locatie van Kwekerij de Groot in het Noord-Brabantse dorp Prinsenbeek. Hier worden jaarlijks zo'n drie miljoen potplanten geproduceerd: lepelplanten, goudpalmen en nestvarens. De kwekerij wordt geleid door oprichters Arthur en Corné Houtepen en werkt grotendeels geautomatiseerd. Alles draait op een centraal systeem dat precies bijhoudt wat er w",
    "cats": []
   },
   {
@@ -4465,7 +4422,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Veel bedrijven hebben eigenlijk geen keuze tussen betalen of niet betalen",
+   "title": "'Veel bedrijven hebben eigenlijk geen keuze tussen betalen of niet betalen'",
    "link": "https://www.ncsc.nl/interviews/veel-bedrijven-hebben-eigenlijk-geen-keuze-tussen-betalen-niet-betalen",
    "date": "2025-04-11T14:07:19.000Z",
    "desc": "Elk jaar worden duizenden bedrijven, groot en klein, slachtoffer van ransomware. Om meer inzicht te krijgen in dit probleem heeft Tom Meurs, operationeel specialist cybercriminaliteit bij de politie, onderzoek gedaan naar ransomware in het mkb. Hij analyseerde voor zijn proefschrift meer dan 500 ransomware-incidenten die plaatsvonden tussen 2019 en 2023.",
@@ -4524,7 +4481,7 @@
    "title": "Internetcriminelen leggen groen hostingbedrijf plat",
    "link": "https://www.ncsc.nl/ondernemersverhalen/internetcriminelen-leggen-groen-hostingbedrijf-plat",
    "date": "2025-02-26T08:39:49.000Z",
-   "desc": "Volgens zijn LinkedIn-pagina bouwt hij websites van bamboe. Grapje natuurlijk. Maar het vergroenen van het internet is wel degelijk zijn missie. Nathan Waelkens: \"De energiebehoefte van internet en daarmee de impact op het milieu is enorm en neemt alleen maar toe. Daarom werk ik aan meer bewustwording en groenere alternatieven.\"",
+   "desc": "Volgens zijn LinkedIn-pagina bouwt hij websites van bamboe. Grapje natuurlijk. Maar het 'vergroenen' van het internet is wel degelijk zijn missie. Nathan Waelkens: \"De energiebehoefte van internet en daarmee de impact op het milieu is enorm en neemt alleen maar toe. Daarom werk ik aan meer bewustwording en groenere alternatieven.\"",
    "cats": []
   },
   {
@@ -4593,7 +4550,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Geslaagde DTC-netwerkbijeenkomst: Voelt als een reünie",
+   "title": "Geslaagde DTC-netwerkbijeenkomst: 'Voelt als een reünie'",
    "link": "https://www.ncsc.nl/nieuws/geslaagde-dtc-netwerkbijeenkomst-voelt-als-een-reunie",
    "date": "2024-12-16T15:17:26.000Z",
    "desc": "Op maandag 9 december kwamen ruim 50 deelnemers samen in Utrecht voor een netwerkbijeenkomst van het Digital Trust Center (DTC). Een korte terugblik op deze dag, die in het teken stond van ontmoeting en kennisdeling tussen de partners die zich gezamenlijk inzetten om het Nederlandse bedrijfsleven digitaal weerbaar maken.",
@@ -4649,7 +4606,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Een nieuwe hackmethode kan ik eerst proberen bij de overheid",
+   "title": "'Een nieuwe hackmethode kan ik eerst proberen bij de overheid'",
    "link": "https://www.ncsc.nl/interviews/ethische-hacker-chester-van-den-bogaard",
    "date": "2024-10-24T12:06:13.000Z",
    "desc": "Elk jaar ontvangt het Nationaal Cyber Security Center (NCSC) duizenden zogeheten Coordinated Vulnerability Disclosure (CVD) meldingen. Dat zijn meldingen van hackers over kwetsbaarheden die zij hebben gevonden bij de Rijksoverheid of andere organisaties. Als je geluk hebt dan is jouw melding goed genoeg om onderzocht te worden. En je hebt pas echt de loterij gewonnen als je vervolgens wordt beloon",
@@ -4689,7 +4646,7 @@
   },
   {
    "source": "NCSC",
-   "title": "De aandacht voor digitale dreigingen verschuift richting de bestuurder",
+   "title": "'De aandacht voor digitale dreigingen verschuift richting de bestuurder'",
    "link": "https://www.ncsc.nl/interviews/de-aandacht-voor-digitale-dreigingen-verschuift-richting-de-bestuurder",
    "date": "2024-10-16T07:21:50.000Z",
    "desc": "De NIS2-richtlijn brengt veranderingen met zich mee voor bedrijven en organisaties die hieraan moeten gaan voldoen. In dit interview deelt Peter Baard (manager ICT en CISO bij NV RENDO Holding) zijn visie op de impact van NIS2. Hij bespreekt onderwerpen zoals de bestuurdersaansprakelijkheid, de meldplicht en de grootste uitdagingen die de richtlijn met zich meebrengt. Ook geeft hij inzichten in ho",
@@ -4732,7 +4689,7 @@
    "title": "Mogelijke hack Saxion verijdeld door snel optreden na waarschuwing",
    "link": "https://www.ncsc.nl/ondernemersverhalen/mogelijke-hack-saxion-verijdeld-door-snel-optreden-na-waarschuwing",
    "date": "2024-10-03T11:54:01.000Z",
-   "desc": "Tijdens een grote politieoperatie in juni 2024, Operation Endgame, bleek dat duizenden inloggegevens gestolen waren om mogelijk ransomware-aanvallen mee te plegen. Ook van Saxion, hogeschool en kennisinstelling in Oost-Nederland, waren inloggegevens van 288 mailaccounts buitgemaakt. Wilbert Hepping, Chief Information Security Officer (CISO), ontving van het Digital Trust Center een zogenoemde noti",
+   "desc": "Tijdens een grote politieoperatie in juni 2024,&nbsp;Operation Endgame, bleek dat duizenden inloggegevens gestolen waren om mogelijk ransomware-aanvallen mee te plegen. Ook van Saxion, hogeschool en kennisinstelling in Oost-Nederland, waren inloggegevens van 288 mailaccounts buitgemaakt. Wilbert Hepping, Chief Information Security Officer (CISO), ontving van het Digital Trust Center een zogenoemde",
    "cats": []
   },
   {
@@ -4801,7 +4758,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Subsidie voor samenwerkingsverbanden voor Versterking Cyberweerbaarheid",
+   "title": "Subsidie voor samenwerkingsverbanden voor 'Versterking Cyberweerbaarheid'",
    "link": "https://www.ncsc.nl/nieuws/subsidie-voor-samenwerkingsverbanden-voor-versterking-cyberweerbaarheid",
    "date": "2024-08-16T15:20:59.000Z",
    "desc": "",
@@ -4820,7 +4777,7 @@
    "title": "Update wereldwijde storing Crowdstrike",
    "link": "https://www.ncsc.nl/nieuws/update-wereldwijde-storing-crowdstrike",
    "date": "2024-07-19T08:18:47.000Z",
-   "desc": "De workaround die CrowdStrike op vrijdag 19 juli deelde, lijkt in de meeste gevallen te werken. Hierdoor nemen de problemen bij organisaties inmiddels af. CrowdStrike en Microsoft hebben tools beschikbaar gesteld om herstel te vergemakelijken. Het NCSC blijft de situatie monitoren en updates via deze pagina delen.<br /> <br /> Update: 17:20 - 22/07/24 - Microsoft en CrowdStrike stelt hersteltools ",
+   "desc": "De workaround die CrowdStrike op vrijdag 19 juli deelde, lijkt in de meeste gevallen te werken. Hierdoor nemen de problemen bij organisaties inmiddels af. CrowdStrike en Microsoft hebben tools beschikbaar gesteld om herstel te vergemakelijken. Het NCSC blijft de situatie monitoren en updates via deze pagina delen.<br> <br> Update: 17:20 - 22/07/24 - Microsoft en CrowdStrike stelt hersteltools besc",
    "cats": []
   },
   {
@@ -4972,7 +4929,7 @@
    "title": "Ook Nederlandse bedrijven slachtoffer van ransomwaregroepering Cactus",
    "link": "https://www.ncsc.nl/nieuws/ook-nederlandse-bedrijven-slachtoffer-van-ransomwaregroepering-cactus",
    "date": "2024-04-25T09:24:54.000Z",
-   "desc": "Uit gezamenlijk onderzoek van cybersecuritybedrijven Fox-IT, Northwave en Responders, in het kader van het samenwerkingsverband Melissa, zijn Nederlandse slachtoffers geïdentificeerd van de ransomwaregroepering ‘Cactus.",
+   "desc": "Uit gezamenlijk onderzoek van cybersecuritybedrijven Fox-IT, Northwave en Responders, in het kader van het samenwerkingsverband Melissa, zijn Nederlandse slachtoffers geïdentificeerd van de ransomwaregroepering ‘Cactus'.",
    "cats": []
   },
   {
@@ -5201,7 +5158,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Vertrouwelijke gesprekken kun je beter in persoon voeren",
+   "title": "'Vertrouwelijke gesprekken kun je beter in persoon voeren'",
    "link": "https://www.ncsc.nl/interviews/vertrouwelijke-gesprekken-kun-je-beter-in-persoon-voeren",
    "date": "2023-11-20T14:27:41.000Z",
    "desc": "Generatieve AI is aan een snelle opmars bezig. Dat is handig voor ondernemers, maar ook voor cybercriminelen biedt het kansen. Met de komst van handige apps om teksten te generen, beelden te creëren en stemmen te klonen, moeten ondernemers waakzaam zijn. Manon den Dunnen, Strategisch Specialist Digitaal bij de politie, pleit voor een gedragsverandering. “Het moet normaal worden om even terug te be",
@@ -5209,7 +5166,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Pentest bij DTC legt zero-day kwetsbaarheid bloot",
+   "title": "Pentest bij DTC legt 'zero-day' kwetsbaarheid bloot",
    "link": "https://www.ncsc.nl/nieuws/pentest-bij-dtc-legt-zero-day-kwetsbaarheid-bloot",
    "date": "2023-10-30T13:23:42.000Z",
    "desc": "Het Digital Trust Center (DTC) helpt ondernemers met het verhogen van cyberweerbaarheid en heeft daartoe samen met het bedrijfsleven in 2018 de 5 basisprincipes van veilig digitaal ondernemen geïntroduceerd. Aan de hand van deze basisprincipes kunnen bedrijven hun digitale basisbeveiliging (laten) inrichten en zo hun cyberweerbaarheid vergroten. Hoewel het DTC als onderdeel van het ministerie van ",
@@ -5260,7 +5217,7 @@
    "title": "Volvo-dealer uit Noord-Holland wordt slachtoffer van ransomware-aanval",
    "link": "https://www.ncsc.nl/ondernemersverhalen/volvo-dealer-uit-noord-holland-wordt-slachtoffer-van-ransomware-aanval",
    "date": "2023-09-04T08:04:25.000Z",
-   "desc": "Op een woensdagochtend in februari starten medewerkers van de Volvo-dealer Ton van Kuyk in Alkmaar hun computer op. Lichte paniek breekt uit als verschillende programmas en documenten niet blijken te starten. Financieel directeur Jack Ros heeft het moment op zn netvlies gebrand: \"We konden opeens nergens meer in. Op elke pc stond een tekstbestand met de boodschap: Wij hebben jullie gehackt. Als ju",
+   "desc": "Op een woensdagochtend in februari starten medewerkers van de Volvo-dealer Ton van Kuyk in Alkmaar hun computer op. Lichte paniek breekt uit als verschillende programma's en documenten niet blijken te starten. Financieel directeur Jack Ros heeft het moment op z'n netvlies gebrand: \"We konden opeens nergens meer in. Op elke pc stond een tekstbestand met de boodschap: 'Wij hebben jullie gehackt. Als",
    "cats": []
   },
   {
@@ -5356,7 +5313,7 @@
    "title": "Adviesbureau slachtoffer van zakelijke identiteitsfraude",
    "link": "https://www.ncsc.nl/ondernemersverhalen/adviesbureau-slachtoffer-van-zakelijke-identiteitsfraude",
    "date": "2023-05-01T11:58:07.000Z",
-   "desc": "Het zijn er inmiddels zon twintig tot dertig per week: onbekende consumenten die adviesbureau De Ruijter bellen om te vragen wanneer ze de aangevraagde leensom kunnen verwachten. Ze zijn in de veronderstelling dat ze een lening bij het adviesbureau uit Brunssum hebben aangevraagd en dat die is toegezegd. Ze hebben daar zelfs vooraf een “verzekeringspremie” en administratiekosten voor overgemaakt. ",
+   "desc": "Het zijn er inmiddels zo'n twintig tot dertig per week: onbekende consumenten die adviesbureau De Ruijter bellen om te vragen wanneer ze de aangevraagde leensom kunnen verwachten. Ze zijn in de veronderstelling dat ze een lening bij het adviesbureau uit Brunssum hebben aangevraagd en dat die is toegezegd. Ze hebben daar zelfs vooraf een “verzekeringspremie” en administratiekosten voor overgemaakt.",
    "cats": []
   },
   {
@@ -5484,7 +5441,7 @@
    "title": "Hoogovenrenovatiebedrijf scherpt back-upplan aan na ransomware",
    "link": "https://www.ncsc.nl/ondernemersverhalen/hoogovenrenovatiebedrijf-scherpt-back-upplan-aan-na-ransomware",
    "date": "2022-06-27T12:18:34.000Z",
-   "desc": "In de haven van Velsen-IJmuiden, op een steenworp afstand van Tata Steel, staat het pand van Pirson Refractories. Het bedrijf is specialist op het gebied van refractories: vuurvaste bekleding van installaties in de olie-, staal- en petrochemische industrie. Oftewel, de renovatie van hoogovens. Dat doen ze in heel Europa. In de afstemming over projecten wisselt het bedrijf grote bestanden uit via f",
+   "desc": "In de haven van Velsen-IJmuiden, op een steenworp afstand van Tata Steel, staat het pand van Pirson Refractories. Het bedrijf is specialist op het gebied van 'refractories': vuurvaste bekleding van installaties in de olie-, staal- en petrochemische industrie. Oftewel, de renovatie van hoogovens. Dat doen ze in heel Europa. In de afstemming over projecten wisselt het bedrijf grote bestanden uit via",
    "cats": []
   },
   {
@@ -5580,7 +5537,7 @@
    "title": "Log4j - blijf alert, ook tijdens de feestdagen",
    "link": "https://www.ncsc.nl/nieuws/log4j-blijf-alert-ook-tijdens-de-feestdagen",
    "date": "2021-12-23T16:11:00.000Z",
-   "desc": "Op 10 december is er een ernstige kwetsbaarheid gevonden in Apache Log4j. Op dit moment ziet het NCSC kleinschalig misbruik. De verwachting is dat dit misbruik zal toenemen. Daarom blijven we waarschuwen voor aanvallen met een potentieel grote impact en adviseren organisaties nog steeds om zich voor te bereiden op dergelijke scenarios. Dit advies blijft onverminderd van kracht, ook tijdens de fees",
+   "desc": "Op 10 december is er een ernstige kwetsbaarheid gevonden in Apache Log4j. Op dit moment ziet het NCSC kleinschalig misbruik. De verwachting is dat dit misbruik zal toenemen. Daarom blijven we waarschuwen voor aanvallen met een potentieel grote impact en adviseren organisaties nog steeds om zich voor te bereiden op dergelijke scenario's. Dit advies blijft onverminderd van kracht, ook tijdens de fee",
    "cats": []
   },
   {
@@ -5620,7 +5577,7 @@
    "title": "Log4j kwetsbaarheid: bereid u voor op misbruik",
    "link": "https://www.ncsc.nl/nieuws/log4j-kwetsbaarheid-bereid-u-voor-op-misbruik",
    "date": "2021-12-13T18:43:02.000Z",
-   "desc": "De gisteren gepubliceerde Github lijst met applicaties die kwetsbaar zijn als gevolg van de ernstige kwetsbaarheid in Log4j blijkt op internationaal niveau een van de meest complete lijsten te zijn. Ook de paginas over IoCs en scanning en mitigatie-tools bevatten al veel nuttige informatie. Daar zijn wij uiteraard trots op en danken iedereen die daaraan heeft bijgedragen. Wij roepen u op om aanvul",
+   "desc": "De gisteren gepubliceerde Github lijst met applicaties die kwetsbaar zijn als gevolg van de ernstige kwetsbaarheid in Log4j blijkt op internationaal niveau een van de meest complete lijsten te zijn. Ook de pagina's over IoC's en scanning en mitigatie-tools bevatten al veel nuttige informatie. Daar zijn wij uiteraard trots op en danken iedereen die daaraan heeft bijgedragen. Wij roepen u op om aanv",
    "cats": []
   },
   {
@@ -5705,7 +5662,7 @@
   },
   {
    "source": "NCSC",
-   "title": "De menselijke natuur vormt het grootste veiligheidsrisico",
+   "title": "'De menselijke natuur vormt het grootste veiligheidsrisico'",
    "link": "https://www.ncsc.nl/interviews/de-menselijke-natuur-vormt-het-grootste-veiligheidsrisico",
    "date": "2021-08-13T12:08:33.000Z",
    "desc": "Wil je als ondernemer zorgen dat je bedrijf cyberveilig is, dan heb je er een flinke klus bij. Dat is de boodschap van Wendy van Ierschot, eigenaar van VIE People, een middelgroot bedrijf in de HR-branche. “Het is niet alleen een kwestie van zorgen voor waterdichte systemen, ook moet je, samen met je personeel, constant alert zijn op phishing en hackpogingen. Juist nu we allemaal thuis werken.\"",
@@ -5785,7 +5742,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Back-up redt family office na ransomware-aanval",
+   "title": "Back-up redt 'family office' na ransomware-aanval",
    "link": "https://www.ncsc.nl/ondernemersverhalen/back-up-redt-family-office-na-ransomware-aanval",
    "date": "2020-09-08T11:47:55.000Z",
    "desc": "Gerke van de Ven is samen met Ester Böinck oprichter en eigenaar van Boven en Dean. Boven is een family office voor vermogende klanten in het bedrijfsleven, topsport en entertainmentwereld. Dean ontzorgt klanten administratief als persoonlijk secretaris. Beide bedrijven werken met zeer persoonlijke gegevens. Ze verwerken bijvoorbeeld alle fysieke en digitale post van cliënten. Van bankafschriften ",
@@ -5852,7 +5809,7 @@
    "title": "UPDATE: Schakel Citrix-systemen uit waar dat kan of tref aanvullende maatregelen",
    "link": "https://www.ncsc.nl/alerts/update-schakel-citrix-systemen-uit-waar-dat-kan-tref-aanvullende-maatregelen",
    "date": "2020-01-17T22:09:00.000Z",
-   "desc": "Het NCSC raadt u aan Citrix ADC en Citrix Gateway servers uit te schakelen. Tot het moment dat een patch beschikbaar is, adviseert het NCSC om inzichtelijk te maken wat de impact is van het uitzetten van de Citrix ADC en Gateway servers.<br /> <br /> Het NCSC raadt u in ieder geval aan Citrix ADC en Citrix Gateway servers uit te schakelen, als uw organisatie niet voor donderdag 9 januari 2020 door",
+   "desc": "Het NCSC raadt u aan Citrix ADC en Citrix Gateway servers uit te schakelen. Tot het moment dat een patch beschikbaar is, adviseert het NCSC om inzichtelijk te maken wat de impact is van het uitzetten van de Citrix ADC en Gateway servers.<br> <br> Het NCSC raadt u in ieder geval aan Citrix ADC en Citrix Gateway servers uit te schakelen, als uw organisatie niet voor donderdag 9 januari 2020 door Cit",
    "cats": []
   },
   {
@@ -5916,7 +5873,7 @@
    "title": "Goed back-up systeem redt advocatenkantoor",
    "link": "https://www.ncsc.nl/ondernemersverhalen/goed-back-up-systeem-redt-advocatenkantoor",
    "date": "2019-11-07T12:52:48.000Z",
-   "desc": "Rein Advocaten &amp; Adviseurs is een kantoor met zon 25 medewerkers verspreid over kantoren in Assen, Emmen en Groningen. Zoals vele ondernemingen in de zakelijke dienstverlening hebben ook zij hun bedrijfsvoering voor een groot deel gedigitaliseerd. Zo communiceren ze met de rechtbank via een aparte portal waar zij bijvoorbeeld hun bewijs- en andere processtukken aanleveren. Voor het beheer van ",
+   "desc": "Rein Advocaten &amp; Adviseurs is een kantoor met zo'n 25 medewerkers verspreid over kantoren in Assen, Emmen en Groningen. Zoals vele ondernemingen in de zakelijke dienstverlening hebben ook zij hun bedrijfsvoering voor een groot deel gedigitaliseerd. Zo communiceren ze met de rechtbank via een aparte portal waar zij bijvoorbeeld hun bewijs- en andere processtukken aanleveren. Voor het beheer van",
    "cats": []
   },
   {
@@ -5948,7 +5905,7 @@
    "title": "Cybersecurity woordenboek maakt lastige terminologie begrijpelijk",
    "link": "https://www.ncsc.nl/nieuws/cybersecurity-woordenboek-maakt-lastige-terminologie-begrijpelijk",
    "date": "2019-10-01T07:39:33.000Z",
-   "desc": "De minister van Justitie en Veiligheid, Ferd Grapperhaus, heeft tijdens de One Conference uit handen van directeur van Cyberveilig Nederland, Petra Oldengarm, het eerste exemplaar van het Cybersecurity Woordenboek – van cybersecurity naar Nederlands in ontvangst genomen.<br /> <br />",
+   "desc": "De minister van Justitie en Veiligheid, Ferd Grapperhaus, heeft tijdens de One Conference uit handen van directeur van Cyberveilig Nederland, Petra Oldengarm, het eerste exemplaar van het 'Cybersecurity Woordenboek – van cybersecurity naar Nederlands' in ontvangst genomen.<br> <br>",
    "cats": []
   },
   {
