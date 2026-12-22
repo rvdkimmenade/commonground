@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:29:04.128Z",
+ "updated": "2026-12-22T20:17:15.309Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,17 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "‘Zet OT op groen’",
+   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/beveiliging-van-operationele-technologie-is-ondermaats",
+   "date": "2026-12-22T15:51:09.000Z",
+   "desc": "De Informatiebeveiligingsdienst maant gemeenten tot spoed bij het beveiligen van operationele technologie (OT).",
+   "cats": [
+    "Digitale Weerbaarheid",
+    "Digitale veiligheid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "We moeten het hebben over het Fediverse",
@@ -1650,14 +1661,161 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Kabinet wil eigen AI-koers, maar de VS en China zijn nooit ver weg",
-   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/kabinet-wil-eigen-ai-koers-maar-de-vs-is-nooit-ver-weg",
-   "date": "2026-11-06T16:25:05.000Z",
-   "desc": "Nederland wil heel veel met AI, maar heeft ook weer niet zo veel te kiezen zolang het afhankelijk is van andere landen.",
+   "source": "Digitale Overheid",
+   "title": "Herken en voorkom spionage via nepaccounts",
+   "link": "https://www.digitaleoverheid.nl/nieuws/herken-en-voorkom-spionage-via-nepaccounts/",
+   "date": "2026-12-22T09:21:06.000Z",
+   "desc": "Ook medewerkers van overheidsorganisaties kunnen doelwit zijn van online spionage. Bureau BVA Rijk geeft enkele praktische tips om verdachte contacten te herkennen.",
    "cats": [
-    "Overheid in Transitie",
-    "Politiek en beleid"
+    "Nieuws",
+    "BVA",
+    "nepaccounts",
+    "online spionage"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Hoe krijg je digitale ethiek van beleid naar de werkvloer?",
+   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-krijg-je-digitale-ethiek-van-beleid-naar-de-werkvloer/",
+   "date": "2026-12-21T08:07:11.000Z",
+   "desc": "De gemeente Utrecht, de Nationale Politie en Provincie Zuid-Holland delen hun ervaringen met digitale ethiek. Welke lessen kunnen andere overheden hieruit trekken?",
+   "cats": [
+    "Nieuws",
+    "digitaal vakmanschap",
+    "Digitale Ethiek",
+    "publieke waarden"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Overheden sluiten deals onder NDS-vlag",
+   "link": "https://www.digitaleoverheid.nl/nieuws/overheden-sluiten-deals-onder-nds-vlag/",
+   "date": "2026-12-18T14:29:41.000Z",
+   "desc": "De Rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners willen samen deals sluiten om digitalisering binnen de overheid te versnellen.",
+   "cats": [
+    "NDS nieuws",
+    "Nieuws",
+    "1 overheid",
+    "Nathan Ducastel",
+    "NDS",
+    "Nederlandse Digitaliseringsstrategie",
+    "Willemijn Aerdts"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Hoe verder na 5 jaar programma Open Overheid?",
+   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-verder-na-5-jaar-programma-open-overheid/",
+   "date": "2026-12-16T10:17:46.000Z",
+   "desc": "Na 5 jaar stopt het programma Open Overheid. Overheidsorganisaties bouwen verder aan een betere informatiehuishouding en openbaarmaking van overheidsinformatie.",
+   "cats": [
+    "Nieuws",
+    "Actieve openbaarmaking",
+    "Archiefwet",
+    "archiefwet 2026",
+    "Digitale informatievoorziening",
+    "informatiehuishouding",
+    "open overheid",
+    "Programma Open Overheid",
+    "RDDI",
+    "wet open overheid"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Van tijdbesparende technologie naar concrete tijdwinst",
+   "link": "https://www.digitaleoverheid.nl/cio-rijk/van-tijdbesparende-technologie-naar-concrete-tijdwinst/",
+   "date": "2026-12-16T08:51:55.000Z",
+   "desc": "Hoe kan de overheid met technologie concrete tijdwinst boeken? Tijdens het CIO-café stonden procesvereenvoudiging, automatisering en de rol van CIO-offices centraal.",
+   "cats": [
+    "CIO Rijk",
+    "CIO-café",
+    "CIO-stelsel",
+    "Digicampus",
+    "digitalisering",
+    "Innovatie",
+    "Procesautomatisering",
+    "RPA",
+    "SSC-ICT",
+    "Uitvoering van Beleid",
+    "uitvoeringsorganisaties"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Gevoelige gesprekken omzetten naar tekst, zonder big tech",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/gevoelige-gesprekken-omzetten-naar-tekst-zonder-big-tech/",
+   "date": "2026-12-15T09:46:30.000Z",
+   "desc": "TINA helpt overheidsorganisaties die gesprekken veilig willen omzetten van spraak naar een verslag zonder afhankelijkheid van big tech.",
+   "cats": [
+    "Achtergrond"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "NL Wallet: van ontwikkeling naar praktijk",
+   "link": "https://www.digitaleoverheid.nl/nieuws/nl-wallet-van-ontwikkeling-naar-praktijk/",
+   "date": "2026-12-14T08:36:47.000Z",
+   "desc": "Hoe kunnen professionals de NL Wallet gebruiken in hun dagelijkse werk? Een praktijktest in de zorg richt zich op digitaal identificeren, inloggen en ondertekenen.",
+   "cats": [
+    "Nieuws",
+    "Dezi",
+    "eIDAS",
+    "NL Wallet",
+    "praktijk"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "De PQC-transitie: “We hebben nog maar een paar jaar”",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/de-pqc-transitie-we-hebben-nog-maar-een-paar-jaar/",
+   "date": "2026-12-11T09:52:45.000Z",
+   "desc": "De overstap naar quantumveilige cryptografie is urgent. Tijdens een bijeenkomst in Den Haag deelden experts ontwikkelingen én tips rondom Post-Quantum Cryptografie.",
+   "cats": [
+    "Achtergrond",
+    "PQC",
+    "PQC-transitie",
+    "quantumcomputer",
+    "Quantumveilige cryptografie",
+    "weerbaarheid"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Digitalisering in 2026: dit waren onze hoogtepunten",
+   "link": "https://www.digitaleoverheid.nl/nieuws/digitalisering-in-2026-dit-waren-onze-hoogtepunten/",
+   "date": "2026-12-10T17:10:04.000Z",
+   "desc": "Van cyberveiligheid tot de opmars van AI, en meer aandacht voor digitale autonomie. In 2026 gebeurde er genoeg op het gebied van digitalisering bij de overheid.",
+   "cats": [
+    "Nieuws",
+    "2026",
+    "digitalisering",
+    "ontwikkelingen"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Nieuwe app helpt bij vergroten digitale autonomie",
+   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-bij-vergroten-digitale-autonomie/",
+   "date": "2026-12-07T13:39:08.000Z",
+   "desc": "Plannen om nieuwe IT-producten in te kopen? De gratis Soeverein-app helpt overheidsorganisaties om bewuste keuzes te maken op het gebied van digitale autonomie.",
+   "cats": [
+    "Nieuws",
+    "app",
+    "digitale autonomie",
+    "digitale soevereiniteit",
+    "nieuwsbrief-21-2026"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "‘Zet OT op groen’",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/beveiliging-van-operationele-technologie-is-ondermaats",
+   "date": "2026-12-22T12:35:30.000Z",
+   "desc": "De beveiliging van operationele technologie (OT) is bij veel gemeenten een onderbelicht risico. Daarvoor waarschuwt de Informatiebeveiligingsdienst (IBD) van de Vereniging van Nederlandse Gemeenten (VNG). De komende maanden gaat de IBD gemeenten helpen om de juiste maatregelen te treffen.",
+   "cats": [
+    "digitaal",
+    "cyberveiligheid"
    ]
   },
   {
@@ -1893,6 +2051,18 @@
   },
   {
    "source": "Gemeente.nu",
+   "title": "Cursus De positie van het kind in het civiele jeugdrecht",
+   "link": "https://www.gemeente.nu/agenda/cursus-de-positie-van-het-kind-in-het-civiele-jeugdrecht-2/",
+   "date": "2026-12-22T12:54:16.000Z",
+   "desc": "Toegelicht door een rechter, een advocaat en een jurist bij Jeugdbescherming! De dynamiek binnen het jeugdrecht is de laatste jaren enorm gegroeid. Denk aan actuele ontwikkelingen met betrekking tot uithuisplaatsingen, geldgebrek en wachtlijstproblematiek in de jeugdzorg en inlandse en interlandelijke adopties. Tijdens de verdiepingscursus staat de positie van het kind, in het licht van bovengenoe",
+   "cats": [
+    "Agenda",
+    "Jeugdrecht",
+    "Overheid Sociaal"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
    "title": "Ruim 50.000 extra woningen op bedrijventerreinen",
    "link": "https://www.gemeente.nu/ruimte-milieu/wonen/ruim-50-000-extra-woningen-op-bedrijventerreinen/",
    "date": "2026-12-22T07:50:13.000Z",
@@ -2005,16 +2175,21 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Industrie en gezondheid: vijf acties krijgen vervolg",
-   "link": "https://www.gemeente.nu/ruimte-milieu/industrie-en-gezondheid-vijf-acties-krijgen-vervolg/",
-   "date": "2026-12-17T07:15:45.000Z",
-   "desc": "De overheid zet stappen om de gezondheid van omwonenden van industrie beter mee te wegen. In een voortgangsbrief schetst staatssecretaris Bertram hoe vijf acties uit de Actieagenda Industrie en Omwonenden worden uitgevoerd. Ook stelt zij dat het bestaande wettelijke instrumentarium voldoende mogelijkheden biedt om op te treden tegen ernstige milieuovertredingen.",
+   "source": "Computable",
+   "title": "Expansie ASML gaat gewoon door ondanks Match Act",
+   "link": "https://www.computable.nl/2026/12/22/expansie-asml-gaat-gewoon-door-ondanks-match-act/",
+   "date": "2026-12-22T13:29:21.000Z",
+   "desc": "De stemming in het Congres die nieuwe exportbeperkingen voor chipmachines tot gevolg heeft, leidt niet tot onmiddellijke veranderingen in de bedrijfsactiviteiten van ASML. De vraag naar chipmachines is zo groot dat ASML het wegvallen van orders uit China vooralsnog gemakkelijk kan opvangen.",
    "cats": [
-    "Ruimte & Milieu",
-    "industrie",
-    "industrieterrein",
-    "milieudelict"
+    "IT Industry news",
+    "Cloud & Infrastructure",
+    "Datacenter & Infrastructure",
+    "Industry & OT",
+    "IT Strategy & Governance",
+    "Overheid",
+    "China",
+    "Chips",
+    "geopolitiek"
    ]
   },
   {
@@ -2095,6 +2270,17 @@
     "geopolitiek",
     "HR-software",
     "universiteit"
+   ]
+  },
+  {
+   "source": "AG Connect",
+   "title": "CDA-Kamerlid wil dat AI geen stemadvies geeft",
+   "link": "https://www.agconnect.nl/maatschappij/overheid/cda-kamerlid-wil-dat-ai-geen-stemadvies-geeft",
+   "date": "2026-12-22T15:05:53.000Z",
+   "desc": "In Brussel wordt gewerkt aan aangescherpte richtlijnen om digitale beïnvloeding van verkiezingen tegen te gaan.",
+   "cats": [
+    "Maatschappij",
+    "Overheid"
    ]
   },
   {
