@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:58:27.096Z",
+ "updated": "2026-12-22T12:29:04.128Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,72 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "We moeten het hebben over het Fediverse",
+   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/we-moeten-het-hebben-over-het-fediverse",
+   "date": "2026-12-22T10:04:06.000Z",
+   "desc": "Vijf vragen over alternatieve sociale media",
+   "cats": [
+    "Overheid in Transitie",
+    "Politiek en beleid"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "CDA-Kamerlid wil dat AI geen stemadvies geeft",
+   "link": "https://ibestuur.nl/digitalisering-en-democratie/desinformatie/cda-kamerlid-wil-dat-ai-geen-stemadvies-geeft",
+   "date": "2026-12-22T09:37:07.000Z",
+   "desc": "In Brussel wordt gewerkt aan aangescherpte richtlijnen om digitale beïnvloeding van verkiezingen tegen te gaan.",
+   "cats": [
+    "Digitalisering en Democratie",
+    "Desinformatie"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "‘De rechtsstaat is te belangrijk om over te laten aan computers’",
+   "link": "https://ibestuur.nl/overheid-in-transitie/wetgeving/mariette-lokin-over-digitale-wetsuitvoering",
+   "date": "2026-12-22T09:33:32.000Z",
+   "desc": "De missie van Mariette Lokin, bijzonder hoogleraar Wetgeven in de digitale rechtsstaat bij de Open Universiteit, resoneert bij de overheid.",
+   "cats": [
+    "Overheid in Transitie",
+    "Wetgeving"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "‘Het spel is over. De overheid kan veel meer zelf dan ze denkt’",
+   "link": "https://ibestuur.nl/data-en-ai/economie/het-spel-is-over-de-overheid-kan-meer-zelf-dan-ze-denkt",
+   "date": "2026-12-22T09:00:12.000Z",
+   "desc": "Techfilosoof Martijn Aslander wil in 2027 overheden laten zien wat mogelijk is met informatieautonomie.",
+   "cats": [
+    "Data en AI",
+    "Economie"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Signaalmanagement bezig aan opmars",
+   "link": "https://ibestuur.nl/overheid-in-transitie/standaardisering/signaalmanagement-bezig-aan-opmars",
+   "date": "2026-12-22T08:58:57.000Z",
+   "desc": "Het Toeslagenschandaal maakte duidelijk hoe belangrijk het is om signalen serieus te nemen over zaken die niet goed lopen.",
+   "cats": [
+    "Overheid in Transitie",
+    "Standaardisering"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Amerikaanse Match Act zet Nederlandse overheid onder druk",
+   "link": "https://ibestuur.nl/digitale-toekomst-eu/europese-politiek-en-beleid/amerikaanse-match-act-zet-nederlandse-overheid-onder-druk",
+   "date": "2026-12-22T08:43:40.000Z",
+   "desc": "Nederland krijgt 150 dagen om zijn exportregels voor geavanceerde chipmachines in lijn te brengen met die van de Verenigde Staten.",
+   "cats": [
+    "Digitale Toekomst EU",
+    "Europese politiek en beleid"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Bijna helft externe inhuur Rijk gaat naar ICT",
@@ -1595,69 +1661,25 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "AI speelt steeds grotere rol bij uitvoering van cyberaanvallen",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/ai-speelt-steeds-grotere-rol-bij-uitvoering-van-aanvallen",
-   "date": "2026-11-06T15:09:28.000Z",
-   "desc": "De NCTV spreekt van 'scheefgroei' tussen een toenemende dreiging en een achterblijvende weerbaarheid.",
+   "source": "Binnenlands Bestuur",
+   "title": "Signaalmanagement bezig aan opmars",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/signaalmanagement-bezig-aan-opmars",
+   "date": "2026-12-22T05:00:00.000Z",
+   "desc": "Rotterdam werkt al jaren met een klantsignalenmodel om signalen van inwoners vroeg op te pikken. Ook Utrecht en Tilburg zetten het model inmiddels in. Een landelijke versie is in de maak.",
    "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
+    "digitaal",
+    "informatiehuishouding"
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Zwolle wacht op toestemming voor AI-collega's Joop Inkoop en Mike Rosoft",
-   "link": "https://ibestuur.nl/data-en-ai/toepassingen/zwolle-wacht-op-toestemming-voor-joop-inkoop-en-mike-rosoft",
-   "date": "2026-11-06T14:19:23.000Z",
-   "desc": "Inmiddels zijn 800 Zwolse ambtenaren getraind in het gebruik van kunstmatige intelligentie, bijna de helft van het personeelsbestand.",
+   "source": "Binnenlands Bestuur",
+   "title": "‘Het spel is over. De overheid kan veel meer zelf dan ze denkt’",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/het-spel-is-over-de-overheid-kan-meer-zelf-dan-ze-denkt",
+   "date": "2026-12-22T05:00:00.000Z",
+   "desc": "De Nederlandse overheid verspilt volgens Martijn Aslander miljarden euro’s aan software, externe deskundigen en omslachtige informatieprocessen. Met een fundamenteel andere informatiearchitectuur kan de overheid veel sneller en goedkoper werken, zonder afhankelijk te blijven van dure software en externe leveranciers, stelt hij.",
    "cats": [
-    "Data en AI",
-    "Toepassingen"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "College voor de Rechten van de Mens mist geld voor toezicht op AI-systemen",
-   "link": "https://ibestuur.nl/overheid-in-transitie/toezicht/mensenrechtencollege-mist-geld-voor-toezicht-op-ai-systemen",
-   "date": "2026-11-06T10:23:36.000Z",
-   "desc": "Met de helft van wat er nodig is, wordt het lastig om het grondrechtentoezicht op AI goed uit te voeren.",
-   "cats": [
-    "Overheid in Transitie",
-    "Toezicht"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Lokale overheden eisen 40 miljoen euro voor soevereine overheidscloud",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/lokale-overheden-eisen-40-miljoen-euro-voor-overheidscloud",
-   "date": "2026-11-06T09:52:07.000Z",
-   "desc": "Het geld is onder meer bedoeld om de kosten te dekken bij het verplaatsen van applicaties naar de nieuwe cloudomgeving.",
-   "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "'We kunnen nog niet zonder Big Tech'",
-   "link": "https://ibestuur.nl/markt-en-overheid/digitale-infrastructuur/we-kunnen-nog-niet-zonder-big-tech",
-   "date": "2026-11-05T11:08:37.000Z",
-   "desc": "Een radicale migratie is niet realistisch. Wat kunnen bestuurders doen om te beginnen met het afbouwen van afhankelijkheden?",
-   "cats": [
-    "Markt en Overheid",
-    "Digitale infrastructuur"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "Na het laaghangende fruit wordt AI pas echt interessant",
-   "link": "https://ibestuur.nl/data-en-ai/ethiek/na-het-laaghangende-fruit-wordt-ai-pas-echt-interessant",
-   "date": "2026-11-05T10:44:40.000Z",
-   "desc": "Hoe kunnen wij AI als samenleving verantwoord adopteren, want tegenhouden, dat gaat niet meer.",
-   "cats": [
-    "Data en AI",
-    "Ethiek"
+    "digitaal",
+    "autonomie"
    ]
   },
   {
@@ -1870,64 +1892,23 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "‘Tweedeling dreigt in samenleving door AI’",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/tweedeling-dreigt-in-samenleving-door-ai",
-   "date": "2026-12-07T10:27:06.000Z",
-   "desc": "De ontwikkeling en het gebruik van AI gaan sneller dan verwacht. Dat kan leiden tot een nieuwe tweedeling in de samenleving, schrijft de Autoriteit Persoonsgegevens (AP) in een maandag verschenen rapportage. De AP maant het kabinet tot spoed met het inrichten het toezicht op de AI-verordening in Nederland.",
+   "source": "Gemeente.nu",
+   "title": "Ruim 50.000 extra woningen op bedrijventerreinen",
+   "link": "https://www.gemeente.nu/ruimte-milieu/wonen/ruim-50-000-extra-woningen-op-bedrijventerreinen/",
+   "date": "2026-12-22T07:50:13.000Z",
+   "desc": "Tussen 2015 en 2024 kwamen er in Nederland netto 50.500 woningen bij op bedrijventerreinen. Dat is 7 procent van de totale groei van 686.000 woningen in die periode. De meeste woningen kwamen er door nieuwbouw; daarnaast zijn bedrijfspanden omgebouwd tot woningen. Dat blijkt uit onderzoek van het CBS op basis van gegevens van het Kadaster.",
    "cats": [
-    "digitaal",
-    "kunstmatige intelligentie"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Valkenburg aan de Geul onderzoekt digitaal autonome werkplek",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/valkenburg-aan-de-geul-onderzoekt-digitaal-autonome-werkplek",
-   "date": "2026-12-07T08:00:00.000Z",
-   "desc": "De gemeente Valkenburg aan de Geul doet met een aantal partners onderzoek naar een volledig soevereine werkomgeving, waarin opslag, samenwerking en AI binnen de eigen omgeving blijven. ‘De behoefte aan meer digitale onafhankelijkheid is schreeuwend groot.’",
-   "cats": [
-    "digitaal",
-    "autonomie"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Hoe vast zitten we aan Big Tech? Overheden meten hun digitale onafhankelijkheid",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/overheden-meten-hun-digitale-onafhankelijkheid",
-   "date": "2026-12-07T07:45:00.000Z",
-   "desc": "Volwassenheidsmodel, soevereiniteitsscan, stappenplan digitale autonomie, SEAL, Safari, Gartner. Er zijn veel tools op de markt voor het meten van digitale onafhankelijkheid. De vier tools hieronder hebben één ding gemeen. Ze geven handvatten om onderbouwd een gesprek te voeren over vervolgstappen.",
-   "cats": [
-    "digitaal",
-    "cyberveiligheid"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Gaat het om gebrek aan autonomie of om een leiderschapsfout?",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/gaat-het-om-gebrek-aan-autonomie-of-om-een-leiderschapsfout",
-   "date": "2026-12-07T05:00:00.000Z",
-   "desc": "Er is weinig zo in zwang als digitale autonomie. Gelukkig maar. Maar ook rijkelijk laat. Volgens mij is het geen datavraagstuk. Het is een leiderschapsvraagstuk waarbij hele stomme fouten zijn gemaakt. Laten we die fouten niet meer maken.",
-   "cats": [
-    "digitaal",
-    "autonomie"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "Essay: Blijven hangen in het heden",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/essay-blijven-hangen-in-het-heden",
-   "date": "2026-12-06T09:00:00.000Z",
-   "desc": "Gemeenten en provincies benaderen de digitale transformatie vaak vanuit ‘het nu’. De werkwijzen, regels en systemen van overheden zijn immers gevormd door eerdere maatschappelijke keuzes, wetgeving en publieke waarden. Maar wie zich vooral richt op het verbeteren van de bestaande organisatie, loopt het risico belangrijke ontwikkelingen over het hoofd te zien en kansen te missen, betoogt lector Anj",
-   "cats": [
-    "digitaal",
-    "ethiek"
+    "Wonen",
+    "bedrijventerrein",
+    "nieuwbouw",
+    "nieuwbouwwoningen",
+    "transformatie"
    ]
   },
   {
    "source": "Gemeente.nu",
-   "title": "Visie op de regio en regionale samenwerking",
-   "link": "https://www.gemeente.nu/bestuur/visie-op-de-regio-en-regionale-samenwerking/",
+   "title": "Heerma zet koers uit voor sterkere regionale samenwerking",
+   "link": "https://www.gemeente.nu/bestuur/heerma-zet-koers-uit-voor-sterkere-regionale-samenwerking/",
    "date": "2026-12-21T14:16:18.000Z",
    "desc": "Regio’s spelen een steeds grotere rol bij maatschappelijke opgaven die de grenzen van gemeenten, provincies en het Rijk overstijgen. Toch heeft de regio geen formele plek in het Nederlandse bestuurlijke stelsel. Minister Heerma van Binnenlandse Zaken en Koninkrijksrelaties presenteert daarom een visie die regionale samenwerking moet versterken én een fundamenteel gesprek over de inrichting van ...",
    "cats": [
@@ -1986,7 +1967,7 @@
   },
   {
    "source": "Gemeente.nu",
-   "title": "Handelingskader moet bewoners van recreatiewoningen beschermen",
+   "title": "Nieuw handelingskader moet bewoners van recreatiewoningen beschermen",
    "link": "https://www.gemeente.nu/bestuur/handelingskader-moet-bewoners-van-recreatiewoningen-beschermen/",
    "date": "2026-12-17T12:58:26.000Z",
    "desc": "Het kabinet wil voorkomen dat mensen die permanent in een recreatiewoning wonen in een schrijnende situatie terechtkomen of dakloos worden. Een nieuw landelijk handelingskader geeft gemeenten en andere betrokken partijen richtlijnen voor een zorgvuldige aanpak. Maatwerk staat centraal: de omstandigheden van bewoners en de belangen van het vakantiepark moeten per situatie worden afgewogen.",
@@ -2037,17 +2018,63 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Volkshuisvesting: nieuwe regels, subsidies en steun voor woningbouw in voorbereiding",
-   "link": "https://www.gemeente.nu/ruimte-milieu/wonen/volkshuisvesting-nieuwe-regels-subsidies-en-steun-voor-woningbouw-in-voorbereiding/",
-   "date": "2026-12-17T04:31:00.000Z",
-   "desc": "Minister Boekholt-O'Sullivan werkt aan maatregelen om woningbouw te versnellen, verduurzaming te ondersteunen en gemeenten meer rekening te laten houden met de huisvestingsvraag van arbeidsmigranten. In 2027 worden onder meer nieuwe afspraken over bouwen bij netcongestie uitgewerkt, gaat een subsidie voor VvE’s later open en krijgt de Kamer meerdere onderzoeken en beleidsvoorstellen.",
+   "source": "Computable",
+   "title": "Kort: Werknemer vertrekt; bedrijfsdata gaan mee, Arctic Wolf neemt RAD Security over (en meer)",
+   "link": "https://www.computable.nl/2026/12/22/kort-werknemer-vertrekt-bedrijfsdata-gaan-mee-arctic-wolf-neemt-rad-security-over-en-meer/",
+   "date": "2026-12-22T11:41:47.000Z",
+   "desc": "In dit nieuwsoverzicht: Bedrijfsgeheimen reizen mee naar nieuwe werkgever, cadeaukaarten blijven voorlopig onbruikbaar, Roermond raakte persoonsgegevens kwijt, Europese aanpak van digitale ontkleedsoftware en Arctic Wolf breidt beveiligingsaanbod uit.",
    "cats": [
-    "Wonen",
-    "netcongestie",
-    "nieuwbouw",
-    "woningbouw",
-    "woningcorporaties"
+    "Security & Risk",
+    "AVG",
+    "Data Privacy",
+    "IT Governance",
+    "IT Governance & Control",
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "Marktbewegingen",
+    "Overheid",
+    "Overnames & fusies",
+    "Regulatory Compliance",
+    "AI",
+    "Cyberaanval",
+    "Datalek",
+    "Kort",
+    "Overname",
+    "Privacy"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Visma wil publieke divisie in etalage zetten",
+   "link": "https://www.computable.nl/2026/12/22/visma-wil-publieke-divisie-in-etalage-zetten/",
+   "date": "2026-12-22T10:14:10.000Z",
+   "desc": "De Britse investeringsmaatschappij Hg heeft plannen om de divisie van Visma die zich richt op de publieke sector, afstoten. Gesprekken over een mogelijke verkoop bevinden zich nog in een vroeg stadium. Dat meldt de Financial Times op basis van ingewijden.",
+   "cats": [
+    "Software & Development",
+    "Business Applications",
+    "Enterprise Software",
+    "Overheid",
+    "E-overheid",
+    "gemeenten"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Huis van Afgevaardigden stemt in met strengere exportregels voor ASML",
+   "link": "https://www.computable.nl/2026/12/21/huis-van-afgevaardigden-stemt-in-met-strengere-exportregels-voor-asml/",
+   "date": "2026-12-21T22:39:47.000Z",
+   "desc": "Het Amerikaanse Huis van Afgevaardigden heeft maandag ingestemd met nieuwe exportbeperkingen voor chips. Onderdeel daarvan is de omstreden Match Act, die grote gevolgen kan hebben voor chipmachinefabrikant ASML. De wet heeft extraterritoriale werking.",
+   "cats": [
+    "IT Industry news",
+    "Cloud & Infrastructure",
+    "Datacenter & Infrastructure",
+    "IT Strategy & Governance",
+    "Overheid",
+    "China",
+    "Chipmachine",
+    "Chips",
+    "EUV",
+    "kabinet-Jetten"
    ]
   },
   {
@@ -2068,59 +2095,6 @@
     "geopolitiek",
     "HR-software",
     "universiteit"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Nederland wil misbruik van hostingdiensten harder aanpakken",
-   "link": "https://www.computable.nl/2026/12/21/nederland-wil-misbruik-van-hostingdiensten-harder-aanpakken/",
-   "date": "2026-12-21T06:15:00.000Z",
-   "desc": "Nederland wil strengere regels voor hostingbedrijven en online platforms. Hosting-providers moeten beter controleren wie hun klanten zijn en meer doen om misbruik van hun diensten te voorkomen.",
-   "cats": [
-    "Cloud & Infrastructure",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Overheid",
-    "Datacenter",
-    "DSA",
-    "ethiek",
-    "Hosting"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Overheden gaan deals sluiten om digitalisering te versnellen",
-   "link": "https://www.computable.nl/2026/12/18/overheden-gaan-deals-sluiten-om-digitalisering-te-versnellen/",
-   "date": "2026-12-18T17:17:03.000Z",
-   "desc": "Verschillende overheidsorganisaties gaan meer samenwerken bij de digitalisering. Rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners moeten anders opereren. Ze dienen onderling harde samenwerkingsafspraken te maken. Zo blijkt uit een besluit van de ministerraad.",
-   "cats": [
-    "Cloud & Infrastructure",
-    "IT Governance & Control",
-    "IT Strategy & Governance",
-    "Overheid",
-    "Security & Risk",
-    "Cybersecurity",
-    "Digitaliseringsstrategie",
-    "NDS",
-    "Soc",
-    "soevereiniteit",
-    "Sovereign cloud"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "8Vance vordert 29 miljoen van UWV",
-   "link": "https://www.computable.nl/2026/12/17/8vance-vordert-29-miljoen-van-uwv/",
-   "date": "2026-12-17T16:04:51.000Z",
-   "desc": "Softwarebedrijf 8Vance verlangt een afkoopsom van 29 miljoen euro van UWV, dat in oktober besloot de ontwikkeling van de Bemiddelingsservice (BMS) stop te zetten. Tijdens een kort geding in Amsterdam probeerde het bedrijf de rechter ervan te overtuigen dat UWV zijn besluit moet heroverwegen.",
-   "cats": [
-    "Overheid",
-    "IT Industry news",
-    "IT Leadership",
-    "IT Strategy & Governance",
-    "Leadership & organisation",
-    "Rechtszaak",
-    "Schadeclaim"
    ]
   },
   {
