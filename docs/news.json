@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:17:15.309Z",
+ "updated": "2026-12-23T12:03:22.756Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,17 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Sollicitatiealgoritme in de zandbak: dit leerde de EU-toezichthouder",
+   "link": "https://ibestuur.nl/digitale-toekomst-eu/eu-wetgeving/dit-leerde-de-eu-toezichthouder-in-de-eerste-sandbox-voor-ai",
+   "date": "2026-12-23T11:06:43.000Z",
+   "desc": "De Europese toezichthouder deed een pilot met een sandbox voor een AI-systeem dat helpt bij werving en selectie.",
+   "cats": [
+    "Digitale Toekomst EU",
+    "EU-wetgeving"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "‘Zet OT op groen’",
@@ -1650,14 +1661,17 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "NCTV waarschuwt bestuurders: krijg inzicht in tekortkomingen, geef prioriteit aan herstel en oefen met crisissituaties",
-   "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/nctv-cyberdreiging-groeit-sneller-dan-de-verdediging",
-   "date": "2026-11-09T10:51:27.000Z",
-   "desc": "Om preventief te kunnen optreden, zet het Actieprogramma Toekomstbestendige Digitale Weerbaarheid sterk in op publiek-private samenwerking.",
+   "source": "Digitale Overheid",
+   "title": "Onderzoek naar taalmodellen binnen de OmgevingsChat",
+   "link": "https://www.digitaleoverheid.nl/nieuws/onderzoek-naar-taalmodellen-binnen-de-omgevingschat/",
+   "date": "2026-12-23T09:22:11.000Z",
+   "desc": "Kunnen open en Europese taalmodellen complexe juridische vragen beantwoorden? Recent onderzoek naar de OmgevingsChat laat zien welke mogelijkheden er daarvoor zijn.",
    "cats": [
-    "Digitale Weerbaarheid",
-    "Digitale veiligheid"
+    "Nieuws",
+    "AI (Artificial Intelligence)",
+    "NDS",
+    "onderzoek",
+    "taalmodellen"
    ]
   },
   {
@@ -1791,20 +1805,6 @@
     "2026",
     "digitalisering",
     "ontwikkelingen"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Nieuwe app helpt bij vergroten digitale autonomie",
-   "link": "https://www.digitaleoverheid.nl/nieuws/nieuwe-app-helpt-bij-vergroten-digitale-autonomie/",
-   "date": "2026-12-07T13:39:08.000Z",
-   "desc": "Plannen om nieuwe IT-producten in te kopen? De gratis Soeverein-app helpt overheidsorganisaties om bewuste keuzes te maken op het gebied van digitale autonomie.",
-   "cats": [
-    "Nieuws",
-    "app",
-    "digitale autonomie",
-    "digitale soevereiniteit",
-    "nieuwsbrief-21-2026"
    ]
   },
   {
@@ -2051,6 +2051,28 @@
   },
   {
    "source": "Gemeente.nu",
+   "title": "Vormgeving uitvoering van overheidsbeleid bepaalt de menselijke maat",
+   "link": "https://www.gemeente.nu/sociaal/vormgeving-uitvoering-van-overheidsbeleid-bepaalt-de-menselijke-maat/",
+   "date": "2026-12-23T10:45:13.000Z",
+   "desc": "Menselijkheid in de overheid zit vooral in de uitvoering, niet in het beleid zelf. Juist in het contact tussen professionals en burgers kan de overheid menselijker worden en de afstand tot burgers verkleinen.",
+   "cats": [
+    "Sociaal",
+    "sociaal domein"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
+   "title": "Groene achtertuin zonder inrit is geen stallingsplaats voor parkeervergunning",
+   "link": "https://www.gemeente.nu/ruimte-milieu/wonen/groene-achtertuin-zonder-inrit-is-geen-stallingsplaats-voor-parkeervergunning/",
+   "date": "2026-12-23T10:23:14.000Z",
+   "desc": "Rechtbank Amsterdam oordeelt dat een groene achtertuin zonder verharde toegang niet als stallingsplaats telt bij de beoordeling van een aanvraag voor een bewonersparkeervergunning. De gemeente Amsterdam mocht de vergunning daarom niet weigeren op de grond dat de bewoner op eigen terrein een auto kon parkeren.",
+   "cats": [
+    "Wonen",
+    "parkeerbeleid"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
    "title": "Cursus De positie van het kind in het civiele jeugdrecht",
    "link": "https://www.gemeente.nu/agenda/cursus-de-positie-van-het-kind-in-het-civiele-jeugdrecht-2/",
    "date": "2026-12-22T12:54:16.000Z",
@@ -2148,30 +2170,23 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Slecht werkend DSO? Neem een regelanalist!",
-   "link": "https://www.gemeente.nu/ruimte-milieu/slecht-werkend-dso-neem-een-regelanalist/",
-   "date": "2026-12-17T09:00:00.000Z",
-   "desc": "Voor gemeenten die nog ploeteren met de Vergunningcheck en de aanvraagmodule op het DSO, klinkt een vanuit het veld glashelder advies door: neem een regelanalist. Een nieuwe functionaris in opkomst.",
+   "source": "Computable",
+   "title": "Kabinet scherpt regels kennismigranten aan",
+   "link": "https://www.computable.nl/2026/12/23/kabinet-scherpt-regels-kennismigranten-aan/",
+   "date": "2026-12-23T06:15:00.000Z",
+   "desc": "Het kabinet wil de kennismigrantenregeling aanscherpen om misbruik tegen te gaan, maar ziet af van eerder voorgestelde verhogingen van de salariscriteria. Daarmee komt het tegemoet aan bezwaren van het bedrijfsleven en de Tweede Kamer.",
    "cats": [
-    "Ruimte & Milieu",
-    "dso",
-    "regelanalist",
-    "vergunningen",
-    "waterschappen"
-   ]
-  },
-  {
-   "source": "Gemeente.nu",
-   "title": "Daklozen in Nederland verder op achterstand",
-   "link": "https://www.gemeente.nu/sociaal/daklozen-in-nederland-verder-op-achterstand/",
-   "date": "2026-12-17T08:30:00.000Z",
-   "desc": "Ondanks landelijk beleid om het aantal daklozen in Nederland terug te brengen, moet een toenemend aantal mensen elke nacht opnieuw op zoek naar een plek om te slapen. Niet alleen zieke of verslaafde mensen die de grip op hun leven zijn kwijtgeraakt, maar ook steeds meer jongeren of mensen die wel werk hebben maar geen ... lees verder",
-   "cats": [
-    "Sociaal",
-    "Wonen",
-    "dakloosheid",
-    "daklozen"
+    "Carrière",
+    "IT Governance & Control",
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "Overheid",
+    "Startups & Scale-ups",
+    "Innovatie",
+    "Kennismigrant",
+    "Personeel",
+    "scale-ups",
+    "Startups"
    ]
   },
   {
@@ -2250,26 +2265,6 @@
     "Chips",
     "EUV",
     "kabinet-Jetten"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Toch geen Oracle en SAP bij aanbesteding WUR",
-   "link": "https://www.computable.nl/2026/12/21/toch-geen-oracle-en-sap-bij-aanbesteding-wur/",
-   "date": "2026-12-21T16:19:44.000Z",
-   "desc": "Wageningen University Research (WUR) zet de aanbestedingsprocedure voor nieuwe hr-, inkoop- en financiële software alleen voort met Afas. De andere partijen, Oracle en SAP, zijn afgevallen in het selectieproces.",
-   "cats": [
-    "Software & Development",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Onderwijs",
-    "Overheid",
-    "Aanbesteding",
-    "ERP",
-    "ethiek",
-    "geopolitiek",
-    "HR-software",
-    "universiteit"
    ]
   },
   {
