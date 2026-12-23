@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:03:22.756Z",
+ "updated": "2026-12-23T19:50:47.486Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,28 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Centraal Toegangspunt Data: hoe open kan Nederland nog zijn?",
+   "link": "https://ibestuur.nl/data-en-ai/datagedreven-werken/centraal-toegangspunt-data-hoe-open-kan-nederland-nog-zijn",
+   "date": "2026-12-23T15:29:51.000Z",
+   "desc": "Rijkswaterstaat biedt één toegangspunt tot data, metadata en datadiensten.",
+   "cats": [
+    "Data en AI",
+    "Datagedreven werken"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "CDA-Kamerlid wil dat AI geen stemadvies geeft",
+   "link": "https://ibestuur.nl/digitalisering-en-democratie/desinformatie/cda-kamerlid-wil-dat-ai-geen-stemadvies-geeft",
+   "date": "2026-12-23T13:00:00.000Z",
+   "desc": "In Brussel wordt gewerkt aan aangescherpte richtlijnen om digitale beïnvloeding van verkiezingen tegen te gaan.",
+   "cats": [
+    "Digitalisering en Democratie",
+    "Desinformatie"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Sollicitatiealgoritme in de zandbak: dit leerde de EU-toezichthouder",
@@ -41,17 +63,6 @@
    "cats": [
     "Overheid in Transitie",
     "Politiek en beleid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "CDA-Kamerlid wil dat AI geen stemadvies geeft",
-   "link": "https://ibestuur.nl/digitalisering-en-democratie/desinformatie/cda-kamerlid-wil-dat-ai-geen-stemadvies-geeft",
-   "date": "2026-12-22T09:37:07.000Z",
-   "desc": "In Brussel wordt gewerkt aan aangescherpte richtlijnen om digitale beïnvloeding van verkiezingen tegen te gaan.",
-   "cats": [
-    "Digitalisering en Democratie",
-    "Desinformatie"
    ]
   },
   {
@@ -1650,17 +1661,6 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Meer datacenters maken Europa niet vanzelf onafhankelijker",
-   "link": "https://ibestuur.nl/markt-en-overheid/digitale-infrastructuur/meer-datacenters-maken-europa-niet-vanzelf-onafhankelijker",
-   "date": "2026-11-09T13:38:50.000Z",
-   "desc": "NSDC wil bindende voorwaarden aan Europese zeggenschap en een grotere rol voor overheidsinkoop.",
-   "cats": [
-    "Markt en Overheid",
-    "Digitale infrastructuur"
-   ]
-  },
-  {
    "source": "Digitale Overheid",
    "title": "Onderzoek naar taalmodellen binnen de OmgevingsChat",
    "link": "https://www.digitaleoverheid.nl/nieuws/onderzoek-naar-taalmodellen-binnen-de-omgevingschat/",
@@ -1805,6 +1805,28 @@
     "2026",
     "digitalisering",
     "ontwikkelingen"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Veiligheidsregio’s kampen met forse prijsstijgingen softwarelicenties",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/veiligheidsregios-kampen-met-forse-prijsstijgingen",
+   "date": "2026-12-23T16:00:00.000Z",
+   "desc": "Verschillende Nederlandse veiligheidsregio’s waarschuwen voor de toenemende kosten van softwarelicenties. Uit een inventarisatie van openbare bestuursstukken blijkt dat prijsstijgingen aanzienlijk hoger kunnen uitvallen dan waarmee in de begrotingen rekening wordt gehouden. Bij Veiligheidsregio Noord- en Oost-Gelderland (VNOG) lopen de prijsverhogingen op tot 17 procent. Veiligheidsregio IJssellan",
+   "cats": [
+    "digitaal",
+    "autonomie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Rechter tikt Bergen op Zoom op vingers om ChatGPT-gebruik bij bijstand",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/rechter-tikt-bergen-op-zoom-op-vingers-om-chatgpt",
+   "date": "2026-12-23T15:00:00.000Z",
+   "desc": "De gemeente Bergen op Zoom heeft onvoldoende rekening gehouden met de persoonlijke omstandigheden van een bijstandsgerechtigde door zich bij het vaststellen van zijn arbeidsverplichtingen te baseren op een via ChatGPT verkregen landelijk gemiddelde. Dat oordeelt de rechtbank Zeeland-West-Brabant in een tussenuitspraak.",
+   "cats": [
+    "digitaal",
+    "kunstmatige intelligentie"
    ]
   },
   {
@@ -2028,25 +2050,16 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Europa vreest afhankelijkheid van VS bij nieuwe dreiging voor encryptie",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/europa-vreest-afhankelijkheid-van-vs-bij-encryptiedreiging",
-   "date": "2026-12-08T16:00:00.000Z",
-   "desc": "De Amerikaanse inlichtingendienst NSA heeft Google, OpenAI en Anthropic gevraagd hun AI-onderzoek naar cryptografie stil te leggen. De bedrijven hebben daar volgens Reuters nog gehoor aan gegeven. De NSA overweegt verdergaande beperkingen, nadat AI-bedrijven ontdekkingen met de Amerikaanse overheid hadden gedeeld die gevolgen hebben voor de veiligheid van een deel van de bestaande cryptografie.",
+   "source": "Gemeente.nu",
+   "title": "Werknemer met beperking makkelijker naar werk door vaste loonkostensubsidie",
+   "link": "https://www.gemeente.nu/sociaal/werk/werknemer-met-beperking-makkelijker-naar-werk-door-vaste-loonkostensubsidie/",
+   "date": "2026-12-23T14:25:31.000Z",
+   "desc": "Minister Aartsen vereenvoudigt de loonkostensubsidie voor bedrijven met werknemers die in een beschermde werkomgeving werken. Het kabinet verlaagt zo de drempel om deze werknemers in dienst te nemen. Aartsen heeft het wetsvoorstel hierover aan de Tweede Kamer aangeboden.",
    "cats": [
-    "digitaal",
-    "autonomie"
-   ]
-  },
-  {
-   "source": "Binnenlands Bestuur",
-   "title": "AI-gebruik bij contact met overheid raakt ingeburgerd",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/ai-gebruik-bij-contact-met-overheid-raakt-ingeburgerd",
-   "date": "2026-12-08T14:00:00.000Z",
-   "desc": "Het ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK) liet onderzoeken hoe inwoners en ondernemers nieuwe technologieën, waaronder AI, inzetten bij hun contacten met de overheid. Ook wilde het ministerie weten of het wenselijk en zinvol is om zelf een alternatieve AI-assistent voor burgers te ontwikkelen.",
-   "cats": [
-    "digitaal",
-    "informatiehuishouding"
+    "Werk",
+    "beschut werk",
+    "loonkostensubsidie",
+    "Participatiewet"
    ]
   },
   {
@@ -2158,15 +2171,19 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Nieuw handelingskader moet bewoners van recreatiewoningen beschermen",
-   "link": "https://www.gemeente.nu/bestuur/handelingskader-moet-bewoners-van-recreatiewoningen-beschermen/",
-   "date": "2026-12-17T12:58:26.000Z",
-   "desc": "Het kabinet wil voorkomen dat mensen die permanent in een recreatiewoning wonen in een schrijnende situatie terechtkomen of dakloos worden. Een nieuw landelijk handelingskader geeft gemeenten en andere betrokken partijen richtlijnen voor een zorgvuldige aanpak. Maatwerk staat centraal: de omstandigheden van bewoners en de belangen van het vakantiepark moeten per situatie worden afgewogen.",
+   "source": "Computable",
+   "title": "China dreigt met exportstop zeldzame aardmetalen om Amerikaanse chipwet",
+   "link": "https://www.computable.nl/2026/12/23/china-dreigt-met-exportstop-zeldzame-aardmetalen-om-amerikaanse-chipwet/",
+   "date": "2026-12-23T18:09:16.000Z",
+   "desc": "China overweegt de export naar de VS stil te leggen van zeldzame aardmetalen en andere grondstoffen zoals kritieke mineralen die belangrijk zijn voor de tech-sector. De regering in Beijing zal zeker reageren op nieuwe Amerikaanse beperkingen voor de levering van geavanceerde chiptechnologie.",
    "cats": [
-    "Bestuur",
-    "permanent bewonen recreatiewoning",
-    "woningnood"
+    "IT Strategy & Governance",
+    "Cloud & Infrastructure",
+    "IT Industry news",
+    "Overheid",
+    "China",
+    "Chips",
+    "geopolitiek"
    ]
   },
   {
@@ -2231,40 +2248,6 @@
     "Kort",
     "Overname",
     "Privacy"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Visma wil publieke divisie in etalage zetten",
-   "link": "https://www.computable.nl/2026/12/22/visma-wil-publieke-divisie-in-etalage-zetten/",
-   "date": "2026-12-22T10:14:10.000Z",
-   "desc": "De Britse investeringsmaatschappij Hg heeft plannen om de divisie van Visma die zich richt op de publieke sector, afstoten. Gesprekken over een mogelijke verkoop bevinden zich nog in een vroeg stadium. Dat meldt de Financial Times op basis van ingewijden.",
-   "cats": [
-    "Software & Development",
-    "Business Applications",
-    "Enterprise Software",
-    "Overheid",
-    "E-overheid",
-    "gemeenten"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Huis van Afgevaardigden stemt in met strengere exportregels voor ASML",
-   "link": "https://www.computable.nl/2026/12/21/huis-van-afgevaardigden-stemt-in-met-strengere-exportregels-voor-asml/",
-   "date": "2026-12-21T22:39:47.000Z",
-   "desc": "Het Amerikaanse Huis van Afgevaardigden heeft maandag ingestemd met nieuwe exportbeperkingen voor chips. Onderdeel daarvan is de omstreden Match Act, die grote gevolgen kan hebben voor chipmachinefabrikant ASML. De wet heeft extraterritoriale werking.",
-   "cats": [
-    "IT Industry news",
-    "Cloud & Infrastructure",
-    "Datacenter & Infrastructure",
-    "IT Strategy & Governance",
-    "Overheid",
-    "China",
-    "Chipmachine",
-    "Chips",
-    "EUV",
-    "kabinet-Jetten"
    ]
   },
   {
