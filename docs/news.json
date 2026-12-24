@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:50:47.486Z",
+ "updated": "2026-12-24T12:12:44.908Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -10,6 +10,28 @@
   "NCSC"
  ],
  "items": [
+  {
+   "source": "iBestuur",
+   "title": "Raad van State verduidelijkt aanpak van Woo-misbruik",
+   "link": "https://ibestuur.nl/digitalisering-en-democratie/burgerparticipatie/raad-van-state-verduidelijkt-aanpak-van-woo-misbruik",
+   "date": "2026-12-24T09:49:00.000Z",
+   "desc": "Gemeenten mogen bij de beoordeling van mogelijk misbruik van de Woo ook kijken naar het gedrag van verzoekers bij andere overheden.",
+   "cats": [
+    "Digitalisering en Democratie",
+    "Burgerparticipatie"
+   ]
+  },
+  {
+   "source": "iBestuur",
+   "title": "Veiligheidsregio’s kampen met forse prijsstijgingen softwarelicenties",
+   "link": "https://ibestuur.nl/markt-en-overheid/inkoop-en-aanbesteding/veiligheidsregios-kampen-met-forse-prijsstijgingen",
+   "date": "2026-12-24T08:41:49.000Z",
+   "desc": "Softwareleveranciers voeren prijsverhogingen door die aanzienlijk hoger liggen dan de reguliere prijsindexatie. Ook Microsoft wordt genoemd.",
+   "cats": [
+    "Markt en Overheid",
+    "Inkoop en aanbesteding"
+   ]
+  },
   {
    "source": "iBestuur",
    "title": "Centraal Toegangspunt Data: hoe open kan Nederland nog zijn?",
@@ -1639,28 +1661,6 @@
    ]
   },
   {
-   "source": "iBestuur",
-   "title": "Toenemend gemor in Kamer over gebrekkige digitale regie",
-   "link": "https://ibestuur.nl/overheid-in-transitie/politiek-en-beleid/toenemend-gemor-in-kamer-over-gebrekkige-digitale-regie",
-   "date": "2026-11-10T09:59:36.000Z",
-   "desc": "Van links tot rechts proberen Kamerleden grip te krijgen op digitale regie, maar het kabinet hult zich veelal in nevelen.",
-   "cats": [
-    "Overheid in Transitie",
-    "Politiek en beleid"
-   ]
-  },
-  {
-   "source": "iBestuur",
-   "title": "EU sleept IT-reuzen voor rechter om vertraagd grenssysteem",
-   "link": "https://ibestuur.nl/digitale-toekomst-eu/projecten/eu-sleept-it-reuzen-voor-rechter-om-vertraagd-grenssysteem",
-   "date": "2026-11-10T09:15:41.000Z",
-   "desc": "Het EES had oorspronkelijk in 2022 operationeel moeten zijn, maar werd pas in oktober 2025 gefaseerd ingevoerd.",
-   "cats": [
-    "Digitale Toekomst EU",
-    "Projecten"
-   ]
-  },
-  {
    "source": "Digitale Overheid",
    "title": "Onderzoek naar taalmodellen binnen de OmgevingsChat",
    "link": "https://www.digitaleoverheid.nl/nieuws/onderzoek-naar-taalmodellen-binnen-de-omgevingschat/",
@@ -1805,6 +1805,28 @@
     "2026",
     "digitalisering",
     "ontwikkelingen"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Raad van State verduidelijkt aanpak van Woo-misbruik",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/raad-van-state-verduidelijkt-aanpak-van-woo-misbruik",
+   "date": "2026-12-24T10:00:00.000Z",
+   "desc": "Bestuursorganen mogen bij de beoordeling of iemand misbruik maakt van de Wet open overheid (Woo) ook het gedrag van diegene bij andere overheidsorganisaties meewegen. Bovendien kunnen zij gedurende de behandeling van een Woo-verzoek alsnog besluiten de antimisbruikbepaling toe te passen. Dat blijkt uit drie uitspraken die de Afdeling bestuursrechtspraak van de Raad van State woensdag heeft gedaan.",
+   "cats": [
+    "digitaal",
+    "open overheid"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Centraal Toegangspunt Data: hoe open kan Nederland nog zijn?",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/centraal-toegangspunt-data-hoe-open-kan-nederland-nog-zijn",
+   "date": "2026-12-24T09:00:00.000Z",
+   "desc": "Het Centraal Toegangspunt (CTD) biedt toegang tot data, metadata en datadiensten van Rijkswaterstaat. Het CTD bestaat uit verschillende lagen, waarvan een deel toegankelijk is voor buitenstaanders. Dat levert dilemma's op. Wat betekent het uitgangspunt 'open, tenzij' in de praktijk?",
+   "cats": [
+    "digitaal",
+    "cyberveiligheid"
    ]
   },
   {
@@ -2051,6 +2073,22 @@
   },
   {
    "source": "Gemeente.nu",
+   "title": "Veranderingen per 1 januari 2027",
+   "link": "https://www.gemeente.nu/sociaal/veranderingen-per-1-januari-2027/",
+   "date": "2026-12-24T09:27:59.000Z",
+   "desc": "Per 1 januari 2027 verandert een aantal regels voor burgers en organisaties. Nieuwe Archiefwet treedt in werking Op 1 januari gaat de nieuwe Archiefwet in. De nieuwe versie van de wet sluit beter aan bij de digitale werkelijkheid van vandaag. Met deze wet krijgen overheden voortaan 10 in plaats van 20jaar de tijd om belangrijke ... lees verder",
+   "cats": [
+    "Sociaal",
+    "Wonen",
+    "archiefwet",
+    "huurwoningen",
+    "minimumloon",
+    "Participatiewet",
+    "schoolgebouwen"
+   ]
+  },
+  {
+   "source": "Gemeente.nu",
    "title": "Werknemer met beperking makkelijker naar werk door vaste loonkostensubsidie",
    "link": "https://www.gemeente.nu/sociaal/werk/werknemer-met-beperking-makkelijker-naar-werk-door-vaste-loonkostensubsidie/",
    "date": "2026-12-23T14:25:31.000Z",
@@ -2160,17 +2198,6 @@
    ]
   },
   {
-   "source": "Gemeente.nu",
-   "title": "Bijna 1,3 miljoen mensen melden huiselijk geweld; hulpverlening staat onder druk",
-   "link": "https://www.gemeente.nu/veiligheid/bijna-13-miljoen-mensen-melden-huiselijk-geweld-hulpverlening-staat-onder-druk/",
-   "date": "2026-12-18T07:41:00.000Z",
-   "desc": "Bijna 1,3 miljoen mensen van 16 jaar en ouder zeggen in 2026 slachtoffer te zijn geweest van huiselijk geweld. Dat aantal is niet gedaald ten opzichte van eerdere jaren, blijkt uit de Prevalentiemonitor van WODC en CBS. Het kabinet noemt de aanpak van geweld tegen vrouwen, huiselijk geweld en kindermishandeling daarom een prioriteit.",
-   "cats": [
-    "Veiligheid",
-    "huiselijk geweld"
-   ]
-  },
-  {
    "source": "Computable",
    "title": "China dreigt met exportstop zeldzame aardmetalen om Amerikaanse chipwet",
    "link": "https://www.computable.nl/2026/12/23/china-dreigt-met-exportstop-zeldzame-aardmetalen-om-amerikaanse-chipwet/",
@@ -2207,47 +2234,14 @@
    ]
   },
   {
-   "source": "Computable",
-   "title": "Expansie ASML gaat gewoon door ondanks Match Act",
-   "link": "https://www.computable.nl/2026/12/22/expansie-asml-gaat-gewoon-door-ondanks-match-act/",
-   "date": "2026-12-22T13:29:21.000Z",
-   "desc": "De stemming in het Congres die nieuwe exportbeperkingen voor chipmachines tot gevolg heeft, leidt niet tot onmiddellijke veranderingen in de bedrijfsactiviteiten van ASML. De vraag naar chipmachines is zo groot dat ASML het wegvallen van orders uit China vooralsnog gemakkelijk kan opvangen.",
+   "source": "AG Connect",
+   "title": "Miljoenen brieven op de digitale deurmat, de Belastingdienst draait met kerst gewoon door",
+   "link": "https://www.agconnect.nl/maatschappij/overheid/de-belastingdienst-draait-met-kerst-gewoon-door",
+   "date": "2026-12-24T09:14:32.000Z",
+   "desc": "Jaarlijks verstuurt de Belastingdienst zo’n 140 miljoen brieven aan burgers en ondernemers.",
    "cats": [
-    "IT Industry news",
-    "Cloud & Infrastructure",
-    "Datacenter & Infrastructure",
-    "Industry & OT",
-    "IT Strategy & Governance",
-    "Overheid",
-    "China",
-    "Chips",
-    "geopolitiek"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Kort: Werknemer vertrekt; bedrijfsdata gaan mee, Arctic Wolf neemt RAD Security over (en meer)",
-   "link": "https://www.computable.nl/2026/12/22/kort-werknemer-vertrekt-bedrijfsdata-gaan-mee-arctic-wolf-neemt-rad-security-over-en-meer/",
-   "date": "2026-12-22T11:41:47.000Z",
-   "desc": "In dit nieuwsoverzicht: Bedrijfsgeheimen reizen mee naar nieuwe werkgever, cadeaukaarten blijven voorlopig onbruikbaar, Roermond raakte persoonsgegevens kwijt, Europese aanpak van digitale ontkleedsoftware en Arctic Wolf breidt beveiligingsaanbod uit.",
-   "cats": [
-    "Security & Risk",
-    "AVG",
-    "Data Privacy",
-    "IT Governance",
-    "IT Governance & Control",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Marktbewegingen",
-    "Overheid",
-    "Overnames & fusies",
-    "Regulatory Compliance",
-    "AI",
-    "Cyberaanval",
-    "Datalek",
-    "Kort",
-    "Overname",
-    "Privacy"
+    "Maatschappij",
+    "Overheid"
    ]
   },
   {
