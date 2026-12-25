@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:59:19.149Z",
+ "updated": "2026-12-25T19:38:49.054Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -1661,153 +1661,6 @@
    ]
   },
   {
-   "source": "Digitale Overheid",
-   "title": "Onderzoek naar taalmodellen binnen de OmgevingsChat",
-   "link": "https://www.digitaleoverheid.nl/nieuws/onderzoek-naar-taalmodellen-binnen-de-omgevingschat/",
-   "date": "2026-12-23T09:22:11.000Z",
-   "desc": "Kunnen open en Europese taalmodellen complexe juridische vragen beantwoorden? Recent onderzoek naar de OmgevingsChat laat zien welke mogelijkheden er daarvoor zijn.",
-   "cats": [
-    "Nieuws",
-    "AI (Artificial Intelligence)",
-    "NDS",
-    "onderzoek",
-    "taalmodellen"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Herken en voorkom spionage via nepaccounts",
-   "link": "https://www.digitaleoverheid.nl/nieuws/herken-en-voorkom-spionage-via-nepaccounts/",
-   "date": "2026-12-22T09:21:06.000Z",
-   "desc": "Ook medewerkers van overheidsorganisaties kunnen doelwit zijn van online spionage. Bureau BVA Rijk geeft enkele praktische tips om verdachte contacten te herkennen.",
-   "cats": [
-    "Nieuws",
-    "BVA",
-    "nepaccounts",
-    "online spionage"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Hoe krijg je digitale ethiek van beleid naar de werkvloer?",
-   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-krijg-je-digitale-ethiek-van-beleid-naar-de-werkvloer/",
-   "date": "2026-12-21T08:07:11.000Z",
-   "desc": "De gemeente Utrecht, de Nationale Politie en Provincie Zuid-Holland delen hun ervaringen met digitale ethiek. Welke lessen kunnen andere overheden hieruit trekken?",
-   "cats": [
-    "Nieuws",
-    "digitaal vakmanschap",
-    "Digitale Ethiek",
-    "publieke waarden"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Overheden sluiten deals onder NDS-vlag",
-   "link": "https://www.digitaleoverheid.nl/nieuws/overheden-sluiten-deals-onder-nds-vlag/",
-   "date": "2026-12-18T14:29:41.000Z",
-   "desc": "De Rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners willen samen deals sluiten om digitalisering binnen de overheid te versnellen.",
-   "cats": [
-    "NDS nieuws",
-    "Nieuws",
-    "1 overheid",
-    "Nathan Ducastel",
-    "NDS",
-    "Nederlandse Digitaliseringsstrategie",
-    "Willemijn Aerdts"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Hoe verder na 5 jaar programma Open Overheid?",
-   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-verder-na-5-jaar-programma-open-overheid/",
-   "date": "2026-12-16T10:17:46.000Z",
-   "desc": "Na 5 jaar stopt het programma Open Overheid. Overheidsorganisaties bouwen verder aan een betere informatiehuishouding en openbaarmaking van overheidsinformatie.",
-   "cats": [
-    "Nieuws",
-    "Actieve openbaarmaking",
-    "Archiefwet",
-    "archiefwet 2026",
-    "Digitale informatievoorziening",
-    "informatiehuishouding",
-    "open overheid",
-    "Programma Open Overheid",
-    "RDDI",
-    "wet open overheid"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Van tijdbesparende technologie naar concrete tijdwinst",
-   "link": "https://www.digitaleoverheid.nl/cio-rijk/van-tijdbesparende-technologie-naar-concrete-tijdwinst/",
-   "date": "2026-12-16T08:51:55.000Z",
-   "desc": "Hoe kan de overheid met technologie concrete tijdwinst boeken? Tijdens het CIO-café stonden procesvereenvoudiging, automatisering en de rol van CIO-offices centraal.",
-   "cats": [
-    "CIO Rijk",
-    "CIO-café",
-    "CIO-stelsel",
-    "Digicampus",
-    "digitalisering",
-    "Innovatie",
-    "Procesautomatisering",
-    "RPA",
-    "SSC-ICT",
-    "Uitvoering van Beleid",
-    "uitvoeringsorganisaties"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Gevoelige gesprekken omzetten naar tekst, zonder big tech",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/gevoelige-gesprekken-omzetten-naar-tekst-zonder-big-tech/",
-   "date": "2026-12-15T09:46:30.000Z",
-   "desc": "TINA helpt overheidsorganisaties die gesprekken veilig willen omzetten van spraak naar een verslag zonder afhankelijkheid van big tech.",
-   "cats": [
-    "Achtergrond"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "NL Wallet: van ontwikkeling naar praktijk",
-   "link": "https://www.digitaleoverheid.nl/nieuws/nl-wallet-van-ontwikkeling-naar-praktijk/",
-   "date": "2026-12-14T08:36:47.000Z",
-   "desc": "Hoe kunnen professionals de NL Wallet gebruiken in hun dagelijkse werk? Een praktijktest in de zorg richt zich op digitaal identificeren, inloggen en ondertekenen.",
-   "cats": [
-    "Nieuws",
-    "Dezi",
-    "eIDAS",
-    "NL Wallet",
-    "praktijk"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "De PQC-transitie: “We hebben nog maar een paar jaar”",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/de-pqc-transitie-we-hebben-nog-maar-een-paar-jaar/",
-   "date": "2026-12-11T09:52:45.000Z",
-   "desc": "De overstap naar quantumveilige cryptografie is urgent. Tijdens een bijeenkomst in Den Haag deelden experts ontwikkelingen én tips rondom Post-Quantum Cryptografie.",
-   "cats": [
-    "Achtergrond",
-    "PQC",
-    "PQC-transitie",
-    "quantumcomputer",
-    "Quantumveilige cryptografie",
-    "weerbaarheid"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Digitalisering in 2026: dit waren onze hoogtepunten",
-   "link": "https://www.digitaleoverheid.nl/nieuws/digitalisering-in-2026-dit-waren-onze-hoogtepunten/",
-   "date": "2026-12-10T17:10:04.000Z",
-   "desc": "Van cyberveiligheid tot de opmars van AI, en meer aandacht voor digitale autonomie. In 2026 gebeurde er genoeg op het gebied van digitalisering bij de overheid.",
-   "cats": [
-    "Nieuws",
-    "2026",
-    "digitalisering",
-    "ontwikkelingen"
-   ]
-  },
-  {
    "source": "Binnenlands Bestuur",
    "title": "Raad van State verduidelijkt aanpak van Woo-misbruik",
    "link": "https://www.binnenlandsbestuur.nl/digitaal/raad-van-state-verduidelijkt-aanpak-van-woo-misbruik",
@@ -2195,6 +2048,23 @@
    "cats": [
     "Wmo",
     "eigen bijdrage"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Koning Willem-Alexander waarschuwt voor risico's ai",
+   "link": "https://www.computable.nl/2026/12/25/koning-willem-alexander-waarschuwt-voor-risicos-ai/",
+   "date": "2026-12-25T19:06:55.000Z",
+   "desc": "Koning Willem-Alexander maakt zich zorgen over de snelle opmars van kunstmatige intelligentie (ai). In zijn kersttoespraak waarschuwde hij vrijdagmiddag voor de gevolgen van intelligente machines die mensen op steeds meer terreinen overtreffen. De koning pleit voor ‘responsible ai’.",
+   "cats": [
+    "Security & Risk",
+    "IT Governance",
+    "IT Governance & Control",
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "Overheid",
+    "AI",
+    "ethiek"
    ]
   },
   {
