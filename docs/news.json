@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:38:49.054Z",
+ "updated": "2026-12-28T13:58:52.232Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -1661,6 +1661,164 @@
    ]
   },
   {
+   "source": "Digitale Overheid",
+   "title": "Onderzoek naar taalmodellen binnen de OmgevingsChat",
+   "link": "https://www.digitaleoverheid.nl/nieuws/onderzoek-naar-taalmodellen-binnen-de-omgevingschat/",
+   "date": "2026-12-23T09:22:11.000Z",
+   "desc": "Kunnen open en Europese taalmodellen complexe juridische vragen beantwoorden? Recent onderzoek naar de OmgevingsChat laat zien welke mogelijkheden er daarvoor zijn.",
+   "cats": [
+    "Nieuws",
+    "AI (Artificial Intelligence)",
+    "NDS",
+    "onderzoek",
+    "taalmodellen"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Herken en voorkom spionage via nepaccounts",
+   "link": "https://www.digitaleoverheid.nl/nieuws/herken-en-voorkom-spionage-via-nepaccounts/",
+   "date": "2026-12-22T09:21:06.000Z",
+   "desc": "Ook medewerkers van overheidsorganisaties kunnen doelwit zijn van online spionage. Bureau BVA Rijk geeft enkele praktische tips om verdachte contacten te herkennen.",
+   "cats": [
+    "Nieuws",
+    "BVA",
+    "nepaccounts",
+    "online spionage"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Hoe krijg je digitale ethiek van beleid naar de werkvloer?",
+   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-krijg-je-digitale-ethiek-van-beleid-naar-de-werkvloer/",
+   "date": "2026-12-21T08:07:11.000Z",
+   "desc": "De gemeente Utrecht, de Nationale Politie en Provincie Zuid-Holland delen hun ervaringen met digitale ethiek. Welke lessen kunnen andere overheden hieruit trekken?",
+   "cats": [
+    "Nieuws",
+    "digitaal vakmanschap",
+    "Digitale Ethiek",
+    "publieke waarden"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Overheden sluiten deals onder NDS-vlag",
+   "link": "https://www.digitaleoverheid.nl/nieuws/overheden-sluiten-deals-onder-nds-vlag/",
+   "date": "2026-12-18T14:29:41.000Z",
+   "desc": "De Rijksoverheid, gemeenten, provincies, waterschappen en publieke dienstverleners willen samen deals sluiten om digitalisering binnen de overheid te versnellen.",
+   "cats": [
+    "NDS nieuws",
+    "Nieuws",
+    "1 overheid",
+    "Nathan Ducastel",
+    "NDS",
+    "Nederlandse Digitaliseringsstrategie",
+    "Willemijn Aerdts"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Hoe verder na 5 jaar programma Open Overheid?",
+   "link": "https://www.digitaleoverheid.nl/nieuws/hoe-verder-na-5-jaar-programma-open-overheid/",
+   "date": "2026-12-16T10:17:46.000Z",
+   "desc": "Na 5 jaar stopt het programma Open Overheid. Overheidsorganisaties bouwen verder aan een betere informatiehuishouding en openbaarmaking van overheidsinformatie.",
+   "cats": [
+    "Nieuws",
+    "Actieve openbaarmaking",
+    "Archiefwet",
+    "archiefwet 2026",
+    "Digitale informatievoorziening",
+    "informatiehuishouding",
+    "open overheid",
+    "Programma Open Overheid",
+    "RDDI",
+    "wet open overheid"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Van tijdbesparende technologie naar concrete tijdwinst",
+   "link": "https://www.digitaleoverheid.nl/cio-rijk/van-tijdbesparende-technologie-naar-concrete-tijdwinst/",
+   "date": "2026-12-16T08:51:55.000Z",
+   "desc": "Hoe kan de overheid met technologie concrete tijdwinst boeken? Tijdens het CIO-café stonden procesvereenvoudiging, automatisering en de rol van CIO-offices centraal.",
+   "cats": [
+    "CIO Rijk",
+    "CIO-café",
+    "CIO-stelsel",
+    "Digicampus",
+    "digitalisering",
+    "Innovatie",
+    "Procesautomatisering",
+    "RPA",
+    "SSC-ICT",
+    "Uitvoering van Beleid",
+    "uitvoeringsorganisaties"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Gevoelige gesprekken omzetten naar tekst, zonder big tech",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/gevoelige-gesprekken-omzetten-naar-tekst-zonder-big-tech/",
+   "date": "2026-12-15T09:46:30.000Z",
+   "desc": "TINA helpt overheidsorganisaties die gesprekken veilig willen omzetten van spraak naar een verslag zonder afhankelijkheid van big tech.",
+   "cats": [
+    "Achtergrond"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "NL Wallet: van ontwikkeling naar praktijk",
+   "link": "https://www.digitaleoverheid.nl/nieuws/nl-wallet-van-ontwikkeling-naar-praktijk/",
+   "date": "2026-12-14T08:36:47.000Z",
+   "desc": "Hoe kunnen professionals de NL Wallet gebruiken in hun dagelijkse werk? Een praktijktest in de zorg richt zich op digitaal identificeren, inloggen en ondertekenen.",
+   "cats": [
+    "Nieuws",
+    "Dezi",
+    "eIDAS",
+    "NL Wallet",
+    "praktijk"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "De PQC-transitie: “We hebben nog maar een paar jaar”",
+   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/de-pqc-transitie-we-hebben-nog-maar-een-paar-jaar/",
+   "date": "2026-12-11T09:52:45.000Z",
+   "desc": "De overstap naar quantumveilige cryptografie is urgent. Tijdens een bijeenkomst in Den Haag deelden experts ontwikkelingen én tips rondom Post-Quantum Cryptografie.",
+   "cats": [
+    "Achtergrond",
+    "PQC",
+    "PQC-transitie",
+    "quantumcomputer",
+    "Quantumveilige cryptografie",
+    "weerbaarheid"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
+   "title": "Digitalisering in 2026: dit waren onze hoogtepunten",
+   "link": "https://www.digitaleoverheid.nl/nieuws/digitalisering-in-2026-dit-waren-onze-hoogtepunten/",
+   "date": "2026-12-10T17:10:04.000Z",
+   "desc": "Van cyberveiligheid tot de opmars van AI, en meer aandacht voor digitale autonomie. In 2026 gebeurde er genoeg op het gebied van digitalisering bij de overheid.",
+   "cats": [
+    "Nieuws",
+    "2026",
+    "digitalisering",
+    "ontwikkelingen"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
+   "title": "Gemeenteraad mag vanaf 1 januari digitaal vergaderen, maar alleen bij uitzondering",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeenteraad-mag-vanaf-1-januari-digitaal-vergaderen",
+   "date": "2026-12-28T12:00:00.000Z",
+   "desc": "Vanaf vrijdag 1 januari treden er een reeks nieuwe wetten in werking. Die hebben gevolgen voor het decentraal bestuur. Deze week brengt Binnenlands Bestuur een serie nieuwsartikelen over de gevolgen van deze nieuwe wetten. Vandaag: De Wet digitaal vergaderen decentrale overheden.",
+   "cats": [
+    "digitaal",
+    "informatiehuishouding"
+   ]
+  },
+  {
    "source": "Binnenlands Bestuur",
    "title": "Raad van State verduidelijkt aanpak van Woo-misbruik",
    "link": "https://www.binnenlandsbestuur.nl/digitaal/raad-van-state-verduidelijkt-aanpak-van-woo-misbruik",
@@ -1914,17 +2072,6 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Burgers krijgen vaak geen antwoord op verzoek inzage, klaagt AP",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/burgers-krijgen-vaak-geen-antwoord-op-verzoek-inzage",
-   "date": "2026-12-10T09:39:44.000Z",
-   "desc": "Als burgers willen weten welke gegevens van hen worden bewaard, krijgen ze te vaak geen antwoord van de overheid of van het bedrijf waar ze zo’n inzageverzoek doen. Dat constateert de Autoriteit Persoonsgegevens (AP). De privacytoezichthouder wil daar de komende tijd scherper op controleren.",
-   "cats": [
-    "digitaal",
-    "open overheid"
-   ]
-  },
-  {
    "source": "Gemeente.nu",
    "title": "Veranderingen per 1 januari 2027",
    "link": "https://www.gemeente.nu/sociaal/veranderingen-per-1-januari-2027/",
@@ -2052,6 +2199,21 @@
   },
   {
    "source": "Computable",
+   "title": "De tien meest gelezen artikelen op Computable.nl in 2026",
+   "link": "https://www.computable.nl/2026/12/28/de-tien-meest-gelezen-artikelen-op-computable-nl-in-2026/",
+   "date": "2026-12-28T06:15:00.000Z",
+   "desc": "ASML domineert de lijst van meest gelezen artikelen op Computable.nl in 2026. De reorganisatie bij de chipmachinefabrikant, de opkomst van een potentiële concurrent en de ambitieuze plannen van Elon Musk hielden de gemoederen bezig. Dit zijn de tien best gelezen artikelen.",
+   "cats": [
+    "IT Strategy & Governance",
+    "Cloud & Infrastructure",
+    "Data & AI",
+    "Logistiek",
+    "Overheid",
+    "Security & Risk"
+   ]
+  },
+  {
+   "source": "Computable",
    "title": "Koning Willem-Alexander waarschuwt voor risico's ai",
    "link": "https://www.computable.nl/2026/12/25/koning-willem-alexander-waarschuwt-voor-risicos-ai/",
    "date": "2026-12-25T19:06:55.000Z",
@@ -2097,22 +2259,6 @@
     "Overheid",
     "Security & Risk",
     "DigiD"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "China dreigt met exportstop zeldzame aardmetalen om Amerikaanse chipwet",
-   "link": "https://www.computable.nl/2026/12/23/china-dreigt-met-exportstop-zeldzame-aardmetalen-om-amerikaanse-chipwet/",
-   "date": "2026-12-23T18:09:16.000Z",
-   "desc": "China overweegt de export naar de VS stil te leggen van zeldzame aardmetalen en andere grondstoffen zoals kritieke mineralen die belangrijk zijn voor de tech-sector. De regering in Beijing zal zeker reageren op nieuwe Amerikaanse beperkingen voor de levering van geavanceerde chiptechnologie.",
-   "cats": [
-    "IT Strategy & Governance",
-    "Cloud & Infrastructure",
-    "IT Industry news",
-    "Overheid",
-    "China",
-    "Chips",
-    "geopolitiek"
    ]
   },
   {
@@ -3135,7 +3281,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Actief misbruik zero-day kwetsbaarheid in Google Chrome V8 - update nu",
+   "title": "Actief misbruik zero-day kwetsbaarheid in Google Chrome V8: update nu",
    "link": "https://www.ncsc.nl/alerts/actief-misbruik-zero-day-kwetsbaarheid-in-google-chrome-v8-update-nu",
    "date": "2026-09-09T12:01:05.000Z",
    "desc": "Er is een zero-day kwetsbaarheid gevonden in de V8 JavaScript engine van Google Chrome. Deze kwetsbaarheid, bekend als CVE-2026-87491, wordt actief misbruikt en kan ernstige schade veroorzaken. Het NCSC adviseert om de nieuwste updates van Google Chrome zo snel mogelijk te installeren.",
@@ -3175,7 +3321,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Kwetsbaarheden in Google Chrome – voer updates uit",
+   "title": "Kwetsbaarheden in Google Chrome: voer updates uit",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-google-chrome-voer-updates-uit",
    "date": "2026-09-04T14:05:05.000Z",
    "desc": "Er zijn meerdere kwetsbaarheden gevonden in Google Chrome, specifiek in versie 152.0.7977.82. Deze kwetsbaarheden, waaronder CVE-2026-85042 en CVE-2026-85047, betreffen verschillende onderdelen van de browser. Het advies is om de nieuwste updates van Google Chrome zo snel mogelijk te installeren en zo de risico’s te beperken.",
@@ -3362,7 +3508,7 @@
    "title": "Kwetsbaarheid in macOS Screen Sharing",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-macos-screen-sharing",
    "date": "2026-08-13T08:44:00.000Z",
-   "desc": "",
+   "desc": "In deze alert lees je over actief misbruik van een kwetsbaarheid (CVE-2026-65400) in macOS Screen Sharing applicaties. Het gaat om macOS versies Sequoia 15.7.9, Sonoma 14.8.9 en Tahoe 26.6.1.",
    "cats": []
   },
   {
@@ -3546,7 +3692,7 @@
    "title": "Ontwikkeling in Ivanti Sentry kwetsbaarheid",
    "link": "https://www.ncsc.nl/alerts/ontwikkeling-in-ivanti-sentry-kwetsbaarheid",
    "date": "2026-06-11T15:59:55.000Z",
-   "desc": "",
+   "desc": "In deze alert lees je over twee ernstige kwetsbaarheden in Ivanti Sentry. Een publiekelijk verschenen blogpost verhoogt de kans op misbruik.",
    "cats": []
   },
   {
