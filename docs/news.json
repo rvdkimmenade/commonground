@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:58:52.232Z",
+ "updated": "2026-12-28T23:44:53.748Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -2195,6 +2195,19 @@
    "cats": [
     "Wmo",
     "eigen bijdrage"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Overheid achter het stuur van de digitale snelweg? Beter van niet",
+   "link": "https://www.computable.nl/2026/12/28/overheid-achter-het-stuur-van-de-digitale-snelweg-beter-van-niet/",
+   "date": "2026-12-28T16:00:00.000Z",
+   "desc": "De discussie over wie de baas moet zijn over onze digitale snelwegen laait voortdurend op. Voorstanders van overheidsbeheer trekken graag de vergelijking met het wegennet.",
+   "cats": [
+    "IT Strategy & Governance",
+    "Cloud & Infrastructure",
+    "Overheid",
+    "Infrastructuur"
    ]
   },
   {
