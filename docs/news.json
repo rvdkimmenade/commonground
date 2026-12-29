@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:44:53.748Z",
+ "updated": "2026-12-29T13:22:43.255Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -1662,6 +1662,21 @@
   },
   {
    "source": "Digitale Overheid",
+   "title": "3 nieuwe hulpmiddelen voor gemeenten",
+   "link": "https://www.digitaleoverheid.nl/nieuws/3-nieuwe-hulpmiddelen-voor-gemeenten/",
+   "date": "2026-12-29T09:27:28.000Z",
+   "desc": "De VNG helpt gemeenten op weg bij diverse vraagstukken. Van het beveiligen van verkeerslichten en gemalen tot een weerbare organisatie en nieuwe archiefregelgeving.",
+   "cats": [
+    "Nieuws",
+    "Archiefwet",
+    "hulpmiddelen",
+    "informatiebeveiliging",
+    "leren en ontwikkelen",
+    "VNG"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
    "title": "Onderzoek naar taalmodellen binnen de OmgevingsChat",
    "link": "https://www.digitaleoverheid.nl/nieuws/onderzoek-naar-taalmodellen-binnen-de-omgevingschat/",
    "date": "2026-12-23T09:22:11.000Z",
@@ -1792,19 +1807,6 @@
     "quantumcomputer",
     "Quantumveilige cryptografie",
     "weerbaarheid"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "Digitalisering in 2026: dit waren onze hoogtepunten",
-   "link": "https://www.digitaleoverheid.nl/nieuws/digitalisering-in-2026-dit-waren-onze-hoogtepunten/",
-   "date": "2026-12-10T17:10:04.000Z",
-   "desc": "Van cyberveiligheid tot de opmars van AI, en meer aandacht voor digitale autonomie. In 2026 gebeurde er genoeg op het gebied van digitalisering bij de overheid.",
-   "cats": [
-    "Nieuws",
-    "2026",
-    "digitalisering",
-    "ontwikkelingen"
    ]
   },
   {
@@ -2199,6 +2201,36 @@
   },
   {
    "source": "Computable",
+   "title": "Kort: Betaalverkeer gemeenten plat na cyberaanval, Twentse glasvezelfabriek in Italiaanse handen (en meer)",
+   "link": "https://www.computable.nl/2026/12/29/kort-betaalverkeer-gemeenten-plat-na-cyberaanval-twentse-glasvezelfabriek-in-italiaanse-handen-en-meer/",
+   "date": "2026-12-29T11:01:38.000Z",
+   "desc": "In dit nieuwsoverzicht: Security-incident bij BNG Bank verstoort gemeentelijke betalingen, betaalapp Tikkie bereikt elf miljoen gebruikers, Prysmian koopt glasvezelactiviteiten TKH, PaperCut brengt noodpatch uit na ai-aanvallen, en Indiase ict-sector ziet overnamewaarde bijna verdrievoudigd.",
+   "cats": [
+    "Security & Risk",
+    "Data & AI",
+    "Overheid"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Bartiméus wil uitzondering op verbod Meta-bril voor slechtzienden",
+   "link": "https://www.computable.nl/2026/12/29/bartimeus-wil-uitzondering-op-verbod-meta-bril-voor-slechtzienden/",
+   "date": "2026-12-29T09:09:03.000Z",
+   "desc": "Het Bartiméus Fonds, organisatie voor blinden en slechtzienden, betreurt het verbod in Nederland op de verkoop van Meta’s slimme camerabril. De uitspraak van de rechtbank Amsterdam blijkt een klap in het gezicht van veel mensen met een visuele beperking.",
+   "cats": [
+    "IT Strategy & Governance",
+    "AI Governance",
+    "Data & AI",
+    "Data & AI Governance",
+    "IT Governance & Control",
+    "Overheid",
+    "Security & Risk",
+    "Privacy",
+    "Rechtszaak"
+   ]
+  },
+  {
+   "source": "Computable",
    "title": "Overheid achter het stuur van de digitale snelweg? Beter van niet",
    "link": "https://www.computable.nl/2026/12/28/overheid-achter-het-stuur-van-de-digitale-snelweg-beter-van-niet/",
    "date": "2026-12-28T16:00:00.000Z",
@@ -2427,6 +2459,14 @@
     "Maatschappij",
     "Overheid"
    ]
+  },
+  {
+   "source": "NCSC",
+   "title": "In het nieuws: verstoring digitale diensten Nederlandse banken",
+   "link": "https://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken",
+   "date": "2026-12-29T13:17:27.000Z",
+   "desc": "Sinds maandag 28 december kampen verschillende Nederlandse banken met verstoringen van hun digitale dienstverlening. Als gevolg hiervan kunnen klanten tijdelijk geen gebruikmaken van bepaalde digitale diensten, zoals het inzien van hun spaarrekening of het uitvoeren van betalingen. Het Nationaal Cyber Security Centrum (NCSC) staat in nauw contact met betrokken partijen en onderzoekt de situatie. V",
+   "cats": []
   },
   {
    "source": "NCSC",
