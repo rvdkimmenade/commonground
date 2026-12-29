@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:22:43.255Z",
+ "updated": "2026-12-29T21:06:14.848Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -1811,6 +1811,17 @@
   },
   {
    "source": "Binnenlands Bestuur",
+   "title": "Provincie Zuid-Holland voorlopig tegen grote AI-fabriek in haven",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/zuid-holland-voorlopig-tegen-grote-ai-fabriek-in-haven",
+   "date": "2026-12-29T13:24:38.000Z",
+   "desc": "Het Nederlandse bedrijf VOLT heeft plannen om op een braakliggend terrein van 10 hectare in de Rotterdamse haven een 'gigafabriek' te bouwen vol met computerchips die AI-berekeningen uitvoeren. Volgens het dagelijks provinciebestuur past dat echter niet binnen de regels die in Zuid-Holland gelden voor het ruimtegebruik.",
+   "cats": [
+    "digitaal",
+    "kunstmatige intelligentie"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
    "title": "Gemeenteraad mag vanaf 1 januari digitaal vergaderen, maar alleen bij uitzondering",
    "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeenteraad-mag-vanaf-1-januari-digitaal-vergaderen",
    "date": "2026-12-28T12:00:00.000Z",
@@ -2208,7 +2219,16 @@
    "cats": [
     "Security & Risk",
     "Data & AI",
-    "Overheid"
+    "Overheid",
+    "Apps",
+    "Cyberaanval",
+    "Fintech",
+    "Kabel",
+    "Kort",
+    "Overname",
+    "Patch",
+    "Phishing",
+    "security"
    ]
   },
   {
@@ -2459,6 +2479,22 @@
     "Maatschappij",
     "Overheid"
    ]
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in Papercut MF en NG: update zo snel mogelijk",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-papercut-mf-en-ng-update-zo-snel-mogelijk",
+   "date": "2026-12-29T16:10:22.000Z",
+   "desc": "Er zijn meerdere kwetsbaarheden gevonden in PaperCut MF en PaperCut NG, waaronder CVE-2026-160619 en CVE-2026-160620 met een hoge risicoscore van 9,2. Volgens het Nationaal Cyber Security Centrum (NCSC) is de kans op misbruik medium en de mogelijke schade hoog. Het advies is om de beveiligingsupdates van PaperCut zo snel mogelijk te installeren.",
+   "cats": []
+  },
+  {
+   "source": "NCSC",
+   "title": "Kwetsbaarheden in HaloPSA software voor IT-dienstverleners: update nu",
+   "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu",
+   "date": "2026-12-29T15:36:22.000Z",
+   "desc": "Er zijn twee kwetsbaarheden gevonden in HaloPSA, software die IT-dienstverleners gebruiken voor ticketafhandeling, facturatie en klantbeheer. De kwetsbaarheden hebben de kenmerken CVE-2026-160777 en CVE-2026-160778. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de eerste als een ernstige kwetsbaarheid met een risico score van 9.3, die actief wordt misbruikt. De tweede kwetsbaarheid heeft ",
+   "cats": []
   },
   {
    "source": "NCSC",
