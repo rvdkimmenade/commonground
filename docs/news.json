@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:06:14.848Z",
+ "updated": "2026-12-30T12:38:07.904Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -1662,6 +1662,20 @@
   },
   {
    "source": "Digitale Overheid",
+   "title": "Routekaart digitale autonomie: stappen naar actie",
+   "link": "https://www.digitaleoverheid.nl/nieuws-nds/routekaart-digitale-autonomie-stappen-naar-actie/",
+   "date": "2026-12-30T09:46:24.000Z",
+   "desc": "De routekaart digitale autonomie helpt overheidsorganisaties om minder afhankelijk te worden van techbedrijven en uiterlijk eind 2027 een eigen actieplan te hebben.",
+   "cats": [
+    "NDS nieuws",
+    "digitale autonomie",
+    "digitale soevereiniteit",
+    "NDS",
+    "Routekaart Digitale Autonomie"
+   ]
+  },
+  {
+   "source": "Digitale Overheid",
    "title": "3 nieuwe hulpmiddelen voor gemeenten",
    "link": "https://www.digitaleoverheid.nl/nieuws/3-nieuwe-hulpmiddelen-voor-gemeenten/",
    "date": "2026-12-29T09:27:28.000Z",
@@ -1792,21 +1806,6 @@
     "eIDAS",
     "NL Wallet",
     "praktijk"
-   ]
-  },
-  {
-   "source": "Digitale Overheid",
-   "title": "De PQC-transitie: “We hebben nog maar een paar jaar”",
-   "link": "https://www.digitaleoverheid.nl/achtergrondartikelen/de-pqc-transitie-we-hebben-nog-maar-een-paar-jaar/",
-   "date": "2026-12-11T09:52:45.000Z",
-   "desc": "De overstap naar quantumveilige cryptografie is urgent. Tijdens een bijeenkomst in Den Haag deelden experts ontwikkelingen én tips rondom Post-Quantum Cryptografie.",
-   "cats": [
-    "Achtergrond",
-    "PQC",
-    "PQC-transitie",
-    "quantumcomputer",
-    "Quantumveilige cryptografie",
-    "weerbaarheid"
    ]
   },
   {
@@ -2074,17 +2073,6 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Vijftig VNG' ers gaan dagelijks werken met digitaal autonome werkplek",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/vijftig-vng-ers-testen-digitaal-autonome-werkplek",
-   "date": "2026-12-11T09:51:14.000Z",
-   "desc": "Zo’n vijftig medewerkers van de Vereniging van Nederlandse Gemeenten (VNG) gaan dagelijks werken op een laptop met DAWO en MijnBureau. De proef loopt tot en met juni 2027. Nathan Ducastel, directeur-bestuurder van VNG Realisatie, doet ook mee. Hij kreeg de eerste laptop op 10 december bij de afsluiting van de OneGOV-hackathon.",
-   "cats": [
-    "digitaal",
-    "autonomie"
-   ]
-  },
-  {
    "source": "Gemeente.nu",
    "title": "Veranderingen per 1 januari 2027",
    "link": "https://www.gemeente.nu/sociaal/veranderingen-per-1-januari-2027/",
@@ -2212,6 +2200,52 @@
   },
   {
    "source": "Computable",
+   "title": "AcICT: VWS negeert belangrijkste adviezen voor digitalisering zorg",
+   "link": "https://www.computable.nl/2026/12/30/acict-vws-negeert-belangrijkste-adviezen-voor-digitalisering-zorg/",
+   "date": "2026-12-30T10:33:28.000Z",
+   "desc": "Het ministerie van Volksgezondheid, Welzijn en Sport (VWS) gaat domweg door met de ict-aanpak die volgens het Adviescollege ICT-toetsing (AcICT) nauwelijks resultaat oplevert.",
+   "cats": [
+    "Zorg",
+    "IT Strategy & Governance",
+    "Overheid",
+    "data-uitwisseling",
+    "digitale zorg",
+    "e-government",
+    "IT Governance"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Alerts voor gebruikers van HaloPSA",
+   "link": "https://www.computable.nl/2026/12/30/alerts-voor-gebruikers-van-halopsa/",
+   "date": "2026-12-30T09:50:00.000Z",
+   "desc": "Vlak voor het eind van het jaar adviseert het Nationaal Cyber Security Centrum (NCSC) nog snel updates te doen die twee kwetsbaarheden in Halo Service Solutions oplossen. It-dienstverleners gebruiken de HaloPSA-software voor ticketafhandeling, facturatie en klantbeheer.",
+   "cats": [
+    "Security & Risk",
+    "Overheid",
+    "Cyberaanval",
+    "Datalek",
+    "updates"
+   ]
+  },
+  {
+   "source": "Computable",
+   "title": "Oorzaak cyberincidenten bij banken nog niet duidelijk",
+   "link": "https://www.computable.nl/2026/12/30/oorzaak-cyberincidenten-bij-banken-nog-niet-duidelijk/",
+   "date": "2026-12-30T06:15:00.000Z",
+   "desc": "JBoss, een softwareplatform van Red Hat, speelt mogelijk een rol bij de problemen die deze week meerdere banken in Nederland maar ook daarbuiten hebben getroffen.",
+   "cats": [
+    "IT Industry news",
+    "IT Strategy & Governance",
+    "Overheid",
+    "Security & Risk",
+    "banken",
+    "Beveiligingslek",
+    "Cyberaanval"
+   ]
+  },
+  {
+   "source": "Computable",
    "title": "Kort: Betaalverkeer gemeenten plat na cyberaanval, Twentse glasvezelfabriek in Italiaanse handen (en meer)",
    "link": "https://www.computable.nl/2026/12/29/kort-betaalverkeer-gemeenten-plat-na-cyberaanval-twentse-glasvezelfabriek-in-italiaanse-handen-en-meer/",
    "date": "2026-12-29T11:01:38.000Z",
@@ -2278,52 +2312,25 @@
    ]
   },
   {
-   "source": "Computable",
-   "title": "Koning Willem-Alexander waarschuwt voor risico's ai",
-   "link": "https://www.computable.nl/2026/12/25/koning-willem-alexander-waarschuwt-voor-risicos-ai/",
-   "date": "2026-12-25T19:06:55.000Z",
-   "desc": "Koning Willem-Alexander maakt zich zorgen over de snelle opmars van kunstmatige intelligentie (ai). In zijn kersttoespraak waarschuwde hij vrijdagmiddag voor de gevolgen van intelligente machines die mensen op steeds meer terreinen overtreffen. De koning pleit voor ‘responsible ai’.",
+   "source": "AG Connect",
+   "title": "Centraal Toegangspunt Data: hoe open kan Nederland nog zijn?",
+   "link": "https://www.agconnect.nl/maatschappij/overheid/centraal-toegangspunt-data-hoe-open-kan-nederland-nog-zijn",
+   "date": "2026-12-30T12:15:04.000Z",
+   "desc": "Rijkswaterstaat biedt één toegangspunt tot data, metadata en datadiensten.",
    "cats": [
-    "Security & Risk",
-    "IT Governance",
-    "IT Governance & Control",
-    "IT Industry news",
-    "IT Strategy & Governance",
-    "Overheid",
-    "AI",
-    "ethiek"
+    "Maatschappij",
+    "Overheid"
    ]
   },
   {
-   "source": "Computable",
-   "title": "Van Zero Trust tot NIS2: dit zijn onze praktische usecases voor it-professionals",
-   "link": "https://www.computable.nl/2026/12/24/van-zero-trust-tot-nis2-dit-zijn-onze-praktische-usecases-voor-it-professionals/",
-   "date": "2026-12-24T16:00:00.000Z",
-   "desc": "Hoe bescherm je bedrijfsgegevens tegen cyberaanvallen? Wat kan ai betekenen voor je securityteam? En hoe zorg je dat jouw organisatie voldoet aan de eisen van NIS2? It-professionals staan dagelijks voor complexe uitdagingen. De usecases van Computable helpen je vooruit.",
+   "source": "AG Connect",
+   "title": "Defensie zoekt IT’ers voor een tweede baan als reservist",
+   "link": "https://www.agconnect.nl/maatschappij/overheid/defensie-zoekt-iters-voor-een-tweede-baan-als-reservist",
+   "date": "2026-12-30T10:31:36.000Z",
+   "desc": "‘Een reservist is eigenlijk de ideale werknemer’",
    "cats": [
-    "IT Strategy & Governance",
-    "Cloud & Infrastructure",
-    "Data & AI",
-    "Digitale werkplek",
-    "Financiële dienstverlening",
-    "Industry & OT",
-    "Logistiek",
-    "Onderwijs",
-    "Overheid",
-    "Security & Risk",
-    "Software & Development"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Overname Solvinity opnieuw bij rechter: DigiD blijft in onzekerheid",
-   "link": "https://www.computable.nl/2026/12/24/overname-solvinity-opnieuw-bij-rechter-digid-blijft-in-onzekerheid/",
-   "date": "2026-12-24T16:00:00.000Z",
-   "desc": "De overname van Solvinity - het Amsterdamse bedrijf dat het DigiD-platform ondersteunt - door het Amerikaanse Kyndryl is nog steeds niet definitief van de baan. Want de voorgenomen transactie blijkt opnieuw bij de rechter te liggen.",
-   "cats": [
-    "Overheid",
-    "Security & Risk",
-    "DigiD"
+    "Maatschappij",
+    "Overheid"
    ]
   },
   {
@@ -2682,7 +2689,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Kwetsbaarheden in PAN-OS van Palo Alto Networks: Neem maatregelen",
+   "title": "Kwetsbaarheden in PAN-OS van Palo Alto Networks: neem maatregelen",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-pan-os-van-palo-alto-networks-neem-maatregelen",
    "date": "2026-12-10T15:12:01.000Z",
    "desc": "In de PAN-OS-software van Palo Alto Networks zijn twee kwetsbaarheden aangetroffen die betrekking hebben op PA-Series- en VM-Series-firewalls en Panorama-managementplatforms. De kwetsbaarheden hebben een CVSS-score van respectievelijk 8,3 en 8,6. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik als gemiddeld en de mogelijke schade als hoog. Er zijn inmiddels pogingen tot ",
@@ -2770,7 +2777,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Kwetsbaarheden in TeamViewer Remote, Tensor en ONE clients, update nu",
+   "title": "Kwetsbaarheden in TeamViewer Remote, Tensor en ONE clients: update nu",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-teamviewer-remote-tensor-en-one-clients-update-nu",
    "date": "2026-12-07T13:50:17.000Z",
    "desc": "Er zijn meerdere kwetsbaarheden gevonden in TeamViewer Remote, Tensor en ONE clients. Deze kwetsbaarheden maken het mogelijk dat een aanvaller van buitenaf zonder inloggegevens de controle over het systeem kan krijgen. De kans op misbruik is gemiddeld, maar de mogelijke schade is groot.",
@@ -2778,7 +2785,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Kwetsbaarheden in Veeam Backup & Replication, update nu",
+   "title": "Kwetsbaarheden in Veeam Backup & Replication: update nu",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-veeam-backup-replication-update-nu",
    "date": "2026-12-07T11:40:26.000Z",
    "desc": "Er zijn meerdere kwetsbaarheden gevonden in Veeam Backup &amp; Replication en gerelateerde producten zoals Veeam Agent voor Linux en Mac. Deze kwetsbaarheden kunnen leiden tot ernstige problemen zoals het uitvoeren van ongewenste acties met hoge rechten. De kans op misbruik wordt als middelmatig beoordeeld en de mogelijke schade als hoog.",
@@ -2786,7 +2793,7 @@
   },
   {
    "source": "NCSC",
-   "title": "Kwetsbaarheden in Zimbra Collaboration Suite, update snel",
+   "title": "Kwetsbaarheden in Zimbra Collaboration Suite: update snel",
    "link": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-zimbra-collaboration-suite-update-snel",
    "date": "2026-12-04T13:46:10.000Z",
    "desc": "Er zijn meerdere kwetsbaarheden gevonden in Zimbra Collaboration Suite, specifiek in versies 10.1.0 tot en met 10.1.21. Deze kwetsbaarheden hebben een gemiddeld risico op misbruik en kunnen leiden tot ernstige schade. Het Nationaal Cyber Security Centrum (NCSC) adviseert om de beschikbare updates zo snel mogelijk te installeren om de risico's te beperken.",
