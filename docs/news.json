@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:38:07.904Z",
+ "updated": "2026-12-30T20:37:00.294Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -1810,6 +1810,17 @@
   },
   {
    "source": "Binnenlands Bestuur",
+   "title": "2026: het jaar van de cyberaanvallen",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/2026-het-jaar-van-de-cyberaanvallen",
+   "date": "2026-12-30T13:00:00.000Z",
+   "desc": "2026 was het jaar van de hackpogingen en digitale aanvallen. Op dit moment kampt de Bank Nederlandse Gemeenten (BNG) met hevige cyberaanvallen - Binnenlands Bestuur houdt u op de hoogte in een liveblog. Begin deze maand was er sprake van een cyberaanval bij Intersolve waardoor minima geen gebruik kunnen maken van gemeentepassen en boodschappenkaarten. Maar ook in oktober gingen preventief veel web",
+   "cats": [
+    "digitaal",
+    "cyberveiligheid"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
    "title": "Provincie Zuid-Holland voorlopig tegen grote AI-fabriek in haven",
    "link": "https://www.binnenlandsbestuur.nl/digitaal/zuid-holland-voorlopig-tegen-grote-ai-fabriek-in-haven",
    "date": "2026-12-29T13:24:38.000Z",
@@ -2062,17 +2073,6 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Hoe de Leidse regio al zes jaar worstelt met boekhoudsoftware",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/hoe-de-leidse-regio-al-jaren-worstelt-met-boekhoudsoftware",
-   "date": "2026-12-11T12:00:00.000Z",
-   "desc": "Het boekhoudprogramma van de samenwerkende gemeenten Leiden, Leiderdorp, Oegstgeest en Zoeterwoude was in 2020 bijna twintig jaar oud. Hoog tijd voor een vervanger dus, vond Servicepunt71 dat de financiële administratie verzorgt voor de Leidse regio. Het nieuwe systeem moest op 1 januari 2022 draaien. Nog altijd zijn boekhoudproblemen niet volledig opgelost. Maar pas vier jaar na de geplande overs",
-   "cats": [
-    "digitaal",
-    "informatiehuishouding"
-   ]
-  },
-  {
    "source": "Gemeente.nu",
    "title": "Veranderingen per 1 januari 2027",
    "link": "https://www.gemeente.nu/sociaal/veranderingen-per-1-januari-2027/",
@@ -2297,21 +2297,6 @@
    ]
   },
   {
-   "source": "Computable",
-   "title": "De tien meest gelezen artikelen op Computable.nl in 2026",
-   "link": "https://www.computable.nl/2026/12/28/de-tien-meest-gelezen-artikelen-op-computable-nl-in-2026/",
-   "date": "2026-12-28T06:15:00.000Z",
-   "desc": "ASML domineert de lijst van meest gelezen artikelen op Computable.nl in 2026. De reorganisatie bij de chipmachinefabrikant, de opkomst van een potentiële concurrent en de ambitieuze plannen van Elon Musk hielden de gemoederen bezig. Dit zijn de tien best gelezen artikelen.",
-   "cats": [
-    "IT Strategy & Governance",
-    "Cloud & Infrastructure",
-    "Data & AI",
-    "Logistiek",
-    "Overheid",
-    "Security & Risk"
-   ]
-  },
-  {
    "source": "AG Connect",
    "title": "Centraal Toegangspunt Data: hoe open kan Nederland nog zijn?",
    "link": "https://www.agconnect.nl/maatschappij/overheid/centraal-toegangspunt-data-hoe-open-kan-nederland-nog-zijn",
@@ -2486,6 +2471,14 @@
     "Maatschappij",
     "Overheid"
    ]
+  },
+  {
+   "source": "NCSC",
+   "title": "Cyberdreiging voor Nederlandse financiële sector",
+   "link": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector",
+   "date": "2026-12-30T14:24:21.000Z",
+   "desc": "Dit is een nieuwsbericht in navolging van ons eerdere bericht over de verstoring van digitale diensten bij Nederlandse banken. We zien op basis van signalen en meldingen van partners een toename van verdachte activiteit in de financiële sector. De aanvallen zijn over het algemeen verkennend van aard: aanvallers proberen met behulp van AI-tools zoals ARTEX nieuwe klantaccounts te registreren, onboa",
+   "cats": []
   },
   {
    "source": "NCSC",
