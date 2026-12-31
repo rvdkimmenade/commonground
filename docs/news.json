@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:37:00.294Z",
+ "updated": "2026-12-31T12:55:18.828Z",
  "sources": [
   "iBestuur",
   "Digitale Overheid",
@@ -1810,6 +1810,17 @@
   },
   {
    "source": "Binnenlands Bestuur",
+   "title": "Waterschappen getroffen door datalek",
+   "link": "https://www.binnenlandsbestuur.nl/digitaal/waterschappen-getroffen-door-datalek",
+   "date": "2026-12-31T11:25:34.000Z",
+   "desc": "Waterschap Rivierenland in Tiel is getroffen door een datalek. Mogelijk zijn gegevens van sollicitanten gelekt, meldt Omroep Gelderland.&nbsp;Ook de hoogheemraadschappen Rijnland en De Stichtse Rijnlanden melden dat er mogelijk persoonsgegevens zijn gelekt.",
+   "cats": [
+    "digitaal",
+    "cyberveiligheid"
+   ]
+  },
+  {
+   "source": "Binnenlands Bestuur",
    "title": "2026: het jaar van de cyberaanvallen",
    "link": "https://www.binnenlandsbestuur.nl/digitaal/2026-het-jaar-van-de-cyberaanvallen",
    "date": "2026-12-30T13:00:00.000Z",
@@ -2062,17 +2073,6 @@
    ]
   },
   {
-   "source": "Binnenlands Bestuur",
-   "title": "Gemeenten akkoord over Common Ground, maar niet over geld",
-   "link": "https://www.binnenlandsbestuur.nl/digitaal/gemeenten-akkoord-over-common-ground-maar-niet-over-geld",
-   "date": "2026-12-11T14:06:23.000Z",
-   "desc": "De leden van de Vereniging van Nederlandse Gemeenten (VNG) hebben vrijdag ingestemd met de Common Ground-standaard. Deze legt vast hoe gemeentelijke software gegevens moet kunnen uitwisselen. De VNG gaat de afspraken beheren. Pas in juni 2027 stemmen de leden over wie namens gemeenten de bouw en het onderhoud van gezamenlijke software aanstuurt en hoe ze dat betalen. Het is dan ruim&nbsp;twee jaar",
-   "cats": [
-    "digitaal",
-    "autonomie"
-   ]
-  },
-  {
    "source": "Gemeente.nu",
    "title": "Veranderingen per 1 januari 2027",
    "link": "https://www.gemeente.nu/sociaal/veranderingen-per-1-januari-2027/",
@@ -2233,7 +2233,7 @@
    "title": "Oorzaak cyberincidenten bij banken nog niet duidelijk",
    "link": "https://www.computable.nl/2026/12/30/oorzaak-cyberincidenten-bij-banken-nog-niet-duidelijk/",
    "date": "2026-12-30T06:15:00.000Z",
-   "desc": "JBoss, een softwareplatform van Red Hat, speelt mogelijk een rol bij de problemen die deze week meerdere banken in Nederland maar ook daarbuiten hebben getroffen.",
+   "desc": "JBoss, een open source softwareplatform dat door een community wordt ondersteund, speelt mogelijk een rol bij de problemen die deze week meerdere banken hebben getroffen. JBoss is een applicatieplatform waar meerdere applicaties op zitten waarvan er mogelijk één voor problemen kan zorgen.",
    "cats": [
     "IT Industry news",
     "IT Strategy & Governance",
@@ -2242,58 +2242,6 @@
     "banken",
     "Beveiligingslek",
     "Cyberaanval"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Kort: Betaalverkeer gemeenten plat na cyberaanval, Twentse glasvezelfabriek in Italiaanse handen (en meer)",
-   "link": "https://www.computable.nl/2026/12/29/kort-betaalverkeer-gemeenten-plat-na-cyberaanval-twentse-glasvezelfabriek-in-italiaanse-handen-en-meer/",
-   "date": "2026-12-29T11:01:38.000Z",
-   "desc": "In dit nieuwsoverzicht: Security-incident bij BNG Bank verstoort gemeentelijke betalingen, betaalapp Tikkie bereikt elf miljoen gebruikers, Prysmian koopt glasvezelactiviteiten TKH, PaperCut brengt noodpatch uit na ai-aanvallen, en Indiase ict-sector ziet overnamewaarde bijna verdrievoudigd.",
-   "cats": [
-    "Security & Risk",
-    "Data & AI",
-    "Overheid",
-    "Apps",
-    "Cyberaanval",
-    "Fintech",
-    "Kabel",
-    "Kort",
-    "Overname",
-    "Patch",
-    "Phishing",
-    "security"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Bartiméus wil uitzondering op verbod Meta-bril voor slechtzienden",
-   "link": "https://www.computable.nl/2026/12/29/bartimeus-wil-uitzondering-op-verbod-meta-bril-voor-slechtzienden/",
-   "date": "2026-12-29T09:09:03.000Z",
-   "desc": "Het Bartiméus Fonds, organisatie voor blinden en slechtzienden, betreurt het verbod in Nederland op de verkoop van Meta’s slimme camerabril. De uitspraak van de rechtbank Amsterdam blijkt een klap in het gezicht van veel mensen met een visuele beperking.",
-   "cats": [
-    "IT Strategy & Governance",
-    "AI Governance",
-    "Data & AI",
-    "Data & AI Governance",
-    "IT Governance & Control",
-    "Overheid",
-    "Security & Risk",
-    "Privacy",
-    "Rechtszaak"
-   ]
-  },
-  {
-   "source": "Computable",
-   "title": "Overheid achter het stuur van de digitale snelweg? Beter van niet",
-   "link": "https://www.computable.nl/2026/12/28/overheid-achter-het-stuur-van-de-digitale-snelweg-beter-van-niet/",
-   "date": "2026-12-28T16:00:00.000Z",
-   "desc": "De discussie over wie de baas moet zijn over onze digitale snelwegen laait voortdurend op. Voorstanders van overheidsbeheer trekken graag de vergelijking met het wegennet.",
-   "cats": [
-    "IT Strategy & Governance",
-    "Cloud & Infrastructure",
-    "Overheid",
-    "Infrastructuur"
    ]
   },
   {
